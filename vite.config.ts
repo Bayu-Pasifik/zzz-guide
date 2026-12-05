@@ -18,7 +18,7 @@ export default defineConfig({
     react({ include: /\.(jsx|tsx|mdx)$/ }),
     tailwindcss(),
   ],
-  resolve: { alias: { '@': path.resolve(__dirname, 'src') } },
+  resolve: { alias: { '@': path.resolve(import.meta.dirname, 'src') } },
   test: {
     environment: 'jsdom',
     globals: true,
