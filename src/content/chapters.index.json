@@ -75,5 +75,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "07-progres-agent.mdx"
+  },
+  {
+    "slug": "w-engine-dan-drive-disc",
+    "order": 8,
+    "title": "W-Engine dan Drive Disc",
+    "summary": "Senjata dan perlengkapan Agent: aturan spesialisasi, enam slot Drive Disc, set 2pc/4pc, main stat, dan sub-stat.",
+    "readMinutes": 8,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "08-w-engine-dan-drive-disc.mdx"
   }
 ]

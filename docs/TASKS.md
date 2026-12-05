@@ -51,7 +51,7 @@ Acuan: PRD.md, DESIGN.md.
 ## Fase 4: Bab lanjutan dan database pendukung (M2)
 
 - [x] T4.1 Bab 7 Progres Agent: level, Core Skill, skill, Mindscape, Ascension (M)
-- [ ] T4.2 Bab 8 W-Engine dan Drive Disc: slot, set, main/sub stat (L)
+- [x] T4.2 Bab 8 W-Engine dan Drive Disc: slot, set, main/sub stat (L)
 - [ ] T4.3 Bab 9 Bangboo (M)
 - [ ] T4.4 Bab 10 Mode game: Story, Hollow Zero, Shiyu Defense, Deadly Assault, Notorious Hunt (L)
 - [ ] T4.5 Bab 11 Ekonomi dan Gacha: mata uang, pity, banner, strategi hemat (L)
