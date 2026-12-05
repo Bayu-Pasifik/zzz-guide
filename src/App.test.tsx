@@ -9,7 +9,9 @@ function renderAt(path: string) {
 
 test('beranda menampilkan judul', async () => {
   renderAt('/')
-  expect(await screen.findByRole('heading', { name: /panduan pemula zzz/i })).toBeInTheDocument()
+  expect(
+    await screen.findByRole('heading', { name: /panduan pemula dari nol/i }),
+  ).toBeInTheDocument()
 })
 
 test('rute tidak dikenal menampilkan 404', async () => {

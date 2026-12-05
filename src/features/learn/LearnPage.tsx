@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import ProgressRing from '@/components/ProgressRing'
 import { useAppStore } from '@/lib/store'
 import { chapters } from './chapters'
 
@@ -7,9 +8,17 @@ export default function LearnPage() {
   return (
     <section>
       <h1 className="font-display text-4xl uppercase tracking-wide">Jalur Belajar</h1>
-      <p className="text-muted mt-2 max-w-prose">
-        Ikuti bab berurutan dari nol. Tiap bab punya ringkasan 30 detik, penjelasan, dan kuis mini.
-      </p>
+      <div className="mt-4 flex items-center gap-4">
+        <ProgressRing
+          value={chapters.filter((c) => completed.includes(c.slug)).length}
+          total={chapters.length}
+          label="Bab selesai"
+        />
+        <p className="text-muted max-w-prose">
+          Ikuti bab berurutan dari nol. Tiap bab punya ringkasan 30 detik, penjelasan, dan kuis
+          mini.
+        </p>
+      </div>
       {chapters.length === 0 ? (
         <p className="text-muted mt-6">Bab sedang disiapkan.</p>
       ) : (

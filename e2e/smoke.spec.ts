@@ -3,7 +3,9 @@ import { expectNoA11yViolations } from './a11y'
 
 test('beranda dimuat dan lolos cek aksesibilitas', async ({ page }) => {
   await page.goto('./')
-  await expect(page.getByRole('heading', { level: 1, name: /panduan pemula zzz/i })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { level: 1, name: /panduan pemula dari nol/i }),
+  ).toBeVisible()
   await expectNoA11yViolations(page)
 })
 
