@@ -1,0 +1,95 @@
+---
+slug: anomaly-dan-disorder
+order: 5
+title: Anomaly dan Disorder
+summary: 'Debuff elemen (Burn, Shock, Assault, Freeze, Corruption) dan ledakan Disorder: cara kerja dan cara memicunya.'
+readMinutes: 6
+patch: '3.4'
+verifiedAt: '2026-12-05'
+confidence: perlu-verifikasi
+quiz:
+  - q: Apa itu Disorder?
+    options:
+      - 'Anomali kedua menimpa anomali pertama dalam 10 detik dan memicu ledakan'
+      - 'Kondisi Agent kehabisan HP'
+      - 'Bonus dari Drive Disk'
+    answer: 0
+    explain: Disorder terjadi saat anomali kedua menimpa anomali pertama; anomali pertama langsung memicu efek ledakannya.
+  - q: Apa yang BUKAN bisa dilakukan oleh efek anomali?
+    options:
+      - 'Memberi damage tambahan'
+      - 'Critical hit'
+      - 'Melemahkan musuh'
+    answer: 1
+    explain: Menurut panduan acuan, damage anomali tidak bisa critical hit dan tidak menambah Daze.
+  - q: Stat apa yang membuat anomali lebih cepat menumpuk?
+    options:
+      - 'Anomaly Mastery'
+      - 'Energy Regen'
+      - 'Impact'
+    answer: 0
+    explain: Anomaly Mastery mempercepat penumpukan anomali, sedangkan Anomaly Proficiency memperbesar damage-nya.
+---
+
+## Setelah bab ini kamu bisa
+
+- Menyebut lima anomali dan efeknya.
+- Menjelaskan apa itu Disorder dan kapan ia terjadi.
+- Mengenali stat yang berpengaruh pada Agent Anomaly.
+
+<Callout kind="tip" title="Ringkasan 30 detik">
+  Serangan elemen menumpuk "buildup". Saat penuh, musuh terkena anomali sesuai atribut (Burn, Shock,
+  Assault, Freeze, Corruption). Jika anomali kedua dipasang dalam 10 detik, terjadi Disorder:
+  anomali pertama langsung memicu ledakan damage.
+</Callout>
+
+## Anomali: apa dan bagaimana
+
+Setiap kali Agent memberi damage elemen, musuh menumpuk **Anomaly Buildup**. Saat buildup penuh, musuh terkena anomali sesuai atribut serangan. Memanfaatkan kelemahan musuh memperkuat efeknya.
+
+| Atribut  | Anomali                      | Efek                                                                                                              |
+| -------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Fire     | **Burn**                     | Damage berkala sekitar 10 detik. Musuh bertipe Organic tidak bisa bergerak saat terbakar.                         |
+| Electric | **Shock**                    | Damage tambahan tiap musuh terkena serangan, sekitar 10 detik. Musuh Machine tidak bisa bergerak saat kena Shock. |
+| Ether    | **Corruption**               | Damage tambahan tiap musuh terkena serangan, hingga 20 kali dalam sekitar 10 detik.                               |
+| Ice      | **Freeze** dan **Frostbite** | Musuh tidak bisa beraksi lalu terkena ledakan Shatter; Frostbite menaikkan CRIT DMG yang diterima.                |
+| Physical | **Assault**                  | Satu hit besar, menginterupsi musuh, dan menambah Daze yang diterima.                                             |
+
+Sifat penting anomali (menurut panduan acuan):
+
+- Tidak bisa critical hit dan tidak menambah Daze.
+- Mengambil stat Agent **saat anomali diterapkan**.
+- Punya cooldown internal dan bisa terbuang jika diterapkan berlebihan pada musuh yang sama.
+- Menerapkan anomali yang sama berulang kali memperlambat penumpukan berikutnya.
+
+<Callout kind="patch">
+  Atribut baru Wind dan Lumiflux punya anomali sendiri, tetapi belum dirinci di sumber acuan kami.
+  Panduan ini akan diperbarui; sementara itu periksa deskripsi Agent di game.
+</Callout>
+
+## Disorder: ledakan dari dua anomali
+
+Jika kamu memasang **anomali kedua** saat anomali pertama masih aktif (jendela sekitar 10 detik), terjadi **Disorder**:
+
+1. Anomali kedua menimpa yang pertama.
+2. Efek ledakan anomali pertama langsung terpicu.
+3. Damage dihitung dari anomali asal, dan menambah Daze.
+
+Untuk Burn, Shock, dan Corruption, Disorder berupa "ledakan" damage berkala sekaligus. Untuk Freeze dan Assault, hasilnya dua hit besar beruntun (Shatter dan Assault). Disorder jadi alasan utama tim Anomaly sering menggabungkan atribut berbeda.
+
+## Stat penting untuk Agent Anomaly
+
+- **Anomaly Mastery**: mempercepat penumpukan buildup.
+- **Anomaly Proficiency**: memperbesar damage anomali.
+- **Anomaly Buildup Rate** dan **Buildup RES**: pengali dan pengurang kecepatan buildup.
+- ATK%, PEN, dan stat damage umum juga ikut mempengaruhi.
+
+## Perlukah pemula membangun tim Anomaly?
+
+Tidak wajib. Banyak pemula memulai dengan tim Attack + Stun + Support karena lebih mudah dipahami. Tim Anomaly (misalnya dengan Jane Doe) lebih rumit karena kamu perlu mengelola buildup dan jendela waktu Disorder. Pelajari setelah nyaman dengan dasar combat.
+
+## Kesalahan umum pemula
+
+- **Mengharapkan anomali bisa crit.** Tidak bisa.
+- **Menumpuk anomali yang sama berulang.** Buildup melambat; variasikan atribut bila ingin Disorder.
+- **Melupakan Bangboo.** Bangboo menambah buildup tetapi tidak bisa memicu anomali sendiri.

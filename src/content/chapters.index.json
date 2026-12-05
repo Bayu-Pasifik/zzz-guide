@@ -42,5 +42,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "04-atribut-dan-spesialisasi.mdx"
+  },
+  {
+    "slug": "anomaly-dan-disorder",
+    "order": 5,
+    "title": "Anomaly dan Disorder",
+    "summary": "Debuff elemen (Burn, Shock, Assault, Freeze, Corruption) dan ledakan Disorder: cara kerja dan cara memicunya.",
+    "readMinutes": 6,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "05-anomaly-dan-disorder.mdx"
   }
 ]
