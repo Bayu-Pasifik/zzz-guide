@@ -75,7 +75,7 @@ Acuan: PRD.md, DESIGN.md.
 - [~] T6.1 Audit aksesibilitas (axe + manual keyboard + screen reader) dan perbaikan (M). Sebagian: axe otomatis dan e2e keyboard lulus; uji screen reader manual belum dilakukan
 - [x] T6.2 Optimasi gambar (WebP/AVIF, srcset, lazy), cek CLS (M). Catatan: situs belum memakai gambar raster (lihat DECISIONS T0.2), jadi konversi WebP/AVIF tidak berlaku; `Art` sudah lazy dengan dimensi tetap dan CLS diuji < 0,1
 - [x] T6.3 Code-splitting per rute, budget JS < 150 KB gzip (M)
-- [ ] T6.4 SEO: meta per halaman, sitemap, robots, prerender bab (M)
+- [x] T6.4 SEO: meta per halaman, sitemap, robots, prerender bab (M)
 - [ ] T6.5 PWA: manifest, service worker, offline baca (M)
 - [ ] T6.6 Lighthouse CI di pipeline (mobile >= 90 Performance, >= 95 A11y) (S)
 - [ ] T6.7 e2e: alur pemula (beranda > bab 1 > kuis > progres tersimpan) (M)

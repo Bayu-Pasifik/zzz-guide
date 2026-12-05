@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bayu-pasifik.github.io/zzz-guide/sitemap.xml
