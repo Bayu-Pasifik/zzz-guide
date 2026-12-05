@@ -65,5 +65,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: Lighthouse CI (mobile: Performance >= 90, Accessibility >= 95)
+      - name: Lighthouse CI (mobile, Performance >= 90 dan Accessibility >= 95)
         run: npx --yes @lhci/cli@0.15.x autorun
