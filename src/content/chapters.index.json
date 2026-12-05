@@ -130,5 +130,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "12-rutinitas.mdx"
+  },
+  {
+    "slug": "kesalahan-umum",
+    "order": 13,
+    "title": "Kesalahan umum pemula",
+    "summary": "Rangkuman jebakan paling sering dan cara menghindarinya dalam satu halaman.",
+    "readMinutes": 4,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "13-kesalahan-umum.mdx"
   }
 ]
