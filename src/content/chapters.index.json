@@ -119,5 +119,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "11-ekonomi-dan-gacha.mdx"
+  },
+  {
+    "slug": "rutinitas",
+    "order": 12,
+    "title": "Rutinitas harian dan mingguan",
+    "summary": "Daftar tugas harian lima menit dan mingguan agar tidak ada Polychrome dan Battery yang terbuang.",
+    "readMinutes": 5,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "12-rutinitas.mdx"
   }
 ]
