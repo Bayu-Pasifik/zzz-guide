@@ -86,7 +86,7 @@ Acuan: PRD.md, DESIGN.md.
 
 - [ ] T7.1 Uji pengguna dengan 3-5 pemula nyata; catat titik bingung (M)
 - [ ] T7.2 Perbaiki konten berdasarkan umpan balik (M)
-- [ ] T7.3 Dokumen proses update per patch (checklist: data, bab, lencana, validasi) (S)
+- [x] T7.3 Dokumen proses update per patch (checklist: data, bab, lencana, validasi) (S)
 - [ ] T7.4 Rilis publik dan monitor error (S)
 - [ ] T7.5 i18n Inggris (opsional) (L)
 - [ ] T7.6 Ulangi siklus update tiap patch baru (berulang)
