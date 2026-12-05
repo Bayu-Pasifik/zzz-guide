@@ -31,5 +31,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "03-combat-dasar.mdx"
+  },
+  {
+    "slug": "atribut-dan-spesialisasi",
+    "order": 4,
+    "title": "Atribut dan Spesialisasi",
+    "summary": "Dua label yang menentukan peran dan tim Agent: atribut (elemen) dan spesialisasi (peran).",
+    "readMinutes": 6,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "04-atribut-dan-spesialisasi.mdx"
   }
 ]
