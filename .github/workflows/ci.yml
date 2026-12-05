@@ -29,6 +29,8 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
+      - name: JS budget (< 150 KB gzip)
+        run: npm run check-budget
 
   e2e:
     runs-on: ubuntu-latest

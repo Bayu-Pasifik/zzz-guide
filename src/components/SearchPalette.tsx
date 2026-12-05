@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { createSearch } from '@/lib/search'
+type SearchFn = ReturnType<typeof import('@/lib/search').createSearch>
 
 export default function SearchPalette() {
   const [open, setOpen] = useState(false)
@@ -9,7 +9,7 @@ export default function SearchPalette() {
   const inputRef = useRef<HTMLInputElement>(null)
   const openerRef = useRef<HTMLButtonElement>(null)
   const navigate = useNavigate()
-  const search = useMemo(() => (open ? createSearch() : null), [open])
+  const [search, setSearch] = useState<SearchFn | null>(null)
   const results = search ? search(q) : []
 
   useEffect(() => {
@@ -26,6 +26,18 @@ export default function SearchPalette() {
   useEffect(() => {
     if (open) inputRef.current?.focus()
   }, [open])
+
+  // Indeks (Fuse + semua data) dimuat saat pertama dibuka agar tidak membebani muatan awal.
+  useEffect(() => {
+    if (!open || search) return
+    let cancelled = false
+    void import('@/lib/search').then((m) => {
+      if (!cancelled) setSearch(() => m.createSearch())
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [open, search])
 
   const close = () => {
     setOpen(false)
