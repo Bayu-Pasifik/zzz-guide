@@ -465,7 +465,38 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/alice"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Kit Anomaly Physical cukup rumit karena harus mengatur Blade Etiquette dan serangan Assault; lebih cocok setelah paham dasar Anomaly.",
+      "role": "Anomaly (Physical): memicu Assault dan Disorder Physical sambil menumpuk Blade Etiquette untuk serangan Starshine Waltz.",
+      "pros": [
+        "Damage Disorder dan Assault sangat besar bila rekan menyuplai Anomaly",
+        "Charged Basic Attack kebal selama dipakai"
+      ],
+      "cons": [
+        "Bergantung pada rekan Anomaly atau Support agar kitnya optimal",
+        "Perlu mengelola Blade Etiquette dengan benar"
+      ],
+      "coreSkill": {
+        "name": "Twin Rainbows of the Swordheart",
+        "summary": "Setelah rekan memicu Anomaly Physical, Alice menambah damage tiap interval, dan Disorder yang dipicu saat Anomaly Physical aktif mendapat bonus besar. Serangan dasar yang terisi penuh memicu Polarized Assault."
+      },
+      "additionalAbility": {
+        "name": "Mystery Hunt",
+        "summary": "Bila ada rekan Anomaly atau Support: Blade Etiquette bertambah tiap Disorder, kelebihan Anomaly Mastery diubah jadi Anomaly Proficiency, dan ia mulai dengan Blade Etiquette penuh saat masuk."
+      },
+      "engines": [
+        "practiced-perfection",
+        "sharpened-stinger",
+        "fusion-compiler",
+        "weeping-gemini",
+        "electro-lip-gloss"
+      ],
+      "discSets": ["fanged-metal", "hormone-punk", "phaethons-melody"],
+      "synergy": ["Vivian", "Yanagi", "Burnice", "Yuzuha", "Astra Yao"],
+      "tips": ["Pakai tim dengan penyuplai Anomaly cepat agar Disorder sering terpicu."]
+    }
   },
   {
     "slug": "anby-demara-soldier-0",
@@ -476,7 +507,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/anby-demara-soldier-0"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Mekanik Aftershock dan Silver Star perlu dipahami; kuat tapi bukan Agent paling sederhana.",
+      "role": "Attack (Electric): damage Aftershock dan penguat Aftershock untuk tim.",
+      "pros": ["Menaikkan damage Aftershock seluruh tim", "Cocok dengan rekan Stun"],
+      "cons": ["Perlu rekan yang memicu Aftershock", "Mekanik Silver Star butuh pemahaman"],
+      "coreSkill": {
+        "name": "Voltage Gap",
+        "summary": "Musuh yang ditandai Silver Star menerima damage lebih besar, dan Aftershock pada musuh itu menambah CRIT DMG dan mengisi tanda lebih cepat."
+      },
+      "additionalAbility": {
+        "name": "Voltage Surge",
+        "summary": "Bila ada rekan Stun atau Support: CRIT Rate naik 10%, dan saat ia aktif Aftershock tim menambah damage terhadap musuh bertanda Silver Star."
+      },
+      "engines": [
+        "severed-innocence",
+        "cordis-germina",
+        "heartstring-nocturne",
+        "marcato-desire",
+        "starlight-engine"
+      ],
+      "discSets": ["shadow-harmony"],
+      "synergy": ["Trigger", "Ju Fufu", "Pulchra", "Seed", "Astra Yao"],
+      "tips": ["Siapkan rekan Aftershock seperti Trigger agar buff Silver Star terpakai."]
+    }
   },
   {
     "slug": "anton",
@@ -487,7 +543,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/anton"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Kit sederhana: serangan Pile Driver dan Drill, tanpa sistem rumit.",
+      "role": "Attack (Electric): damage langsung dengan serangan berat, memanfaatkan Shock.",
+      "pros": ["Mekanik mudah dipahami", "Damage Shock tambahan saat critical hit"],
+      "cons": ["Bukan pilihan teratas untuk konten akhir", "Butuh rekan Electric atau faksi sama"],
+      "coreSkill": {
+        "name": "Brothers in Arms!",
+        "summary": "Menaikkan damage Pile Driver 12% dan Drill 20%."
+      },
+      "additionalAbility": {
+        "name": "Teamwork",
+        "summary": "Bila ada rekan se-atribut atau se-faksi: dalam Burst Mode, setiap 4 critical hit memicu damage Shock tambahan pada musuh yang terkena Shock."
+      },
+      "engines": [
+        "heartstring-nocturne",
+        "zanshin-herb-case",
+        "the-brimstone",
+        "street-superstar",
+        "starlight-engine"
+      ],
+      "discSets": ["thunder-metal", "puffer-electro", "woodpecker-electro"],
+      "synergy": ["Trigger", "Qingyi", "Grace", "Astra Yao", "Nicole"],
+      "tips": ["Main bersama Agent Electric lain agar bonus Teamwork aktif."]
+    }
   },
   {
     "slug": "aria",
@@ -498,7 +579,35 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/aria"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Butuh pemahaman Anomaly Ether dan sistem Fandom Power.",
+      "role": "Anomaly (Ether): menambah damage Anomaly dengan Abloom dan memperpanjang Corruption.",
+      "pros": [
+        "Menambah damage dari berbagai jenis Anomaly lewat Abloom",
+        "Memperpanjang durasi Corruption tim"
+      ],
+      "cons": ["Sistem Fandom Power perlu dipelajari", "Bergantung pada tim Anomaly"],
+      "coreSkill": {
+        "name": "Innate Stage Presence",
+        "summary": "Anomaly Proficiency naik 45, dan hit ke-3 serangan dasar pada musuh yang terkena Anomaly memicu Abloom berupa damage Anomaly tambahan."
+      },
+      "additionalAbility": {
+        "name": "Collaborative Stage",
+        "summary": "Bila ada rekan Stun, Support, atau faksi sama: Ether Veil menghasilkan Fandom Power, dan Corruption dari anggota mana pun bertahan 3 detik lebih lama."
+      },
+      "engines": [
+        "angel-in-the-shell",
+        "flight-of-fancy",
+        "electro-lip-gloss",
+        "weeping-gemini",
+        "fusion-compiler"
+      ],
+      "discSets": ["phaethons-melody", "shining-aria"],
+      "synergy": ["Yuzuha", "Sunna", "Lycaon", "Dialyn", "Trigger"],
+      "tips": ["Rekan Ether memaksimalkan Corruption sehingga Abloom lebih besar."]
+    }
   },
   {
     "slug": "astra-yao",
@@ -509,7 +618,29 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/astra-yao"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Support kuat tapi pengelolaan Energy dan Idyllic Cadenza perlu latihan.",
+      "role": "Support (Ether): buff ATK untuk rekan yang masuk lewat Quick Assist atau Chain Attack, plus penyembuhan.",
+      "pros": ["Buff ATK besar untuk tim", "Waktu di lapangan singkat"],
+      "cons": [
+        "Pemakaian Energy perlu diatur",
+        "Kurang berguna di tim tanpa pergantian Agent sering"
+      ],
+      "coreSkill": {
+        "name": "Graceful Andante",
+        "summary": "Dalam keadaan Idyllic Cadenza, rekan yang masuk lewat Assist atau Chain Attack mendapat tambahan ATK berdasarkan ATK Astra Yao (hingga 1.200) selama 20 detik, bisa diperpanjang."
+      },
+      "additionalAbility": {
+        "name": "Moonlit Frenzy",
+        "summary": "Bila ada rekan Attack, Anomaly, atau Rupture: pemakaian Energy untuk Precise Assist atau Basic Attack: Finale memicu serangan lanjutan Tremolo dan Tone Cluster."
+      },
+      "engines": ["elegant-vanity", "bashful-demon", "kaboom-the-cannon", "the-vault"],
+      "discSets": ["astral-voice", "moonlight-lullaby"],
+      "synergy": ["Evelyn", "Ye Shunguang", "Seed", "Zhu Yuan", "Miyabi"],
+      "tips": ["Atur pergantian Agent agar buff selalu aktif."]
+    }
   },
   {
     "slug": "banyue",
@@ -520,7 +651,35 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/banyue"],
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Mekanik Rupture dan Sheer Force dengan banyak sumber daya yang perlu dikelola.",
+      "role": "Rupture (Fire): damage Sheer yang mengabaikan DEF, bergantung pada Max HP.",
+      "pros": ["Damage Sheer mengabaikan DEF musuh", "Bonus HP menaikkan damage"],
+      "cons": [
+        "Sistem Wrathful Fires dan Mountain's Might kompleks",
+        "Butuh rekan Stun atau Support"
+      ],
+      "coreSkill": {
+        "name": "One With the Mountains",
+        "summary": "Menambah Sheer Force dari Max HP; seluruh Fire DMG menjadi Sheer DMG yang mengabaikan DEF. Mendapat Adrenaline saat masuk."
+      },
+      "additionalAbility": {
+        "name": "Mountain's Zenith",
+        "summary": "Bila ada rekan Stun atau Support: dalam Visage of Wrath, EX Special memberi stack Vidyaraja yang menaikkan Fire DMG."
+      },
+      "engines": [
+        "wrathful-vajra",
+        "qingming-birdcage",
+        "cauldron-of-clarity",
+        "grill-owisp",
+        "puzzle-sphere"
+      ],
+      "discSets": ["yunkui-tales"],
+      "synergy": ["Dialyn", "Ju Fufu", "Trigger", "Lucia", "Pan Yinhu"],
+      "tips": ["Stack Max HP karena damage Sheer ikut naik."]
+    }
   },
   {
     "slug": "billy-starlight",
@@ -531,7 +690,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/billy-starlight"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Rupture Physical dengan Sheer Force dan penggunaan HP; perlu kehati-hatian.",
+      "role": "Rupture (Physical): damage Sheer dari Special dan EX Special, memakai HP sebagai sumber daya.",
+      "pros": ["Damage Sheer mengabaikan DEF", "Cocok dengan tim Stun dan Defense"],
+      "cons": ["Menggunakan HP untuk Special Attack", "Perlu mengatur stack Starlight"],
+      "coreSkill": {
+        "name": "Knight's Resolve",
+        "summary": "Menambah Sheer Force dari Max HP; Physical DMG menjadi Sheer DMG. Saat HP di atas 25%, Special Attack memakai HP untuk tambahan damage."
+      },
+      "additionalAbility": {
+        "name": "Blazing Starlight",
+        "summary": "Bila ada rekan Stun, Defense, atau Support: serangan tertentu memberi stack Starlight (maks 2) yang menguatkan serangan berikutnya."
+      },
+      "engines": [
+        "starlight-rider-faceplate",
+        "qingming-birdcage",
+        "cauldron-of-clarity",
+        "steel-cushion",
+        "grill-owisp"
+      ],
+      "discSets": ["yunkui-tales"],
+      "synergy": ["Dialyn", "Lucia", "Ju Fufu", "Trigger", "Qingyi"],
+      "tips": ["Pastikan ada healer atau Shield agar HP tidak jadi masalah."]
+    }
   },
   {
     "slug": "burnice",
@@ -542,7 +726,31 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/burnice"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Anomaly Fire yang relatif jelas, tapi sistem Heat dan Energy perlu dikelola.",
+      "role": "Anomaly (Fire): mengumpulkan Heat dari Energy lalu membakar musuh dengan Burn dan Afterburn.",
+      "pros": ["Penerapan Burn cepat dan konsisten", "Bisa dimainkan off-field"],
+      "cons": ["Butuh pengelolaan Energy", "Bergantung pada tim Anomaly dan buffer"],
+      "coreSkill": {
+        "name": "Nitro-Fuel Cocktail",
+        "summary": "Memakai Energy mengumpulkan Heat; pada 50 Heat ia masuk keadaan Nitro-Fuel Cocktail yang menguatkan serangan Fire."
+      },
+      "additionalAbility": {
+        "name": "Fire Kindling",
+        "summary": "Bila ada rekan Anomaly atau faksi sama: serangan tertentu dan Afterburn menambah laju Anomaly Buildup Fire."
+      },
+      "engines": [
+        "flamemaker-shaker",
+        "practiced-perfection",
+        "electro-lip-gloss",
+        "weeping-gemini"
+      ],
+      "discSets": ["freedom-blues", "chaos-jazz"],
+      "synergy": ["Velina", "Remielle", "Yuzuha", "Nangong Yu"],
+      "tips": ["Gabungkan dengan penguat Anomaly seperti Yuzuha."]
+    }
   },
   {
     "slug": "caesar",
@@ -553,7 +761,31 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/caesar"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Defense dengan Parry dan Shield; perlu waktu belajar menangkis serangan.",
+      "role": "Defense (Physical): melindungi tim dengan Shield dan menurunkan pertahanan musuh dengan debuff.",
+      "pros": ["Shield untuk seluruh tim", "Debuff yang menaikkan damage dari semua rekan"],
+      "cons": ["Butuh timing Parry dan Perfect Block", "Damage pribadi terbatas"],
+      "coreSkill": {
+        "name": "Barrier of Resilience",
+        "summary": "Beberapa skill memberi Radiant Aegis, Shield tim sebesar 300% Impact dasar + 300 selama 90 detik."
+      },
+      "additionalAbility": {
+        "name": "Battle Spirit",
+        "summary": "Bila ada rekan yang bisa Defensive Assist atau faksi sama: Perfect Block, Retaliation, atau Assist memberi debuff yang menambah damage musuh dari semua rekan 25% selama 30 detik."
+      },
+      "engines": [
+        "tusks-of-fury",
+        "original-transmorpher",
+        "spring-embrace",
+        "peacekeeper-specialized"
+      ],
+      "discSets": ["astral-voice", "proto-punk", "freedom-blues"],
+      "synergy": ["Corin", "Billy", "Astra Yao", "Trigger", "Nicole"],
+      "tips": ["Latih Perfect Block agar debuff selalu aktif."]
+    }
   },
   {
     "slug": "cissia",
@@ -564,7 +796,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/cissia"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Kit Venom dan pengelolaan Energy Regen perlu dipahami.",
+      "role": "Attack (Electric): damage dengan racun, ditambah buff CRIT DMG untuk tim.",
+      "pros": ["Menambah CRIT DMG seluruh tim", "Mengabaikan sebagian DEF untuk damage Electric"],
+      "cons": ["Sistem Venom perlu dikelola", "Ketergantungan pada Energy Regen"],
+      "coreSkill": {
+        "name": "Fatal Concoction",
+        "summary": "Memegang Venom yang memicu damage Electric berkala dan membuat damage Electric tim mengabaikan sebagian DEF musuh."
+      },
+      "additionalAbility": {
+        "name": "Festering Venom",
+        "summary": "Bila ada rekan Stun atau se-atribut: selama Venom ada, CRIT DMG seluruh tim naik 40% (Cissia tambahan 10%)."
+      },
+      "engines": [
+        "serpentine-seeker",
+        "bellicose-blaze",
+        "drill-rig-red-axis",
+        "cordis-germina",
+        "severed-innocence"
+      ],
+      "discSets": ["astral-voice", "dawns-bloom", "thunder-metal"],
+      "synergy": ["Sunna", "Astra Yao", "Seed", "Dialyn", "Ju Fufu"],
+      "tips": ["Jaga Venom selalu tersedia agar buff CRIT DMG tidak hilang."]
+    }
   },
   {
     "slug": "claret",
@@ -575,7 +832,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/claret"],
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Armorer dengan sistem Gash dan Contamination; tergolong baru dan kompleks.",
+      "role": "Armorer (Electric): damage Sharp berbasis DEF dengan Gash dan Maim.",
+      "pros": ["Damage berbasis DEF", "Memberi buff kepada Agent Armorer lain"],
+      "cons": ["Mekanik Gash dan Maim rumit", "Pilihan rekan terbatas"],
+      "coreSkill": {
+        "name": "Banquet of Pale Blood",
+        "summary": "Semua damage skill berupa Sharp DMG dengan multiplier berbasis DEF. Sebagian damage menumpuk Gash yang bisa dikonsumsi untuk AoE Maim."
+      },
+      "additionalAbility": {
+        "name": "Bloodline Legacy",
+        "summary": "Bila ada rekan Stun, Armorer, atau se-atribut: Contamination memberi Decibel, dan Maim membuat Agent Armorer masuk keadaan penguatan."
+      },
+      "engines": ["crimson-thirst", "bloodmarrow-coffer", "catty-luck", "candlelit-scheme"],
+      "discSets": ["thorned-rose"],
+      "synergy": ["Norma", "Rina", "Koleda", "Lycaon", "Trigger"],
+      "tips": ["Pelajari urutan Gash lalu Maim sebelum mencoba konten sulit."]
+    }
   },
   {
     "slug": "dialyn",
@@ -586,7 +862,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/dialyn"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Stun dengan kombo batu-gunting-kertas; mudah dipahami tapi butuh urutan benar.",
+      "role": "Stun (Physical): mengisi Daze lewat EX Special bergantian dan menguatkan tim Attack.",
+      "pros": ["Buff tim saat EX Special atau Ultimate", "Impact naik dari CRIT Rate"],
+      "cons": ["Urutan EX Special harus diikuti", "Hasil terbaik dengan tim Attack/Rupture"],
+      "coreSkill": {
+        "name": "Five-Star Service Hotline",
+        "summary": "Mulai dengan 60 Positive Reviews, Impact bertambah bila CRIT Rate di atas 50%, dan EX Special berganti Rock, Scissors, Paper dengan efek berbeda."
+      },
+      "additionalAbility": {
+        "name": "External Line",
+        "summary": "Bila ada rekan Attack, Rupture, atau faksi sama: CRIT DMG EX Special naik 50%, dan EX Special atau Ultimate memberi efek Overwhelmingly Positive ke seluruh tim."
+      },
+      "engines": ["yesterday-calls", "hellfire-gears", "steam-oven", "precious-fossilized-core"],
+      "discSets": ["king-of-the-summit"],
+      "synergy": ["Ye Shunguang", "Yixuan", "Yidhari", "Manato", "Banyue"],
+      "tips": ["Ikuti urutan Rock lalu Scissors lalu Paper agar efek maksimal."]
+    }
   },
   {
     "slug": "evelyn",
@@ -597,7 +892,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/evelyn"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Fire dengan mekanik Binding Seal; cukup dipahami lewat latihan.",
+      "role": "Attack (Fire): damage besar lewat Chain Attack dan Ultimate, dibantu rekan Stun.",
+      "pros": ["Chain Attack dan Ultimate sangat kuat", "CRIT Rate naik di Binding Seal"],
+      "cons": ["Perlu rekan Stun yang andal", "Mekanik Binding Seal perlu latihan"],
+      "coreSkill": {
+        "name": "Entangle",
+        "summary": "Saat masuk Binding Seal, CRIT Rate naik 12,5% dan bertahan 10 detik setelah keluar. Berganti Agent di Binding Seal memicu serangan lanjutan."
+      },
+      "additionalAbility": {
+        "name": "Ambush Point",
+        "summary": "Bila ada rekan Stun atau Support: damage Chain Attack dan Ultimate naik 30%, dan jauh lebih besar bila CRIT Rate-nya 80% atau lebih."
+      },
+      "engines": [
+        "heartstring-nocturne",
+        "severed-innocence",
+        "cordis-germina",
+        "starlight-engine",
+        "steel-cushion"
+      ],
+      "discSets": ["hormone-punk", "puffer-electro", "astral-voice"],
+      "synergy": ["Dialyn", "Lighter", "Trigger", "Ju Fufu", "Koleda"],
+      "tips": ["Kejar CRIT Rate tinggi agar bonus Chain dan Ultimate maksimal."]
+    }
   },
   {
     "slug": "grace",
@@ -608,7 +928,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/grace-howard"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Anomaly Electric dengan mekanik Zap; alurnya jelas tapi butuh tim Anomaly.",
+      "role": "Anomaly (Electric): menumpuk Zap lalu melepas Anomaly Buildup Electric yang besar.",
+      "pros": ["Anomaly Buildup Electric cepat", "Menambah damage Shock"],
+      "cons": ["Bergantung pada tim Anomaly", "Butuh pengisian Zap sebelum Special"],
+      "coreSkill": {
+        "name": "Pre-Driven Needle",
+        "summary": "Serangan dasar dan dash memberi stack Zap (maks 8); pada stack penuh, Special atau EX Special menambah Anomaly Buildup Electric 65%."
+      },
+      "additionalAbility": {
+        "name": "Tech Support Dept.",
+        "summary": "Bila ada rekan se-atribut atau faksi sama: EX Special menambah damage Shock berikutnya 18% (hingga 2 stack)."
+      },
+      "engines": [
+        "timeweaver",
+        "practiced-perfection",
+        "fusion-compiler",
+        "electro-lip-gloss",
+        "weeping-gemini"
+      ],
+      "discSets": ["thunder-metal", "chaos-jazz"],
+      "synergy": ["Remielle", "Velina", "Nangong Yu", "Yuzuha"],
+      "tips": ["Penuhi Zap dahulu sebelum memakai Special untuk Buildup maksimal."]
+    }
   },
   {
     "slug": "harumasa",
@@ -619,7 +964,35 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/harumasa"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Electric berbasis Dash Attack; butuh ketepatan waktu.",
+      "role": "Attack (Electric): damage tinggi dari Dash Attack dan Falling Feather.",
+      "pros": [
+        "Damage tinggi pada musuh Stun atau terkena Anomaly",
+        "CRIT stack lewat Gleaming Edge"
+      ],
+      "cons": ["Butuh rekan Stun atau Anomaly", "Gaya main menuntut timing"],
+      "coreSkill": {
+        "name": "Day Break",
+        "summary": "CRIT Rate Dash Attack naik 10,6% dan critical hit memberi stack Gleaming Edge yang menambah CRIT DMG."
+      },
+      "additionalAbility": {
+        "name": "Overclock",
+        "summary": "Bila ada rekan Stun atau Anomaly: damage naik 40% terhadap musuh Stun atau terkena Anomaly."
+      },
+      "engines": [
+        "cordis-germina",
+        "zanshin-herb-case",
+        "the-brimstone",
+        "heartstring-nocturne",
+        "severed-innocence"
+      ],
+      "discSets": ["thunder-metal", "shadow-harmony"],
+      "synergy": ["Dialyn", "Qingyi", "Trigger", "Anby", "Yuzuha"],
+      "tips": ["Manfaatkan jendela Stun agar bonus damage 40% aktif."]
+    }
   },
   {
     "slug": "hugo",
@@ -630,7 +1003,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/hugo"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Ice dengan Dark Abyss Reverb; butuh pemahaman Chain Attack.",
+      "role": "Attack (Ice): damage besar dari Chain Attack dan EX Special saat musuh Stun.",
+      "pros": ["Chain Attack kuat", "Bonus ATK dengan rekan Stun"],
+      "cons": ["Butuh Stunner yang baik", "Mekanik Totalize perlu dipelajari"],
+      "coreSkill": {
+        "name": "Terminating Verdict",
+        "summary": "Saat Chain Attack mengenai atau musuh di-Stun, Hugo mendapat keadaan Dark Abyss Reverb: CRIT Rate +12%, CRIT DMG +25%. ATK naik sesuai jumlah Stun di tim."
+      },
+      "additionalAbility": {
+        "name": "Prelude to Finality",
+        "summary": "Bila ada rekan Stun atau se-atribut: damage Chain Attack naik 15%, lebih besar lagi terhadap musuh biasa."
+      },
+      "engines": [
+        "myriad-eclipse",
+        "cordis-germina",
+        "heartstring-nocturne",
+        "steel-cushion",
+        "marcato-desire"
+      ],
+      "discSets": ["hormone-punk", "puffer-electro"],
+      "synergy": ["Lighter", "Lycaon", "Trigger", "Qingyi", "Pulchra"],
+      "tips": ["Rencanakan Chain Attack bersama rekan Stun."]
+    }
   },
   {
     "slug": "ju-fufu",
@@ -641,7 +1039,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/ju-fufu"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Stun dengan Hu Wei yang menyerang otomatis; mudah dipakai.",
+      "role": "Stun (Fire): mengisi Daze dan memberi buff Decibel untuk Agent Attack/Rupture.",
+      "pros": ["Hu Wei menyerang sendiri", "Menaikkan batas Decibel tim"],
+      "cons": ["Paling optimal dengan Attack atau Rupture", "Kurang fleksibel di tim lain"],
+      "coreSkill": {
+        "name": "Fu-rocious Might",
+        "summary": "Impact naik bila ATK dasar di atas 2.800. Hu Wei menyerang otomatis dan menambah Might saat mengenai musuh."
+      },
+      "additionalAbility": {
+        "name": "Aura of Authority",
+        "summary": "Bila ada rekan Attack atau Rupture: Decibel maksimum tim +1.000, dan Ultimate Agent Attack atau Rupture memberi 300 Decibel."
+      },
+      "engines": [
+        "roaring-fur-nace",
+        "chief-sidekick",
+        "blazing-laurel",
+        "hellfire-gears",
+        "steam-oven"
+      ],
+      "discSets": ["king-of-the-summit", "swing-jazz", "bloodwing-nocturne"],
+      "synergy": ["Yixuan", "Evelyn", "Hugo", "Soldier 11", "Severian"],
+      "tips": ["Biarkan Hu Wei bekerja saat Ju Fufu di luar lapangan."]
+    }
   },
   {
     "slug": "kafka",
@@ -663,7 +1086,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/koleda"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Stun dengan ledakan EX Special yang jelas dan mudah dimainkan.",
+      "role": "Stun (Fire): mengisi Daze lewat EX Special dan melemahkan musuh Stun.",
+      "pros": ["Daze besar dari EX Special", "Debuff menambah damage Chain Attack"],
+      "cons": ["Paling cocok dengan Rupture atau Armorer", "Jangkauan terbatas"],
+      "coreSkill": {
+        "name": "Demolition Hammer",
+        "summary": "EX Special atau Basic Attack yang memakai Furnace Fire menambah Daze 30%."
+      },
+      "additionalAbility": {
+        "name": "Belobog Management",
+        "summary": "Bila ada rekan Rupture, Armorer, atau se-atribut/faksi: ledakan EX Special memasang debuff; saat musuh Stun, Chain Attack menambah damage."
+      },
+      "engines": [
+        "hellfire-gears",
+        "precious-fossilized-core",
+        "blazing-laurel",
+        "steam-oven",
+        "chief-sidekick"
+      ],
+      "discSets": ["king-of-the-summit", "astral-voice"],
+      "synergy": ["Evelyn", "Soldier 11", "Yixuan", "Astra Yao", "Yuzuha"],
+      "tips": ["Pakai EX Special sedekat mungkin dengan kelompok musuh."]
+    }
   },
   {
     "slug": "lighter",
@@ -674,7 +1122,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/lighter"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Stun dengan sistem Morale; perlu belajar memicu Morale Burst.",
+      "role": "Stun (Fire): mengisi Daze sambil memberi buff Elation kepada tim.",
+      "pros": ["Quick Assist dari Morale", "Buff tim melalui Elation"],
+      "cons": ["Sistem Morale perlu dipelajari", "Bergantung pada rekan Attack"],
+      "coreSkill": {
+        "name": "Accelerant",
+        "summary": "Morale bertambah otomatis dan dari Energy yang dipakai tim; di 80 Morale ia melakukan Quick Assist dan memasuki Morale Burst."
+      },
+      "additionalAbility": {
+        "name": "Fighting Spirit",
+        "summary": "Bila ada rekan Attack atau faksi sama: dalam Morale Burst, hit ke-5 serangan dasar memberi stack Elation bagi tim."
+      },
+      "engines": [
+        "blazing-laurel",
+        "ice-jade-teapot",
+        "hellfire-gears",
+        "precious-fossilized-core",
+        "the-restrained"
+      ],
+      "discSets": ["king-of-the-summit", "astral-voice", "proto-punk"],
+      "synergy": ["Evelyn", "Miyabi", "Ellen", "Soldier 11", "Astra Yao"],
+      "tips": ["Jaga Morale tinggi sebelum bertukar masuk."]
+    }
   },
   {
     "slug": "lucia",
@@ -685,7 +1158,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/lucia"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Support Ether dengan sistem Dream Points; kit cukup unik.",
+      "role": "Support (Ether): Ether Veil yang menaikkan HP tim dan memperkuat Rupture/Stun.",
+      "pros": ["Menaikkan Max HP tim lewat Ether Veil", "Mendukung Rupture"],
+      "cons": ["Sistem Dream Points perlu dipelajari", "Sempit pilihan rekan"],
+      "coreSkill": {
+        "name": "Lost Nocturne",
+        "summary": "Mulai dengan 60 Dream Points; pada 100 ia memasuki Dream, memicu Quick Assist dan Ether Veil: Wellspring (Max HP tim +5%)."
+      },
+      "additionalAbility": {
+        "name": "Ballad of the Long Night",
+        "summary": "Bila ada rekan Rupture atau Stun: Darkbreaker menambah CRIT DMG 30%."
+      },
+      "engines": ["dreamlit-hearth", "weeping-cradle", "kaboom-the-cannon", "unfettered-game-ball"],
+      "discSets": ["moonlight-lullaby"],
+      "synergy": ["Yixuan", "Manato", "Banyue", "Yidhari"],
+      "tips": ["Cocokkan dengan Agent Rupture."]
+    }
   },
   {
     "slug": "lucy",
@@ -696,7 +1188,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/lucy"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Support dengan babi penjaga yang menyerang otomatis; mudah dipahami.",
+      "role": "Support (Fire): memanggil babi penjaga yang bertarung dan memberi buff.",
+      "pros": ["Buff ATK yang tahan lama", "Penjaga bertarung sendiri"],
+      "cons": ["Kurang cocok di luar tim Fire/Rupture", "Damage pribadi kecil"],
+      "coreSkill": {
+        "name": "Crimson Mane Guard",
+        "summary": "Special atau EX Special memanggil babi penjaga yang mewarisi ATK dan Impact Lucy, dengan buff Cheer On! 140%."
+      },
+      "additionalAbility": {
+        "name": "Batter Up!",
+        "summary": "Bila ada rekan se-atribut, se-faksi, atau Rupture: babi penjaga mewarisi CRIT Rate dan CRIT DMG Lucy."
+      },
+      "engines": [
+        "kaboom-the-cannon",
+        "weeping-cradle",
+        "slice-of-time",
+        "reverb-mark-ii",
+        "unfettered-game-ball"
+      ],
+      "discSets": ["moonlight-lullaby", "astral-voice", "swing-jazz"],
+      "synergy": ["Evelyn", "Lighter", "Burnice", "Piper"],
+      "tips": ["Panggil babi sedini mungkin supaya buff lama aktif."]
+    }
   },
   {
     "slug": "manato",
@@ -707,7 +1224,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/manato"],
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Rupture Fire dengan Blazing Heart dan Remnant Flame; rumit.",
+      "role": "Rupture (Fire): damage Sheer Fire dengan stack Remnant Flame.",
+      "pros": ["Damage Sheer mengabaikan DEF", "Damage tinggi saat stack penuh"],
+      "cons": ["Mekanik banyak", "Butuh rekan Stun atau Support"],
+      "coreSkill": {
+        "name": "Mighty Molten Edge",
+        "summary": "Menambah Sheer Force dari Max HP; Fire DMG menjadi Sheer DMG. Special Attack dan Defensive Assist mengumpulkan Blazing Heart."
+      },
+      "additionalAbility": {
+        "name": "Rekindled Heart",
+        "summary": "Bila ada rekan Stun atau Support: Ultimate memberi 8 stack dan Chain Attack 4 stack Remnant Flame selama 60 detik."
+      },
+      "engines": [
+        "grill-owisp",
+        "wrathful-vajra",
+        "qingming-birdcage",
+        "radiowave-journey",
+        "puzzle-sphere"
+      ],
+      "discSets": ["yunkui-tales"],
+      "synergy": ["Pan Yinhu", "Lucia", "Dialyn", "Ju Fufu"],
+      "tips": ["Kumpulkan stack Remnant Flame sebelum fase damage."]
+    }
   },
   {
     "slug": "miyabi",
@@ -718,8 +1260,33 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"],
-    "note": "Ikon atribut di sumber bernama \"frost\"; dipetakan ke Ice, perlu dicek di game."
+    "sources": ["https://www.prydwen.gg/zenless/characters/miyabi"],
+    "note": "Ikon atribut di sumber bernama \"frost\"; dipetakan ke Ice, perlu dicek di game.",
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Anomaly Ice (Frost) yang menuntut urutan kombo dan Fallen Frost.",
+      "role": "Anomaly (Ice): memakai Frost Anomaly Buildup sendiri dan damage besar dari Shimotsuki.",
+      "pros": ["Damage Anomaly sangat tinggi", "Buildup Frost terpisah dari gauge biasa"],
+      "cons": ["Mekanik Icefire dan Fallen Frost rumit", "Perlu rekan Support"],
+      "coreSkill": {
+        "name": "Searing Cold",
+        "summary": "Serangan Frost memasang Icefire; Buildup Frost dipengaruhi CRIT Rate dan memiliki gauge terpisah."
+      },
+      "additionalAbility": {
+        "name": "Bask in Frost",
+        "summary": "Bila ada rekan Support atau se-faksi: damage Basic Attack: Shimotsuki naik 60%, dan Disorder memberi Fallen Frost."
+      },
+      "engines": [
+        "hailstorm-shrine",
+        "fusion-compiler",
+        "electro-lip-gloss",
+        "rainforest-gourmet",
+        "weeping-gemini"
+      ],
+      "discSets": ["branch-and-blade-song", "woodpecker-electro", "polar-metal"],
+      "synergy": ["Yanagi", "Vivian", "Burnice", "Piper", "Trigger"],
+      "tips": ["Pelajari kapan Shimotsuki muncul sebelum mengejar skor."]
+    }
   },
   {
     "slug": "nangong-yu",
@@ -730,7 +1297,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/nangong-yu"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Stun Ether dengan buff Anomaly untuk tim Anomaly.",
+      "role": "Stun (Ether): mengisi Daze dan mempercepat Anomaly Buildup tim.",
+      "pros": ["Mempercepat Anomaly Buildup terhadap musuh Stun", "Cocok dengan tim Anomaly"],
+      "cons": ["Kurang berguna tanpa Agent Anomaly", "Butuh pengaturan rotasi"],
+      "coreSkill": {
+        "name": "Prodigious Idol",
+        "summary": "Anomaly Proficiency naik 60, dengan bonus tambahan sesuai stat dasarnya."
+      },
+      "additionalAbility": {
+        "name": "Angel Captain",
+        "summary": "Bila ada rekan Anomaly atau se-faksi: serangan siapa pun terhadap musuh Stun menambah Anomaly Buildup 30%, dan Chain Attack menambah 30% lagi."
+      },
+      "engines": [
+        "neon-fantasies",
+        "hellfire-gears",
+        "the-simmering-pot",
+        "precious-fossilized-core",
+        "roaring-fur-nace"
+      ],
+      "discSets": ["phaethons-melody", "freedom-blues"],
+      "synergy": ["Aria", "Alice", "Jane Doe", "Piper", "Grace"],
+      "tips": ["Gunakan di tim Anomaly agar buff Buildup terpakai."]
+    }
   },
   {
     "slug": "nekomata",
@@ -741,7 +1333,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/nekomata"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Physical dengan Dodge Counter dan Purr Energy.",
+      "role": "Attack (Physical): damage dari Dodge Counter dan EX Special.",
+      "pros": ["Damage naik dari Dodge Counter dan Quick Assist", "Cocok dengan tim Assault"],
+      "cons": ["Perlu Dodge yang tepat", "Mekanik Purr Energy"],
+      "coreSkill": {
+        "name": "Stealthy Paws",
+        "summary": "Dodge Counter atau Quick Assist yang mengenai menaikkan damage 30% selama 40 detik, dan ia mengumpulkan Purr Energy."
+      },
+      "additionalAbility": {
+        "name": "Catwalk",
+        "summary": "Bila ada rekan Support atau se-atribut/faksi: setelah Dodge atau Assault rekan, EX Special dan Dodge Counter menambah damage 35%."
+      },
+      "engines": [
+        "steel-cushion",
+        "heartstring-nocturne",
+        "cordis-germina",
+        "severed-innocence",
+        "starlight-engine"
+      ],
+      "discSets": ["woodpecker-electro", "puffer-electro"],
+      "synergy": ["Dialyn", "Seed", "Sunna", "Rina", "Astra Yao"],
+      "tips": ["Latih Perfect Dodge agar Dodge Counter sering muncul."]
+    }
   },
   {
     "slug": "norma",
@@ -752,7 +1369,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/norma"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Stun Fire dengan Tech Divide dan ciptaan; perlu waktu mempelajari.",
+      "role": "Stun (Fire): memakai ciptaan dan Bangboo untuk menumpuk Tech Divide pada musuh.",
+      "pros": ["Menaikkan Stun DMG musuh lewat stack", "CRIT Rate tinggi menambah Daze"],
+      "cons": ["Perlu CRIT Rate di atas 50%", "Mekanik ciptaan rumit"],
+      "coreSkill": {
+        "name": "Precise Guidance",
+        "summary": "Bila CRIT Rate di atas 50%, setiap 1% menambah CRIT DMG dan Daze EX Special, Special, serta Ultimate. ATK bertambah dari Sheer Force."
+      },
+      "additionalAbility": {
+        "name": "Advantage in Numbers",
+        "summary": "Bila ada rekan Attack, Rupture, atau se-faksi: serangan Norma, ciptaannya, dan Bangboo memasang stack Tech Divide."
+      },
+      "engines": [
+        "chief-sidekick",
+        "hellfire-gears",
+        "steam-oven",
+        "blazing-laurel",
+        "the-simmering-pot"
+      ],
+      "discSets": ["king-of-the-summit", "astral-voice"],
+      "synergy": ["Sunna", "Pyrois", "Soldier 11", "Cissia", "Orphie & Magus"],
+      "tips": ["Kejar CRIT Rate lebih dari 50%."]
+    }
   },
   {
     "slug": "orphie-and-magus",
@@ -763,7 +1405,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/orphie-and-magus"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Fire dengan Aftershock dan Bottled Heat.",
+      "role": "Attack (Fire): damage Aftershock dan serangan otomatis saat di luar lapangan.",
+      "pros": ["Bisa menyerang dari luar lapangan", "Aftershock DMG naik 42,5%"],
+      "cons": ["Butuh pengelolaan Bottled Heat", "Sinergi terbaik dengan Stun"],
+      "coreSkill": {
+        "name": "Taming Wind and Fire",
+        "summary": "CRIT Rate +12,5% dan Aftershock DMG +42,5%. Di luar lapangan ia otomatis memicu EX Special saat Energy cukup."
+      },
+      "additionalAbility": {
+        "name": "Forged in Flames",
+        "summary": "Bila ada rekan Stun atau Support: Aftershock dari Agent dengan Zeroed In mengabaikan 25% DEF."
+      },
+      "engines": [
+        "bellicose-blaze",
+        "heartstring-nocturne",
+        "severed-innocence",
+        "myriad-eclipse",
+        "cordis-germina"
+      ],
+      "discSets": ["shadow-harmony", "astral-voice"],
+      "synergy": ["Seed", "Trigger", "Ju Fufu", "Astra Yao", "Yuzuha"],
+      "tips": ["Siapkan Energy ≥ 60 agar serangan otomatis terpicu."]
+    }
   },
   {
     "slug": "pan-yinhu",
@@ -774,7 +1441,34 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/pan-yinhu"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Defense yang memberi buff Sheer Force kepada rekan; kit jelas.",
+      "role": "Defense (Physical): memberi Sheer Force kepada Agent berikutnya dan debuff Depleted Qi pada musuh.",
+      "pros": [
+        "Buff Sheer Force untuk Agent berikutnya",
+        "Debuff menambah damage terhadap musuh 20%"
+      ],
+      "cons": ["Terbaik di tim Rupture", "Damage pribadi terbatas"],
+      "coreSkill": {
+        "name": "Meridian Enlightenment",
+        "summary": "Setelah EX Special memicu Quick Assist, Agent berikutnya mendapat Meridian Flow: Sheer Force sebesar 9% ATK Pan Yinhu (maks 540) selama 25 detik."
+      },
+      "additionalAbility": {
+        "name": "Iron Stomach",
+        "summary": "Bila ada rekan Rupture atau se-faksi: Special Attack memasang Depleted Qi sehingga musuh menerima 20% damage lebih besar."
+      },
+      "engines": [
+        "tusks-of-fury",
+        "tremor-trigram-vessel",
+        "spring-embrace",
+        "peacekeeper-specialized"
+      ],
+      "discSets": ["astral-voice", "proto-punk", "swing-jazz"],
+      "synergy": ["Yixuan", "Manato", "Yidhari", "Banyue", "Lucia"],
+      "tips": ["Pasangkan dengan Rupture agar buff Sheer Force terpakai."]
+    }
   },
   {
     "slug": "phoenix",
@@ -785,7 +1479,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/phoenix"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Anomaly Fire dengan debuff Sear yang menambah CRIT untuk Anomaly.",
+      "role": "Anomaly (Fire): memasang Sear sehingga damage Anomaly bisa critical.",
+      "pros": ["Anomaly bisa CRIT lewat Sear", "Cocok di tim Anomaly"],
+      "cons": ["Butuh tim Anomaly", "Sistem Sear perlu dipahami"],
+      "coreSkill": {
+        "name": "Nirvana",
+        "summary": "Anomaly Proficiency naik 43. Saat rekan memberi damage Anomaly, musuh masuk Sear 20 detik; Anomaly pada musuh Sear bisa critical."
+      },
+      "additionalAbility": {
+        "name": "Krampus Ace",
+        "summary": "Bila ada rekan Anomaly atau se-faksi: Anomaly pada musuh Sear mendapat CRIT DMG tambahan 15%."
+      },
+      "engines": [
+        "plume-of-rebirth",
+        "angel-in-the-shell",
+        "electro-lip-gloss",
+        "flight-of-fancy",
+        "weeping-gemini"
+      ],
+      "discSets": ["freedom-blues", "chaos-jazz", "feathered-fate"],
+      "synergy": ["Velina", "Remielle", "Yuzuha"],
+      "tips": ["Pasang Sear sebelum rekan memicu Anomaly besar."]
+    }
   },
   {
     "slug": "piper",
@@ -796,7 +1515,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/piper"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Anomaly Physical dengan satu stack utama; alurnya sederhana.",
+      "role": "Anomaly (Physical): menumpuk Power untuk menaikkan Buildup dan damage tim.",
+      "pros": ["Buff damage tim saat stack penuh", "Mekanik Power mudah"],
+      "cons": ["Damage pribadi bukan terbaik", "Bergantung pada tim Anomaly"],
+      "coreSkill": {
+        "name": "Power Charge",
+        "summary": "EX Special dan Ultimate memberi stack Power (maks 20, 12 detik); tiap stack menambah Physical Anomaly Buildup Rate 2%."
+      },
+      "additionalAbility": {
+        "name": "Synced Acceleration",
+        "summary": "Bila ada rekan se-atribut atau se-faksi: pada 20 stack Power, damage seluruh tim naik 18%."
+      },
+      "engines": [
+        "practiced-perfection",
+        "sharpened-stinger",
+        "weeping-gemini",
+        "roaring-ride",
+        "electro-lip-gloss"
+      ],
+      "discSets": ["fanged-metal"],
+      "synergy": ["Velina", "Remielle", "Nangong Yu", "Yuzuha", "Vivian"],
+      "tips": ["Jaga 20 stack Power agar buff tim aktif."]
+    }
   },
   {
     "slug": "promeia",
@@ -807,7 +1551,35 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/promeia"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Anomaly Ice dengan Frostbite dan Thief of Flames.",
+      "role": "Anomaly (Ice): memakai EX Special untuk menaikkan Ice Anomaly Buildup dan memicu Frostbite.",
+      "pros": ["Buildup Ice meningkat saat EX Special", "Frostbite menambah damage"],
+      "cons": [
+        "Detail kit sebagian belum terbaca lengkap dari sumber",
+        "Butuh rekan Anomaly atau Support"
+      ],
+      "coreSkill": {
+        "name": "Thief of Flames",
+        "summary": "Core Passive berfokus pada stat awal dan serangan Ice; rincian efeknya perlu dicek di game."
+      },
+      "additionalAbility": {
+        "name": "Vessel of Ice",
+        "summary": "Bila ada rekan Anomaly atau Support: EX Special menambah Ice Anomaly Buildup Rate 30% selama 30 detik, dan Frostbite dari rekan menguatkannya."
+      },
+      "engines": [
+        "frostfall-sickle",
+        "fusion-compiler",
+        "angel-in-the-shell",
+        "electro-lip-gloss",
+        "weeping-gemini"
+      ],
+      "discSets": ["notes-from-the-chained"],
+      "synergy": ["Nangong Yu", "Vivian", "Yuzuha", "Sunna", "Lycaon"],
+      "tips": ["Pakai EX Special lebih dulu untuk membuka bonus Buildup."]
+    }
   },
   {
     "slug": "pulchra",
@@ -818,7 +1590,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/pulchra"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Stun dengan Hunter's Gait yang mudah diaktifkan.",
+      "role": "Stun (Physical): mengisi Daze dengan status Hunter's Gait dan debuff untuk tim.",
+      "pros": ["Daze +15% lewat Hunter's Gait", "Efek bertahan setelah berganti Agent"],
+      "cons": ["Paling cocok dengan Attack atau Rupture", "Kemampuan tim terbatas di luar itu"],
+      "coreSkill": {
+        "name": "Hunter's Instinct",
+        "summary": "EX Special, Assist Follow-Up, Chain Attack, atau Ultimate memasukkannya ke Hunter's Gait: Daze +15% selama 6 detik."
+      },
+      "additionalAbility": {
+        "name": "Business Partner",
+        "summary": "Bila ada rekan Attack, Rupture, atau se-faksi: serangan tertentu memasang debuff pada musuh."
+      },
+      "engines": [
+        "blazing-laurel",
+        "box-cutter",
+        "steam-oven",
+        "hellfire-gears",
+        "precious-fossilized-core"
+      ],
+      "discSets": ["king-of-the-summit", "astral-voice", "proto-punk"],
+      "synergy": ["Manato", "Yixuan", "Nekomata", "Soldier 11", "Corin"],
+      "tips": ["Aktifkan Hunter's Gait sebelum berganti Agent."]
+    }
   },
   {
     "slug": "pyrois",
@@ -829,7 +1626,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/pyrois"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Fire dengan Solar Prominence dan beberapa jenis Ultimate.",
+      "role": "Attack (Fire): mengumpulkan Solar Prominence untuk Ultimate dengan efek berbeda.",
+      "pros": ["Ultimate fleksibel", "CRIT DMG +40%"],
+      "cons": ["Kit rumit karena Ultimate bercabang", "Pilihan engine terbatas di sumber"],
+      "coreSkill": {
+        "name": "Radiant Chariot",
+        "summary": "Mengumpulkan Solar Prominence dari serangan dan waktu; Ultimate yang berbeda memberi efek berbeda."
+      },
+      "additionalAbility": {
+        "name": "Glorious Legion",
+        "summary": "Bila ada rekan Stun atau Support: CRIT DMG +40% dan Chain Attack memberi 300 Decibel."
+      },
+      "engines": ["sol-exuvia", "cordis-germina"],
+      "discSets": ["the-sky-ablaze", "puffer-electro"],
+      "synergy": ["Sunna", "Nicole", "Dialyn", "Ju Fufu", "Nangong Yu"],
+      "tips": ["Pelajari efek tiap Ultimate sebelum memilih."]
+    }
   },
   {
     "slug": "qingyi",
@@ -840,7 +1656,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/qingyi"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Stun Electric dengan stack Subjugation.",
+      "role": "Stun (Electric): mengisi Daze dan menambah Stun DMG Multiplier musuh lewat Subjugation.",
+      "pros": ["Menaikkan Stun DMG Multiplier musuh", "Cocok dengan tim Attack"],
+      "cons": ["Perlu menyelesaikan Finishing Strike", "Hasil terbaik dengan Attack"],
+      "coreSkill": {
+        "name": "Eternal Seasons",
+        "summary": "Finishing Strike dari Enchanted Moonlit Blossoms memasang hingga 20 stack Subjugation, tiap stack +2% Stun DMG Multiplier."
+      },
+      "additionalAbility": {
+        "name": "Three Verses of Farewell at Yang Pass",
+        "summary": "Bila ada rekan Attack atau se-faksi: Basic Attack menambah Daze 20%, dan Impact di atas 120 menambah ATK."
+      },
+      "engines": ["ice-jade-teapot", "the-restrained", "steam-oven", "precious-fossilized-core"],
+      "discSets": ["king-of-the-summit", "astral-voice", "proto-punk"],
+      "synergy": ["Zhu Yuan", "Harumasa", "Hugo", "Astra Yao", "Yuzuha"],
+      "tips": ["Selesaikan Finishing Strike agar stack Subjugation penuh."]
+    }
   },
   {
     "slug": "remielle",
@@ -851,7 +1686,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/remielle"],
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Anomaly Lumiflux dengan sistem Refringe dan Voidflare; baru dan rumit.",
+      "role": "Anomaly (Lumiflux): memperkuat Anomaly rekan lewat Refringe dan Voidflare.",
+      "pros": ["Menguatkan Anomaly rekan", "Buff ATK tim bila ada Anomaly"],
+      "cons": ["Atribut Lumiflux baru", "Mekanik rumit"],
+      "coreSkill": {
+        "name": "Temporal Patterns = Stilled Colors",
+        "summary": "Refringe Coefficient bergantung Anomaly Proficiency; reaksi Refringe pada rekan menghasilkan Voidflare."
+      },
+      "additionalAbility": {
+        "name": "Invitation to Bloom",
+        "summary": "Bila ada rekan Anomaly atau se-faksi: saat masuk, ATK seluruh tim naik berdasarkan jumlah Agent Anomaly di tim."
+      },
+      "engines": ["ode-of-resurrected-wings", "weeping-gemini"],
+      "discSets": ["feathered-fate"],
+      "synergy": ["Velina", "Aria", "Promeia", "Burnice", "Jane Doe"],
+      "tips": ["Isi tim dengan tiga Agent Anomaly agar buff maksimal."]
+    }
   },
   {
     "slug": "rina",
@@ -862,7 +1716,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/rina"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Support Electric yang menyerang lewat dua pendamping; alur sederhana.",
+      "role": "Support (Electric): memerintahkan Drusilla dan Anastella untuk menaikkan PEN Ratio tim.",
+      "pros": ["Menaikkan PEN Ratio tim", "Menambah durasi Shock"],
+      "cons": ["Kurang berguna di luar tim Electric/Shock", "Damage pribadi kecil"],
+      "coreSkill": {
+        "name": "Mini Destruction Partner",
+        "summary": "Saat memerintah Drusilla atau Anastella menyerang, PEN Ratio rekan naik 25% PEN Ratio Rina + 6% (maks 30%)."
+      },
+      "additionalAbility": {
+        "name": "Banquet of Perfection",
+        "summary": "Bila ada rekan se-atribut atau se-faksi: durasi Shock +3 detik, dan saat ada musuh Shock, Electric DMG tim +10%."
+      },
+      "engines": ["weeping-cradle", "kaboom-the-cannon"],
+      "discSets": ["moonlight-lullaby"],
+      "synergy": ["Yanagi", "Jane Doe", "Harumasa"],
+      "tips": ["Pasangkan dengan Agent Electric Anomaly atau Attack."]
+    }
   },
   {
     "slug": "robin",
@@ -873,7 +1746,31 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/robin"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Defense dengan Harmonic Shield; jelas tapi butuh tim Stun.",
+      "role": "Defense (Ether): memberi Harmonic Shield dan Decibel untuk tim.",
+      "pros": ["Shield untuk seluruh tim", "Memberi 3.000 Decibel saat masuk"],
+      "cons": ["Pilihan rekan sempit", "Damage pribadi terbatas"],
+      "coreSkill": {
+        "name": "Polyphonic Resonance",
+        "summary": "Skill tertentu memberi Harmonic Shield berdasarkan Max HP awal, hingga 12% Max HP total."
+      },
+      "additionalAbility": {
+        "name": "Rhythmic Resonance",
+        "summary": "Bila ada rekan Armorer atau Stun: mendapat 3.000 Decibel saat masuk, dan Agent Stun mendapat ATK tambahan."
+      },
+      "engines": [
+        "iridescent-starsong",
+        "tusks-of-fury",
+        "half-sugar-bunny",
+        "original-transmorpher"
+      ],
+      "discSets": ["bunny-in-wonderland"],
+      "synergy": ["Sunbringer", "Claret"],
+      "tips": ["Stack Max HP untuk Shield lebih besar."]
+    }
   },
   {
     "slug": "roxy",
@@ -884,7 +1781,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/roxy"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Stun Wind dengan Wind Energy; perlu pengelolaan Energy.",
+      "role": "Stun (Wind): mengisi Daze dan menaikkan Stun DMG Multiplier lewat serangan tim.",
+      "pros": ["Daze tinggi", "Menaikkan Stun DMG tim"],
+      "cons": ["Perlu pengaturan Energy", "Sumber informasi build terbatas"],
+      "coreSkill": {
+        "name": "Warm Night's Embrace",
+        "summary": "Mengumpulkan Wind Energy dari Energy yang dipakai; Energy Regen di atas 1,2 menambah ATK dan Impact."
+      },
+      "additionalAbility": {
+        "name": "Porcelloy Heart",
+        "summary": "Bila ada rekan Attack, Rupture, atau Armorer: damage naik 8% dan bertambah per level; serangan rekan menambah Stun."
+      },
+      "engines": ["crimson-moon-casket", "steam-oven", "hellfire-gears"],
+      "discSets": ["king-of-the-summit", "astral-voice"],
+      "synergy": ["Sigrid", "Pyrois", "Claret", "Sunna", "Rina"],
+      "tips": ["Kejar Energy Regen di atas 1,2."]
+    }
   },
   {
     "slug": "seed",
@@ -895,7 +1811,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/seed"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Electric dengan sistem Vanguard; perlu rekan Attack lain.",
+      "role": "Attack (Electric): bekerja berpasangan dengan Agent Attack lain sebagai Vanguard.",
+      "pros": ["Buff ATK dan CRIT DMG timbal balik", "Mengisi Energy untuk Vanguard"],
+      "cons": ["Wajib ada rekan Attack", "Mekanik Vanguard perlu dipahami"],
+      "coreSkill": {
+        "name": "Flower Chain Protocol",
+        "summary": "Rekan Attack dengan ATK tertinggi menjadi Vanguard; EX Special saling memberi ATK dan CRIT DMG."
+      },
+      "additionalAbility": {
+        "name": "Surprise Strike",
+        "summary": "Bila ada rekan Attack lain: saat aktif ia memulihkan 2 Energy Vanguard tiap 1 detik."
+      },
+      "engines": [
+        "cordis-germina",
+        "heartstring-nocturne",
+        "myriad-eclipse",
+        "zanshin-herb-case",
+        "riot-suppressor-mark-vi"
+      ],
+      "discSets": ["dawns-bloom", "woodpecker-electro", "hormone-punk"],
+      "synergy": ["Orphie & Magus", "Evelyn", "Nekomata", "Soldier 11", "Billy"],
+      "tips": ["Pilih Vanguard dengan ATK tertinggi."]
+    }
   },
   {
     "slug": "seth",
@@ -906,7 +1847,31 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/seth"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Defense Electric dengan Shield; mekanik mudah dan kuat.",
+      "role": "Defense (Electric): Shield pribadi dan penurunan RES Buildup musuh.",
+      "pros": ["Shield untuk dirinya sendiri", "Mudah dimainkan"],
+      "cons": ["Dukungan tim terbatas", "Sumber build sedikit"],
+      "coreSkill": {
+        "name": "Protector",
+        "summary": "EX Special memberi Shield sebesar 40% ATK awal (maks 3.000) selama 25 detik, dan Quick Assist/Chain Attack bisa memicu Shield."
+      },
+      "additionalAbility": {
+        "name": "High Spirit",
+        "summary": "Bila ada rekan se-atribut atau se-faksi: serangan tertentu menurunkan Anomaly Buildup RES musuh."
+      },
+      "engines": [
+        "peacekeeper-specialized",
+        "spring-embrace",
+        "bunny-band",
+        "original-transmorpher"
+      ],
+      "discSets": ["astral-voice", "swing-jazz", "proto-punk"],
+      "synergy": ["Jane Doe", "Yanagi"],
+      "tips": ["Gunakan di tim Electric untuk bonus penuh."]
+    }
   },
   {
     "slug": "severian",
@@ -917,7 +1882,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/severian"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Wind dengan Basic Attack khusus dan dodge otomatis.",
+      "role": "Attack (Wind): damage tinggi dari Basic Attack dan counter otomatis.",
+      "pros": ["CRIT DMG dan damage naik", "Bisa menghindar lewat Basic Attack"],
+      "cons": ["Butuh CRIT Rate tinggi", "Bonus lebih besar dengan rekan Wind"],
+      "coreSkill": {
+        "name": "Core Passive",
+        "summary": "CRIT DMG +30% dan damage +12,5%; bila ada rekan Wind lain, damage +15% lagi. Basic Attack: Swift Edge bisa menghindar bila tepat waktu."
+      },
+      "additionalAbility": {
+        "name": "Optimal Setup",
+        "summary": "Bila ada rekan Support, Stun, atau se-faksi: tiap 1% CRIT Rate menambah ATK 8,5 hingga CRIT Rate 100%."
+      },
+      "engines": [
+        "incarcerating-grip",
+        "cordis-germina",
+        "heartstring-nocturne",
+        "sol-exuvia",
+        "the-brimstone"
+      ],
+      "discSets": ["dawns-bloom", "woodpecker-electro", "hormone-punk"],
+      "synergy": ["Norma", "Roxy", "Dialyn", "Lycaon", "Rina"],
+      "tips": ["Kejar CRIT Rate mendekati 100%."]
+    }
   },
   {
     "slug": "sigrid",
@@ -928,7 +1918,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/sigrid"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Attack Ice dengan Unbridled Spear dan Aerial Patrol Spear.",
+      "role": "Attack (Ice): rangkaian serangan tombak dengan Aerial Patrol Spear.",
+      "pros": ["ATK naik sesuai level", "Bonus damage dari Aerial Patrol Spear"],
+      "cons": ["Mekanik tombak perlu dipelajari", "Butuh rekan Support atau Stun"],
+      "coreSkill": {
+        "name": "Sky Knight",
+        "summary": "Serangan tertentu dihitung sebagai Unbridled Spear dan memasukkannya ke Aerial Patrol Spear, membuka Basic Attack: Converging Spear."
+      },
+      "additionalAbility": {
+        "name": "Legion of the Skies",
+        "summary": "Bila ada rekan Support atau Stun: ATK +120 dan naik 12 per level (maks +840); damage lebih besar saat kondisi tertentu."
+      },
+      "engines": ["knights-extolment", "the-brimstone", "severed-innocence", "starlight-engine"],
+      "discSets": ["hormone-punk", "puffer-electro", "dawns-bloom"],
+      "synergy": ["Norma", "Dialyn", "Lycaon", "Sunna", "Rina"],
+      "tips": ["Jaga Aerial Patrol Spear aktif."]
+    }
   },
   {
     "slug": "soldier-11",
@@ -939,7 +1948,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/soldier-11"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Attack Fire dengan Fire Suppression; sederhana dan jelas.",
+      "role": "Attack (Fire): damage Fire dengan bonus terhadap musuh Stun.",
+      "pros": ["Mekanik sederhana", "Bonus damage besar saat musuh Stun"],
+      "cons": ["Butuh rekan se-atribut atau se-faksi", "Tidak punya utilitas tim"],
+      "coreSkill": {
+        "name": "Heatwave",
+        "summary": "Fire Suppression pada Basic Attack atau Dash Attack menambah damage 35%."
+      },
+      "additionalAbility": {
+        "name": "Fields of Fire",
+        "summary": "Bila ada rekan se-atribut atau se-faksi: Fire DMG +10%, ditambah 22,5% terhadap musuh Stun."
+      },
+      "engines": [
+        "heartstring-nocturne",
+        "cordis-germina",
+        "myriad-eclipse",
+        "severed-innocence",
+        "the-brimstone"
+      ],
+      "discSets": ["puffer-electro", "woodpecker-electro", "dawns-bloom"],
+      "synergy": ["Lighter", "Koleda", "Trigger", "Ju Fufu", "Pulchra"],
+      "tips": ["Serang saat musuh Stun untuk bonus penuh."]
+    }
   },
   {
     "slug": "sunbringer",
@@ -950,7 +1984,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/sunbringer"],
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Armorer dengan Gash dan Wishfire; baru dan kompleks.",
+      "role": "Armorer (Fire): damage Sharp berbasis DEF dengan Gash dan Wishfire.",
+      "pros": ["Damage berbasis DEF", "Buff untuk tim Armorer"],
+      "cons": ["Kit kompleks", "Butuh banyak komponen tim"],
+      "coreSkill": {
+        "name": "Dream Manifestation = Genesis Reconstruction",
+        "summary": "Semua damage skill adalah Sharp DMG yang memakai DEF sebagai multiplier. Sebagian menumpuk Gash, dan Wishfire bekerja saat Sunbringer aktif."
+      },
+      "additionalAbility": {
+        "name": "Mark of a Leader",
+        "summary": "Bila ada rekan Stun, Defense, atau Armorer: saat masuk atau memakai skill tertentu, Agent terkait mendapat buff."
+      },
+      "engines": [
+        "dragonfire-mirage",
+        "crimson-thirst",
+        "bloodmarrow-coffer",
+        "catty-luck",
+        "candlelit-scheme"
+      ],
+      "discSets": ["monument-of-the-star", "thorned-rose"],
+      "synergy": ["Robin", "Rina", "Roxy", "Norma", "Trigger"],
+      "tips": ["Pelajari Gash dan Wishfire lebih dulu."]
+    }
   },
   {
     "slug": "sunna",
@@ -961,7 +2020,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/sunna"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Support Ether dengan buff ATK dan Stun; jelas dan kuat.",
+      "role": "Support (Ether): buff ATK tim dan menaikkan Stun DMG Multiplier.",
+      "pros": ["Buff ATK untuk seluruh tim", "Menaikkan Stun DMG Multiplier"],
+      "cons": ["Butuh Agent Attack di tim", "Kurang optimal di tim Anomaly murni"],
+      "coreSkill": {
+        "name": "Cuteness Is Justice",
+        "summary": "Anggota dalam keadaan Angelic Chord-ination mendapat ATK sebesar 30% ATK awal Sunna (maks 525)."
+      },
+      "additionalAbility": {
+        "name": "Daydreamer's Counterpoint",
+        "summary": "Bila ada rekan Attack atau se-faksi: di dalam Ether Veil: Delusion Reprise, serangan menambah Stun DMG Multiplier musuh 30% selama 40 detik."
+      },
+      "engines": ["thoughtbop", "weeping-cradle", "kaboom-the-cannon", "unfettered-game-ball"],
+      "discSets": ["moonlight-lullaby"],
+      "synergy": ["Ye Shunguang", "Zhao", "Dialyn", "Billy", "Ellen"],
+      "tips": ["ATK awal 1.750 membuat buff mencapai maksimum."]
+    }
   },
   {
     "slug": "the-storyteller",
@@ -984,7 +2062,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/trigger"],
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Stun Electric dengan Aftershock; mudah dipelajari dan serbaguna.",
+      "role": "Stun (Electric): mengisi Daze lewat Aftershock dan menaikkan Stun DMG Multiplier.",
+      "pros": ["Stun DMG Multiplier naik tanpa musuh perlu Stun", "Cocok di banyak tim"],
+      "cons": ["Butuh CRIT Rate di atas 40%", "Bergantung pada pemicu Aftershock"],
+      "coreSkill": {
+        "name": "Soul-Searching Gaze",
+        "summary": "Aftershock yang mengenai menaikkan Stun DMG Multiplier musuh 20% selama 5 detik, meski musuh belum Stun."
+      },
+      "additionalAbility": {
+        "name": "Silver Lantern's Gaze",
+        "summary": "Bila ada rekan Attack atau se-atribut: CRIT Rate di atas 40% menambah Daze Aftershock 1,5% per 1% (maks 75%)."
+      },
+      "engines": [
+        "spectral-gaze",
+        "blazing-laurel",
+        "ice-jade-teapot",
+        "the-restrained",
+        "precious-fossilized-core"
+      ],
+      "discSets": ["king-of-the-summit", "astral-voice", "proto-punk"],
+      "synergy": ["Astra Yao", "Nicole", "Lucy", "Yuzuha", "Yanagi"],
+      "tips": ["Naikkan CRIT Rate di atas 40%."]
+    }
   },
   {
     "slug": "velina",
@@ -995,7 +2098,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/velina"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Anomaly Wind dengan Windswept dan Vortex; atribut baru.",
+      "role": "Anomaly (Wind): menerapkan Windswept dan Vortex dengan Energy Regen tinggi.",
+      "pros": ["Damage naik dari Energy Regen", "Anomaly Wind baru"],
+      "cons": ["Informasi build masih sedikit", "Butuh tim Anomaly"],
+      "coreSkill": {
+        "name": "Breeze in Bloom",
+        "summary": "Bila Energy Regen awal di atas 1,2, tiap tambahan 0,01 menaikkan damage 0,21% (maks 35%)."
+      },
+      "additionalAbility": {
+        "name": "Mystery Hunt",
+        "summary": "Bila ada rekan Anomaly atau se-atribut: damage Windswept dan Vortex +10%."
+      },
+      "engines": [
+        "joyau-dore",
+        "flamemaker-shaker",
+        "kaboom-the-cannon",
+        "weeping-gemini",
+        "boisterous-echoes"
+      ],
+      "discSets": ["wuthering-salon"],
+      "synergy": ["Phoenix", "Aria", "Jane Doe", "Burnice", "Grace"],
+      "tips": ["Kejar Energy Regen di atas 1,2."]
+    }
   },
   {
     "slug": "vivian",
@@ -1006,7 +2134,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/vivian"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Anomaly Ether dengan Guard Feather; mudah diikuti tapi butuh tim.",
+      "role": "Anomaly (Ether): menyerang otomatis saat rekan memicu Anomaly.",
+      "pros": ["Damage tambahan lewat Abloom", "Menyerang otomatis dari luar lapangan"],
+      "cons": ["Bergantung pada rekan yang memicu Anomaly", "Butuh Guard Feather"],
+      "coreSkill": {
+        "name": "Dirge of Destiny",
+        "summary": "Featherbloom pada musuh yang terkena Anomaly memicu Abloom: damage Anomaly tambahan berdasarkan Anomaly Proficiency."
+      },
+      "additionalAbility": {
+        "name": "Prophetic Tears",
+        "summary": "Bila ada rekan Anomaly atau se-atribut: tiap rekan memicu Anomaly, Vivian memakai 1 Guard Feather untuk melancarkan Featherbloom."
+      },
+      "engines": ["flight-of-fancy", "angel-in-the-shell", "weeping-gemini"],
+      "discSets": ["phaethons-melody"],
+      "synergy": ["Promeia", "Alice", "Velina", "Yanagi", "Grace"],
+      "tips": ["Gabungkan dengan Agent Anomaly agar Featherbloom sering terpicu."]
+    }
   },
   {
     "slug": "yanagi",
@@ -1017,7 +2164,26 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/yanagi"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Anomaly Electric dengan dua gaya (stance); butuh latihan.",
+      "role": "Anomaly (Electric): penerapan Anomaly cepat dan pendorong Disorder.",
+      "pros": ["Menambah damage Disorder", "Buildup tinggi setelah ganti stance"],
+      "cons": ["Perlu latihan berganti stance", "Bergantung tim Anomaly"],
+      "coreSkill": {
+        "name": "Lunar Eclipse",
+        "summary": "EX Special menaikkan multiplier Disorder 125 untuk Disorder yang dipicu rekan dan menambah Electric DMG."
+      },
+      "additionalAbility": {
+        "name": "Gessou",
+        "summary": "Bila ada rekan Anomaly atau se-atribut: setelah berganti stance, Tsukuyomi Kagura menambah Anomaly Buildup 45% selama 8 detik."
+      },
+      "engines": ["timeweaver", "weeping-gemini", "electro-lip-gloss"],
+      "discSets": ["chaos-jazz", "feathered-fate", "freedom-blues"],
+      "synergy": ["Nangong Yu", "Yuzuha", "Rina", "Remielle"],
+      "tips": ["Ganti stance sebelum memulai Buildup besar."]
+    }
   },
   {
     "slug": "ye-shunguang",
@@ -1028,8 +2194,27 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"],
-    "note": "Atribut belum pasti: sumber memakai ikon khusus yang belum dipetakan ke tujuh atribut resmi."
+    "sources": ["https://www.prydwen.gg/zenless/characters/ye-shunguang"],
+    "note": "Atribut belum pasti: sumber memakai ikon khusus yang belum dipetakan ke tujuh atribut resmi.",
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Attack baru dengan Qingming Sword Force dan Bearer; rumit.",
+      "role": "Attack: serangan pedang dengan Qingming Sword Force dan stack Bearer.",
+      "pros": ["Damage tinggi dari stack Bearer", "Memanfaatkan Ether Veil rekan"],
+      "cons": ["Atribut masih perlu diverifikasi", "Mekanik kompleks"],
+      "coreSkill": {
+        "name": "Burning Clarity",
+        "summary": "Serangan tertentu mengumpulkan Qingming Sword Force; kelebihan diubah menjadi stack Bearer (maks 3)."
+      },
+      "additionalAbility": {
+        "name": "Shadowtrace Flight",
+        "summary": "Bila ada rekan Support atau Defense: Ether Veil rekan memberi 3 Qingming Sword Force atau 3 stack Bearer."
+      },
+      "engines": ["cloudcleave-radiance", "the-brimstone", "severed-innocence", "starlight-engine"],
+      "discSets": ["white-water-ballad"],
+      "synergy": ["Dialyn", "Zhao", "Trigger", "Ju Fufu", "Seed"],
+      "tips": ["Perhatikan Ether Veil rekan untuk menambah resource."]
+    }
   },
   {
     "slug": "yidhari",
@@ -1040,7 +2225,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/yidhari"],
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Rupture Ice dengan Sheer Force dan Ether Veil; rumit.",
+      "role": "Rupture (Ice): damage Sheer Ice yang mengabaikan DEF.",
+      "pros": ["Damage Sheer mengabaikan DEF", "Bertahan lebih baik saat HP rendah"],
+      "cons": ["Mekanik rumit", "Sempit pilihan rekan"],
+      "coreSkill": {
+        "name": "Dreamscape Collection",
+        "summary": "Menambah Sheer Force dari Max HP; Ice DMG menjadi Sheer DMG. Mendapat Adrenaline saat masuk."
+      },
+      "additionalAbility": {
+        "name": "Narrative Completion",
+        "summary": "Bila ada rekan Stun atau Support: saat HP di bawah 50%, CRIT DMG +30% dan damage diterima -25%."
+      },
+      "engines": [
+        "krakens-cradle",
+        "grill-owisp",
+        "cauldron-of-clarity",
+        "qingming-birdcage",
+        "radiowave-journey"
+      ],
+      "discSets": ["yunkui-tales"],
+      "synergy": ["Lucia", "Pan Yinhu", "Dialyn", "Lycaon", "Ju Fufu"],
+      "tips": ["Stack Max HP untuk damage Sheer lebih besar."]
+    }
   },
   {
     "slug": "yixuan",
@@ -1051,8 +2261,33 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"],
-    "note": "Atribut belum pasti: sumber memakai ikon khusus yang belum dipetakan ke tujuh atribut resmi."
+    "sources": ["https://www.prydwen.gg/zenless/characters/yixuan"],
+    "note": "Atribut belum pasti: sumber memakai ikon khusus yang belum dipetakan ke tujuh atribut resmi.",
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Rupture dengan Auric Ink dan Adrenaline; mekanik khas.",
+      "role": "Rupture: damage Sheer dari Auric Ink dengan gauge Anomaly sendiri.",
+      "pros": ["Damage Sheer mengabaikan DEF", "Gauge Anomaly terpisah"],
+      "cons": ["Atribut masih perlu diverifikasi", "Kit kompleks"],
+      "coreSkill": {
+        "name": "Grandmaster of Mysticism",
+        "summary": "Menambah Sheer Force dari Max HP; Auric Ink DMG menjadi Sheer DMG dan memakai gauge Anomaly Buildup terpisah."
+      },
+      "additionalAbility": {
+        "name": "Auric Ink Undercurrent",
+        "summary": "Bila ada rekan Stun, Support, atau Defense: Ultimate rekan memulihkan Adrenaline, dan Perfect Assist memicu serangan lanjutan."
+      },
+      "engines": [
+        "qingming-birdcage",
+        "cauldron-of-clarity",
+        "radiowave-journey",
+        "puzzle-sphere",
+        "krakens-cradle"
+      ],
+      "discSets": ["yunkui-tales"],
+      "synergy": ["Lucia", "Pan Yinhu", "Dialyn", "Ju Fufu", "Trigger"],
+      "tips": ["Pakai Perfect Assist untuk memicu serangan lanjutan."]
+    }
   },
   {
     "slug": "yuzuha",
@@ -1063,7 +2298,32 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Support Anomaly dengan Sugar Points; kuat tapi mekanik perlu dipelajari.",
+      "role": "Support (Physical): buff ATK dan Anomaly Buildup untuk tim Anomaly.",
+      "pros": ["Buff terbaik untuk tim Anomaly", "Menaikkan ATK dan Buildup tim"],
+      "cons": ["Terbaik di tim Anomaly", "Perlu mengelola Sugar Points"],
+      "coreSkill": {
+        "name": "Whimsical Wonder",
+        "summary": "Mulai dengan 3 Sugar Points (maks 6). EX Special atau Ultimate memberi Tanuki Wish yang menaikkan ATK seluruh tim."
+      },
+      "additionalAbility": {
+        "name": "The More the Merrier",
+        "summary": "Bila ada rekan Anomaly atau se-faksi: Anomaly Mastery di atas 100 menambah Anomaly Buildup Rate rekan yang memegang Tanuki Wish hingga 20%."
+      },
+      "engines": [
+        "weeping-cradle",
+        "thoughtbop",
+        "metanukimorphosis",
+        "kaboom-the-cannon",
+        "unfettered-game-ball"
+      ],
+      "discSets": ["moonlight-lullaby", "astral-voice"],
+      "synergy": ["Velina", "Nangong Yu", "Jane Doe", "Piper", "Promeia"],
+      "tips": ["Jaga Tanuki Wish tetap aktif."]
+    }
   },
   {
     "slug": "zhao",
@@ -1074,6 +2334,25 @@
     "patch": "3.4",
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
-    "sources": ["https://www.prydwen.gg/zenless/characters"]
+    "sources": ["https://www.prydwen.gg/zenless/characters/zhao"],
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Defense Ice dengan Frostbite Points dan buff tim di Ether Veil.",
+      "role": "Defense (Ice): buff DMG tim di Ether Veil dan Frostbite.",
+      "pros": ["Buff DMG tim dari Ether Veil", "CRIT Rate naik dari Max HP"],
+      "cons": ["Perlu Max HP besar", "Butuh Ether Veil aktif"],
+      "coreSkill": {
+        "name": "Ideal Colleague",
+        "summary": "CRIT Rate bertambah 0,8% per 1.000 Max HP awal. Memegang Frostbite Points hingga 100."
+      },
+      "additionalAbility": {
+        "name": "Crystallization",
+        "summary": "Bila ada rekan Attack, Anomaly, atau Support: saat Zhao di Ether Veil, DMG tim +10%, naik bila Max HP awal melebihi 15.000."
+      },
+      "engines": ["half-sugar-bunny", "tusks-of-fury", "original-transmorpher"],
+      "discSets": ["bunny-in-wonderland", "astral-voice"],
+      "synergy": ["Ye Shunguang", "Nekomata", "Ellen", "Seed", "Yanagi"],
+      "tips": ["Naikkan Max HP agar buff tim lebih besar."]
+    }
   }
 ]

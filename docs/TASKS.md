@@ -46,7 +46,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T3.3 `AgentCard`, `AttributeBadge`, `SpecialtyBadge`, `RarityBadge`, `PatchBadge` (M)
 - [x] T3.4 Halaman daftar Agent + `FilterBar` (atribut, spesialisasi, rarity, faction) (M)
 - [x] T3.5 Halaman detail Agent (skor pemula, peran, tips, rekomendasi) (L)
-- [~] T3.6 Lengkapi seluruh roster (bertahap, 66+ Agent) (L, berulang). Sebagian: 66 entri data dasar ada; detail baru 10 Agent, faksi baru 10 (sisanya perlu scraping tambahan)
+- [~] T3.6 Lengkapi seluruh roster (bertahap, 66+ Agent) (L, berulang). Sebagian: 66 entri data dasar ada; detail 64 Agent (Kafka dan The Storyteller belum, sumber belum merilis kit); faksi baru 10 (sisanya perlu scraping tambahan)
 
 ## Fase 4: Bab lanjutan dan database pendukung (M2)
 
