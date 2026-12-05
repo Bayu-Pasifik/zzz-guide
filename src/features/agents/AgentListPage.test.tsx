@@ -2,6 +2,7 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import AgentListPage from './AgentListPage'
+import { agents } from './agents'
 
 const setup = (url = '/agent') =>
   render(
@@ -12,12 +13,14 @@ const setup = (url = '/agent') =>
 
 test('menampilkan semua Agent lalu menyaring lewat dropdown', async () => {
   setup()
-  expect(screen.getByText(/10 dari 10 Agent/)).toBeInTheDocument()
+  const total = agents.length
+  expect(screen.getByText(new RegExp(`${total} dari ${total} Agent`))).toBeInTheDocument()
   await userEvent.selectOptions(screen.getByLabelText('Atribut'), 'ice')
-  expect(screen.getByText(/3 dari 10 Agent/)).toBeInTheDocument()
+  const ice = agents.filter((a) => a.attribute === 'ice').length
+  expect(screen.getByText(new RegExp(`${ice} dari ${total} Agent`))).toBeInTheDocument()
 })
 
 test('filter dibaca dari URL dan keadaan kosong punya pesan', () => {
-  setup('/agent?attribute=wind')
+  setup('/agent?q=zzzzzz')
   expect(screen.getByText(/Tidak ada Agent yang cocok/)).toBeInTheDocument()
 })

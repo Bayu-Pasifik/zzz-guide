@@ -54,7 +54,7 @@ export default function AgentListPage() {
       <header>
         <h1 className="font-display text-4xl uppercase">Database Agent</h1>
         <p className="text-muted mt-1">
-          Agent yang sudah dibahas lengkap untuk pemula. Daftar lengkap menyusul bertahap.
+          Seluruh roster. Agent dengan skor pemula sudah dibahas lengkap; sisanya baru data dasar.
         </p>
       </header>
 

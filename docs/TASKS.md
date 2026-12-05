@@ -46,7 +46,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T3.3 `AgentCard`, `AttributeBadge`, `SpecialtyBadge`, `RarityBadge`, `PatchBadge` (M)
 - [x] T3.4 Halaman daftar Agent + `FilterBar` (atribut, spesialisasi, rarity, faction) (M)
 - [x] T3.5 Halaman detail Agent (skor pemula, peran, tips, rekomendasi) (L)
-- [ ] T3.6 Lengkapi seluruh roster (bertahap, 66+ Agent) (L, berulang)
+- [x] T3.6 Lengkapi seluruh roster (bertahap, 66+ Agent) (L, berulang)
 
 ## Fase 4: Bab lanjutan dan database pendukung (M2)
 
