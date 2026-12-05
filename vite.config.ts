@@ -6,6 +6,12 @@ import remarkFrontmatter from 'remark-frontmatter'
 import remarkMdxFrontmatter from 'remark-mdx-frontmatter'
 import rehypeSlug from 'rehype-slug'
 import path from 'node:path'
+import { readFileSync } from 'node:fs'
+import remarkGlossary from './plugins/remark-glossary'
+
+const glossaryTerms = JSON.parse(
+  readFileSync(path.resolve(import.meta.dirname, 'src/data/glossary.json'), 'utf8'),
+)
 
 export default defineConfig({
   base: '/zzz-guide/',
@@ -13,7 +19,11 @@ export default defineConfig({
     {
       enforce: 'pre',
       ...mdx({
-        remarkPlugins: [remarkFrontmatter, [remarkMdxFrontmatter, { name: 'frontmatter' }]],
+        remarkPlugins: [
+          remarkFrontmatter,
+          [remarkMdxFrontmatter, { name: 'frontmatter' }],
+          [remarkGlossary, { terms: glossaryTerms }],
+        ],
         rehypePlugins: [rehypeSlug],
       }),
     },
@@ -25,6 +35,6 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     setupFiles: ['./src/test-setup.ts'],
-    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'],
+    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts', 'plugins/**/*.test.ts'],
   },
 })
