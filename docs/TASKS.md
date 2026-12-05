@@ -57,7 +57,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T4.5 Bab 11 Ekonomi dan Gacha: mata uang, pity, banner, strategi hemat (L)
 - [x] T4.6 Bab 12 Rutinitas harian dan mingguan (M)
 - [x] T4.7 Bab 13 Kesalahan umum pemula (S)
-- [ ] T4.8 Data + halaman W-Engine (list, detail) (L)
+- [x] T4.8 Data + halaman W-Engine (list, detail) (L)
 - [ ] T4.9 Data + halaman Drive Disc (list, detail) (L)
 - [ ] T4.10 Data + halaman Bangboo (list, detail) (M)
 - [ ] T4.11 Verifikasi bab 7-13 dan data di in-game; catat patch (M)
