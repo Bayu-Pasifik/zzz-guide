@@ -97,5 +97,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "09-bangboo.mdx"
+  },
+  {
+    "slug": "mode-game",
+    "order": 10,
+    "title": "Mode game",
+    "summary": "Story, Hollow Zero, Shiyu Defense, Deadly Assault, Notorious Hunt, dan stage sumber daya: apa fungsinya dan kapan dikerjakan.",
+    "readMinutes": 7,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "10-mode-game.mdx"
   }
 ]
