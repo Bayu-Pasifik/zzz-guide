@@ -30,7 +30,7 @@ export const routes: RouteObject[] = [
         ...page(() => import('../features/pull/PullCalculatorPage')),
       },
       { path: 'pengaturan', ...page(() => import('../features/settings/SettingsPage')) },
-      { path: 'tentang', ...page(() => import('../pages/Placeholder')) },
+      { path: 'tentang', ...page(() => import('../pages/About')) },
       { path: '*', ...page(() => import('../pages/NotFound')) },
     ],
   },
