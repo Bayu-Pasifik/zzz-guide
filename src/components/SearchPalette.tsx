@@ -44,7 +44,7 @@ export default function SearchPalette() {
         ref={openerRef}
         type="button"
         onClick={() => setOpen(true)}
-        aria-label="Cari (Ctrl+K)"
+        aria-keyshortcuts="Control+K"
         aria-haspopup="dialog"
         className="border-border text-muted hover:text-text rounded-sm border px-3 py-2 text-sm"
       >

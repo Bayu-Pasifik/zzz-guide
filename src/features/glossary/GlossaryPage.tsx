@@ -73,18 +73,18 @@ export default function GlossaryPage() {
       {list.length === 0 ? (
         <p className="mt-6">Tidak ada istilah yang cocok. Coba kata lain.</p>
       ) : (
-        <dl className="mt-4 space-y-3">
+        <ul className="mt-4 space-y-3">
           {list.map((t, i) => {
             const letter = t.term[0].toUpperCase()
             const showLetter = i === 0 || list[i - 1].term[0].toUpperCase() !== letter
             return (
-              <div key={t.id}>
+              <li key={t.id}>
                 {showLetter && (
                   <p className="font-display text-accent mt-4 text-2xl" aria-hidden="true">
                     {letter}
                   </p>
                 )}
-                <div
+                <dl
                   id={`istilah-${t.id}`}
                   className={`border-border bg-surface rounded-md border p-4 ${fokus === t.id ? 'ring-accent ring-2' : ''}`}
                 >
@@ -116,11 +116,11 @@ export default function GlossaryPage() {
                       </span>
                     )}
                   </dd>
-                </div>
-              </div>
+                </dl>
+              </li>
             )
           })}
-        </dl>
+        </ul>
       )}
     </section>
   )

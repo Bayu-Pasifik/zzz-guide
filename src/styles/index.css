@@ -178,3 +178,14 @@ html[data-font='xl'] {
   transition-duration: 0.001ms !important;
   scroll-behavior: auto !important;
 }
+
+/* Tema terang: warna atribut digelapkan agar teks lencana memenuhi kontras 4.5:1 */
+[data-theme='light'] {
+  --attr-physical: #7d5a0c;
+  --attr-fire: #b73a0b;
+  --attr-ice: #0a6488;
+  --attr-electric: #2447c4;
+  --attr-ether: #8024b8;
+  --attr-wind: #0d6e42;
+  --attr-lumiflux: #7a5f00;
+}
