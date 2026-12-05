@@ -1,0 +1,6 @@
+{
+  "_catatan": "Peta slug ke gambar. Kosong sengaja: situs belum memakai gambar resmi game (lihat docs/DECISIONS.md T0.2). Tambahkan entri {src, license, attribution} hanya jika izin penggunaan sudah jelas.",
+  "agents": {},
+  "bangboo": {},
+  "engines": {}
+}

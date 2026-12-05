@@ -42,7 +42,7 @@ Acuan: PRD.md, DESIGN.md.
 ## Fase 3: Database Agent (M1-M2)
 
 - [x] T3.1 Skema dan data Agent MVP (8-10 Agent) + sumber (L)
-- [ ] T3.2 Manifest aset gambar + komponen `Image` dengan fallback (M)
+- [x] T3.2 Manifest aset gambar + komponen `Image` dengan fallback (M)
 - [ ] T3.3 `AgentCard`, `AttributeBadge`, `SpecialtyBadge`, `RarityBadge`, `PatchBadge` (M)
 - [ ] T3.4 Halaman daftar Agent + `FilterBar` (atribut, spesialisasi, rarity, faction) (M)
 - [ ] T3.5 Halaman detail Agent (skor pemula, peran, tips, rekomendasi) (L)
