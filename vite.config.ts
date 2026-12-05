@@ -2,6 +2,7 @@ import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import mdx from '@mdx-js/rollup'
+import { VitePWA } from 'vite-plugin-pwa'
 import remarkFrontmatter from 'remark-frontmatter'
 import remarkMdxFrontmatter from 'remark-mdx-frontmatter'
 import rehypeSlug from 'rehype-slug'
@@ -29,6 +30,27 @@ export default defineConfig({
     },
     react({ include: /\.(jsx|tsx|mdx)$/ }),
     tailwindcss(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      includeAssets: ['favicon.svg', 'robots.txt'],
+      manifest: {
+        name: 'Panduan Pemula ZZZ',
+        short_name: 'ZZZ Starter',
+        description: 'Panduan pemula Zenless Zone Zero dalam bahasa Indonesia.',
+        lang: 'id',
+        start_url: './',
+        scope: './',
+        display: 'standalone',
+        background_color: '#0b0c10',
+        theme_color: '#0b0c10',
+        icons: [
+          { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: { globPatterns: ['**/*.{js,css,html,svg,png,woff2}'] },
+    }),
   ],
   resolve: { alias: { '@': path.resolve(import.meta.dirname, 'src') } },
   test: {
