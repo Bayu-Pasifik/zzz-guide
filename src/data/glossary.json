@@ -138,12 +138,12 @@
     "short": "Pendamping kecil sebagai anggota tim keempat; punya skill aktif, pasif, dan Chain Attack sendiri.",
     "long": "Bangboo didapat dari banner khusus memakai Boopon. Mereka menambah Daze dan anomaly buildup tetapi tidak bisa memicu Stun atau efek anomali sendiri.",
     "category": "perlengkapan",
-    "related": ["chain-attack"]
+    "related": ["boopon", "chain-attack"]
   },
   {
     "id": "daze",
     "term": "Daze",
-    "aliases": ["Impact"],
+    "aliases": [],
     "short": "Meter yang naik saat musuh dipukul. Bila penuh (100%), musuh Stun.",
     "category": "combat",
     "related": ["stun", "chain-attack"]
@@ -254,5 +254,325 @@
     "short": "Terjadi saat anomali kedua menimpa anomali pertama dalam 10 detik; memicu ledakan damage dari anomali pertama.",
     "category": "combat",
     "related": ["anomaly"]
+  },
+  {
+    "id": "basic-attack",
+    "term": "Basic Attack",
+    "aliases": ["Serangan dasar"],
+    "short": "Rangkaian pukulan utama (biasanya 3 sampai 5 hit); sumber damage dan energi yang konsisten.",
+    "category": "combat",
+    "related": ["special-attack", "dash-attack"]
+  },
+  {
+    "id": "special-attack",
+    "term": "Special Attack",
+    "aliases": ["Special"],
+    "short": "Skill khas Agent tanpa cooldown. Versi biasa jarang berguna; versi EX jauh lebih kuat.",
+    "category": "combat",
+    "related": ["ex-special"]
+  },
+  {
+    "id": "dash-attack",
+    "term": "Dash Attack",
+    "aliases": [],
+    "short": "Serangan dasar yang dilakukan saat dodge.",
+    "category": "combat",
+    "related": ["basic-attack", "dodge-counter"]
+  },
+  {
+    "id": "assist-point",
+    "term": "Assist Point",
+    "aliases": [],
+    "short": "Poin yang dipakai Perfect Assist. Habis berarti Agent yang masuk hanya melakukan Perfect Dodge; Chain Attack memulihkannya.",
+    "category": "combat",
+    "related": ["perfect-assist"]
+  },
+  {
+    "id": "impact",
+    "term": "Impact",
+    "aliases": [],
+    "short": "Stat yang menentukan seberapa banyak Daze terkumpul tiap serangan mengenai musuh.",
+    "category": "combat",
+    "related": ["daze", "stun"]
+  },
+  {
+    "id": "anomaly-buildup",
+    "term": "Anomaly Buildup",
+    "aliases": ["Buildup"],
+    "short": "Akumulasi damage elemen pada musuh; bila penuh, anomali sesuai atribut terpicu.",
+    "category": "combat",
+    "related": ["anomaly", "anomaly-mastery"]
+  },
+  {
+    "id": "anomaly-mastery",
+    "term": "Anomaly Mastery",
+    "aliases": [],
+    "short": "Stat yang mempercepat penumpukan Anomaly Buildup.",
+    "category": "combat",
+    "related": ["anomaly-buildup", "anomaly-proficiency"]
+  },
+  {
+    "id": "anomaly-proficiency",
+    "term": "Anomaly Proficiency",
+    "aliases": [],
+    "short": "Stat yang memperbesar damage anomali.",
+    "category": "combat",
+    "related": ["anomaly-mastery"]
+  },
+  {
+    "id": "shock",
+    "term": "Shock",
+    "aliases": [],
+    "short": "Anomali Electric: damage tambahan setiap musuh terkena serangan; musuh Machine tidak bisa bergerak.",
+    "category": "combat",
+    "related": ["anomaly"]
+  },
+  {
+    "id": "burn",
+    "term": "Burn",
+    "aliases": [],
+    "short": "Anomali Fire: damage berkala; musuh Organic tidak bisa bergerak saat terbakar.",
+    "category": "combat",
+    "related": ["anomaly"]
+  },
+  {
+    "id": "assault",
+    "term": "Assault",
+    "aliases": [],
+    "short": "Anomali Physical: satu hit besar yang menginterupsi musuh dan menambah Daze yang diterima.",
+    "category": "combat",
+    "related": ["anomaly"]
+  },
+  {
+    "id": "freeze",
+    "term": "Freeze",
+    "aliases": ["Frostbite", "Shatter"],
+    "short": "Anomali Ice: musuh tidak bisa beraksi lalu terkena ledakan Shatter; Frostbite menaikkan CRIT DMG yang diterima.",
+    "category": "combat",
+    "related": ["anomaly"]
+  },
+  {
+    "id": "corruption",
+    "term": "Corruption",
+    "aliases": [],
+    "short": "Anomali Ether: damage tambahan setiap musuh terkena serangan.",
+    "category": "combat",
+    "related": ["anomaly"]
+  },
+  {
+    "id": "crit-rate",
+    "term": "CRIT Rate",
+    "aliases": ["Crit Rate"],
+    "short": "Peluang serangan menjadi critical hit.",
+    "category": "dasar",
+    "related": ["crit-dmg"]
+  },
+  {
+    "id": "crit-dmg",
+    "term": "CRIT DMG",
+    "aliases": ["Crit DMG"],
+    "short": "Pengali damage saat critical hit.",
+    "category": "dasar",
+    "related": ["crit-rate"]
+  },
+  {
+    "id": "pen-ratio",
+    "term": "PEN Ratio",
+    "aliases": ["PEN"],
+    "short": "Persentase DEF musuh yang diabaikan oleh serangan.",
+    "category": "dasar",
+    "related": []
+  },
+  {
+    "id": "sub-stat",
+    "term": "Sub-stat",
+    "aliases": ["Substat"],
+    "short": "Stat acak tambahan pada Drive Disk, hingga 4 buah.",
+    "category": "perlengkapan",
+    "related": ["drive-disk", "main-stat"]
+  },
+  {
+    "id": "battery-charge",
+    "term": "Battery Charge",
+    "aliases": ["Battery", "Stamina"],
+    "short": "Stamina ZZZ: terisi 1 poin per 6 menit, batas simpan 240. Dipakai untuk stage sumber daya.",
+    "category": "ekonomi",
+    "related": ["combat-simulation"]
+  },
+  {
+    "id": "dennies",
+    "term": "Dennies",
+    "aliases": ["Denny"],
+    "short": "Mata uang dalam game untuk upgrade skill, level, dan sebagainya.",
+    "category": "ekonomi",
+    "related": []
+  },
+  {
+    "id": "polychrome",
+    "term": "Polychrome",
+    "aliases": [],
+    "short": "Mata uang gacha: 160 Polychrome bisa ditukar dengan 1 Master Tape atau Encrypted Master Tape.",
+    "category": "gacha",
+    "related": ["master-tape", "signal-search"]
+  },
+  {
+    "id": "signal-search",
+    "term": "Signal Search",
+    "aliases": ["Gacha", "Banner"],
+    "short": "Nama gacha di ZZZ. Ada banner Agent, W-Engine, dan Bangboo.",
+    "category": "gacha",
+    "related": ["master-tape", "pity"]
+  },
+  {
+    "id": "master-tape",
+    "term": "Master Tape",
+    "aliases": [],
+    "short": "Tiket gacha untuk banner Stable Channel dan Beginner.",
+    "category": "gacha",
+    "related": ["encrypted-master-tape", "polychrome"]
+  },
+  {
+    "id": "encrypted-master-tape",
+    "term": "Encrypted Master Tape",
+    "aliases": [],
+    "short": "Tiket gacha untuk banner Exclusive (Agent) dan banner W-Engine.",
+    "category": "gacha",
+    "related": ["master-tape"]
+  },
+  {
+    "id": "boopon",
+    "term": "Boopon",
+    "aliases": [],
+    "short": "Mata uang khusus banner Bangboo; didapat dari misi dan mode, tidak bisa dibeli dengan uang asli.",
+    "category": "gacha",
+    "related": ["bangboo", "signal-search"]
+  },
+  {
+    "id": "pity",
+    "term": "Pity",
+    "aliases": ["Garansi"],
+    "short": "Garansi gacha: bila tidak mendapat S setelah sekian tarikan, tarikan berikutnya dijamin S. Agent: 90, W-Engine dan Bangboo: 80.",
+    "category": "gacha",
+    "related": ["rate-up", "signal-search"]
+  },
+  {
+    "id": "rate-up",
+    "term": "Rate-up",
+    "aliases": ["Featured"],
+    "short": "Karakter atau W-Engine unggulan banner. Dapat S pertama: sekitar 50% (Agent) atau 75% (W-Engine) adalah unggulan; jika kalah, S berikutnya pasti unggulan.",
+    "category": "gacha",
+    "related": ["pity"]
+  },
+  {
+    "id": "residual-signal",
+    "term": "Residual Signal",
+    "aliases": ["En-Nies"],
+    "short": "Mata uang hasil gacha (duplikat atau W-Engine/Bangboo) untuk ditukar di Signal Shop.",
+    "category": "gacha",
+    "related": ["signal-search"]
+  },
+  {
+    "id": "combat-simulation",
+    "term": "Combat Simulation",
+    "aliases": [],
+    "short": "Stage sumber daya dasar (EXP, bahan Ascension, bahan skill). Biaya 20 Battery per run.",
+    "category": "mode",
+    "related": ["battery-charge"]
+  },
+  {
+    "id": "routine-cleanup",
+    "term": "Routine Cleanup",
+    "aliases": [],
+    "short": "Stage untuk menggarap Drive Disk. Biaya 60 Battery per stage.",
+    "category": "mode",
+    "related": ["drive-disk", "battery-charge"]
+  },
+  {
+    "id": "expert-challenge",
+    "term": "Expert Challenge",
+    "aliases": [],
+    "short": "Stage bos untuk bahan Ascension dan Core Skill. Biaya 40 Battery.",
+    "category": "mode",
+    "related": ["core-skill"]
+  },
+  {
+    "id": "notorious-hunt",
+    "term": "Notorious Hunt",
+    "aliases": ["Reckless Challenge"],
+    "short": "Bos mingguan untuk bahan Advanced Core Skill dan EXP W-Engine; tiga run bersubsidi per minggu.",
+    "category": "mode",
+    "related": ["core-skill"]
+  },
+  {
+    "id": "shiyu-defense",
+    "term": "Shiyu Defense",
+    "aliases": [],
+    "short": "Mode endgame: kalahkan musuh dalam batas waktu, 0 sampai 3 bintang. Hadiah Polychrome besar per stage.",
+    "category": "mode",
+    "related": ["deadly-assault"]
+  },
+  {
+    "id": "hollow-zero",
+    "term": "Hollow Zero",
+    "aliases": [],
+    "short": "Mode roguelike: pilih 3 Agent, kumpulkan buff acak, kalahkan bos zona akhir. Tidak memakai Battery.",
+    "category": "mode",
+    "related": ["shiyu-defense"]
+  },
+  {
+    "id": "deadly-assault",
+    "term": "Deadly Assault",
+    "aliases": [],
+    "short": "Mode endgame berotasi: 3 tim berisi 3 Agent melawan satu bos dalam waktu terbatas.",
+    "category": "mode",
+    "related": ["shiyu-defense"]
+  },
+  {
+    "id": "rally-commission",
+    "term": "Rally Commission",
+    "aliases": [],
+    "short": "Mode mingguan berisi tantangan tempur; stage mingguan terbuka setelah dua stage awal.",
+    "category": "mode",
+    "related": []
+  },
+  {
+    "id": "errands",
+    "term": "Errands",
+    "aliases": [],
+    "short": "Komisi harian termudah: login, kopi, kartu gosok, Video Store. Memberi Polychrome dan bahan.",
+    "category": "ekonomi",
+    "related": ["battery-charge"]
+  },
+  {
+    "id": "inter-knot-level",
+    "term": "Inter-Knot Level",
+    "aliases": ["Account Level", "Level akun"],
+    "short": "Level akunmu. Fitur dan set Drive Disk yang lebih baik terbuka saat level naik (sekitar level 40 untuk garap Disk).",
+    "category": "dasar",
+    "related": ["drive-disk"]
+  },
+  {
+    "id": "video-store",
+    "term": "Video Store",
+    "aliases": [],
+    "short": "Toko video yang dibuka sekali sehari lewat Bangboo 18; sumber Dennies pasif dan hadiah lain.",
+    "category": "ekonomi",
+    "related": ["errands"]
+  },
+  {
+    "id": "trust",
+    "term": "Trust",
+    "aliases": ["Trust Invitation"],
+    "short": "Ajak Agent lewat Knock Knock tiap hari untuk menaikkan Trust; Agent yang Trusted memberi 80 Polychrome.",
+    "category": "ekonomi",
+    "related": ["errands"]
+  },
+  {
+    "id": "investigator-log",
+    "term": "Investigator Log",
+    "aliases": [],
+    "short": "Bahan untuk menaikkan level Agent.",
+    "category": "ekonomi",
+    "related": ["ascension"]
   }
 ]

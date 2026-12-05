@@ -36,7 +36,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T2.9 Bab 5 Anomaly dan Disorder (M)
 - [x] T2.10 Bab 6 Tim dan sinergi: Quick Assist, Defensive Assist, faction (M)
 - [x] T2.11 Beranda + halaman daftar bab + progres ring (M)
-- [ ] T2.12 Isi glosarium minimal 60 istilah (L)
+- [x] T2.12 Isi glosarium minimal 60 istilah (L)
 - [ ] T2.13 Verifikasi akurasi bab 1-6 di in-game, isi `patch` dan `verifiedAt` (M)
 
 ## Fase 3: Database Agent (M1-M2)
