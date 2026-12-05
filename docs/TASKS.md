@@ -54,7 +54,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T4.2 Bab 8 W-Engine dan Drive Disc: slot, set, main/sub stat (L)
 - [x] T4.3 Bab 9 Bangboo (M)
 - [x] T4.4 Bab 10 Mode game: Story, Hollow Zero, Shiyu Defense, Deadly Assault, Notorious Hunt (L)
-- [ ] T4.5 Bab 11 Ekonomi dan Gacha: mata uang, pity, banner, strategi hemat (L)
+- [x] T4.5 Bab 11 Ekonomi dan Gacha: mata uang, pity, banner, strategi hemat (L)
 - [ ] T4.6 Bab 12 Rutinitas harian dan mingguan (M)
 - [ ] T4.7 Bab 13 Kesalahan umum pemula (S)
 - [ ] T4.8 Data + halaman W-Engine (list, detail) (L)

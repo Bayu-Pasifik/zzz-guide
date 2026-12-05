@@ -108,5 +108,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "10-mode-game.mdx"
+  },
+  {
+    "slug": "ekonomi-dan-gacha",
+    "order": 11,
+    "title": "Ekonomi dan gacha",
+    "summary": "Mata uang, banner, pity, dan strategi hemat supaya tarikanmu tidak terbuang.",
+    "readMinutes": 8,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "11-ekonomi-dan-gacha.mdx"
   }
 ]
