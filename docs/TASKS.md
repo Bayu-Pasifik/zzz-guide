@@ -77,7 +77,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T6.3 Code-splitting per rute, budget JS < 150 KB gzip (M)
 - [~] T6.4 SEO: meta per halaman, sitemap, robots, prerender bab (M). Sebagian: meta per halaman, sitemap (alamat hash), robots, OG selesai; prerender bab belum karena router berbasis hash (butuh router riwayat + 404.html untuk Pages)
 - [x] T6.5 PWA: manifest, service worker, offline baca (M)
-- [ ] T6.6 Lighthouse CI di pipeline (mobile >= 90 Performance, >= 95 A11y) (S)
+- [x] T6.6 Lighthouse CI di pipeline (mobile >= 90 Performance, >= 95 A11y) (S)
 - [ ] T6.7 e2e: alur pemula (beranda > bab 1 > kuis > progres tersimpan) (M)
 - [ ] T6.8 Uji manual di HP (Android/iOS) dan browser utama (S)
 - [ ] T6.9 Halaman Tentang: sumber, atribusi, disclaimer fan site (S)
