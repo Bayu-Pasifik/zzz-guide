@@ -9,6 +9,7 @@ export const routes: RouteObject[] = [
   {
     path: '/',
     element: <AppShell />,
+    hydrateFallbackElement: <p className="text-muted p-6">Memuat…</p>,
     children: [
       { index: true, ...page(() => import('../pages/Home')) },
       { path: 'mulai', ...page(() => import('../features/learn/LearnPage')) },
@@ -32,4 +33,4 @@ export const routes: RouteObject[] = [
   },
 ]
 
-export const router = createHashRouter(routes)
+export const router = createHashRouter(routes, {})
