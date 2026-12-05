@@ -1,0 +1,835 @@
+[
+  {
+    "slug": "agent-gulliver",
+    "name": "Agent Gulliver",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "tiga tembakan tembus, Electric, mengumpulkan buildup Electric"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ karakter Section 6, DMG naik 45% terhadap musuh Shock; terhadap anomali non-Electric buildup 100% lebih banyak",
+      "condition": "dengan 2+ karakter Section 6"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "satu tembakan kuat, buildup Electric besar."
+    }
+  },
+  {
+    "slug": "amillion",
+    "name": "Amillion",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "membangun senapan mesin dan menembak terus, DMG Physical besar"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Cunning Hares, DMG Chain naik hingga 45% saat musuh sedikit",
+      "condition": "dengan 2+ Cunning Hares"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "senapan mesin dan meriam, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "ariel",
+    "name": "Ariel",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "terbang lalu menarik musuh, membuat Prismatic Cross (DMG Ether), lalu memberi 1-3 buff acak (pulihkan HP, pulihkan Energy, naikkan DMG Cross); cooldown 28 detik"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "jika Remielle di tim, semua buff dijamin dan DMG Chain +15%",
+      "condition": "jika Remielle di tim"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "Nebula bercahaya, DMG Ether besar."
+    }
+  },
+  {
+    "slug": "bangvolver",
+    "name": "Bangvolver",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "peluru acak (kembang api kuat, kembang api biasa, atau meleset), buildup Physical"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Physical, buildup Chain 100% lebih banyak",
+      "condition": "dengan 2+ Physical"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tembakan beruntun, buildup Physical besar."
+    }
+  },
+  {
+    "slug": "belion",
+    "name": "Belion",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "melempar bola batu yang memantul, DMG Physical ke banyak musuh"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Yunkui Summit, DMG +25%; cooldown skill A berkurang 4 detik saat Ultimate",
+      "condition": "dengan 2+ Yunkui Summit"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tabrakan berputar, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "biggest-fan",
+    "name": "Biggest Fan",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "bersorak, memulihkan HP Agent yang aktif terus-menerus"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Angels of Delusion, seluruh Agent +50 ATK 30 detik; buildup Chain +15%",
+      "condition": "dengan 2+ Angels of Delusion"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "ayunan glow stick, DMG Ether dan buildup Ether besar."
+    }
+  },
+  {
+    "slug": "birkblick",
+    "name": "Birkblick",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "menurunkan menara melayang yang menembakkan laser, banyak Daze"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Krampus Compliance Authority, Daze naik tiap EX Special (stack hingga 3), DMG +10% di stack penuh",
+      "condition": "dengan 2+ Krampus Compliance Authority"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "laser kuat, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "butler",
+    "name": "Butler",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "membuat camilan yang menambah Energy Agent"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Victoria Housekeeping Co., Energy tambahan +20%",
+      "condition": "dengan 2+ Victoria Housekeeping Co."
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "serangan wajan dari jauh, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "mercury",
+    "name": "Mercury",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "mengemudikan kendaraan dan menyemburkan api, DMG Fire besar"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Defense Force, DMG skill berikutnya +22,5% saat Aftershock (stack hingga 2)",
+      "condition": "dengan 2+ Defense Force"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "masuk kendaraan sebagai amunisi, DMG Fire besar."
+    }
+  },
+  {
+    "slug": "miss-esme",
+    "name": "Miss Esme",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "berubah dan terbang, memanggil tiga Spectral Bubble (pulihkan HP) atau Twinkling Star (pulihkan Energy)"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Spook Shack, pemulihan HP dan Energy +20%",
+      "condition": "dengan 2+ Spook Shack"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "bom ajaib, DMG Physical dan buildup Physical besar."
+    }
+  },
+  {
+    "slug": "officer-cui",
+    "name": "Officer Cui",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "gigitan dua kali, DMG Physical"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Criminal Investigation Special Response Team, 50% peluang follow-up (hingga 3 kali); DMG Chain +35%",
+      "condition": "dengan 2+ Criminal Investigation Special Response Team"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "gigitan berkelanjutan, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "plugboo",
+    "name": "Plugboo",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "meriam EM, DMG Electric dan buildup Electric"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Electric, buildup Chain 100% lebih banyak",
+      "condition": "dengan 2+ Electric"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "serangan listrik kuat area luas, buildup besar."
+    }
+  },
+  {
+    "slug": "red-moccus",
+    "name": "Red Moccus",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "naik motor, mendorong musuh terjauh mendekati Agent"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Sons of Calydon, DMG skill +36%; cooldown berkurang 4 detik jika musuh tewas",
+      "condition": "dengan 2+ Sons of Calydon"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "menabrak lalu meledak, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "resonaboo",
+    "name": "Resonaboo",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "lubang hitam Ether yang menarik musuh, DMG Ether dan buildup"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Ether, buildup Chain 100% lebih banyak",
+      "condition": "dengan 2+ Ether"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "bom Ether, buildup Ether besar."
+    }
+  },
+  {
+    "slug": "robin",
+    "name": "Robin",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "menembak kartu acak: Hearts (DMG Physical besar), Spades (DMG dan Daze besar), Crowns (DMG Ether dan buildup Ether besar)"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Mockingbird, kartu tetap sesuai spesialisasi Agent aktif (Attack: Hearts DMG +45%; Stun: Spades Daze +27%; Anomaly: Crowns buildup +90%)",
+      "condition": "dengan 1+ Mockingbird"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "granat sihir, DMG Ether dan buildup."
+    }
+  },
+  {
+    "slug": "rocketboo",
+    "name": "Rocketboo",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "menunggang roket yang meledak, DMG Fire area dan buildup Fire besar"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Fire, buildup Chain 100% lebih banyak",
+      "condition": "dengan 2+ Fire"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "roket serupa tetapi area lebih luas."
+    }
+  },
+  {
+    "slug": "safety",
+    "name": "Safety",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "mode mengemudi dan mengebor, DMG Physical"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Belobog Heavy Industries, DMG Chain +20%, tambah +20% jika musuh Burn/Shock",
+      "condition": "dengan 2+ Belobog Heavy Industries"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "pengeboran beruntun, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "sharkboo",
+    "name": "Sharkboo",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "memasang jebakan yang menggigit dan memanggil torpedo, DMG Ice dan buildup Ice besar"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Ice, buildup Chain 100% lebih banyak",
+      "condition": "dengan 2+ Ice"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "jebakan dan lompatan, ledakan Ice besar."
+    }
+  },
+  {
+    "slug": "sleepwalkerboo",
+    "name": "Sleepwalkerboo",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "memerintah tiga Bangboo prajurit Airspace Patrol, DMG Physical; cooldown 25 detik"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "jika Sunbringer di tim, Sunbringer mendapat bonus DMG (Boo-sted Power), DMG skill A +30%",
+      "condition": "jika Sunbringer di tim"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tongkat komando, serangan Chain kuat, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "snap",
+    "name": "Snap",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "mengelap lensa dan mendapat 3 Film; tiap Dodge Counter, Quick Assist, atau Assist Follow-Up memakai 1 Film untuk memotret dan memberi status Superstar (DMG naik 10 detik)"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Stars of Lyra, Agent pulih HP 4% saat menerima Superstar",
+      "condition": "dengan 2+ Stars of Lyra"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "lampu kilat kuat, DMG Ether dan buildup Ether."
+    }
+  },
+  {
+    "slug": "sprout",
+    "name": "Sprout",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "memanggil enam pedang terbang; jika sudah ada pedang di medan, naik di atasnya dan menyerang lebih kuat (Physical dan buildup)"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "jika Ye Shunguang di tim, DMG +30% dan pedang tambahan di Ether Veil",
+      "condition": "jika Ye Shunguang di tim"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "Sword of Unification besar, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "ultra-jake",
+    "name": "Ultra Jake",
+    "rarity": "S",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "terbang dan menembak terus, DMG Fire dan buildup Fire; cooldown 30 detik"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Roscaelifer, saat Vortex atau Chain Attack tim dapat Energy +2 dan DMG skill A +25% (efek 45 detik)",
+      "condition": "dengan 1+ Roscaelifer"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "meriam tangan bermuatan, DMG Fire besar."
+    }
+  },
+  {
+    "slug": "avocaboo",
+    "name": "Avocaboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"]
+  },
+  {
+    "slug": "baddieboo",
+    "name": "Baddieboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "roket dan molotov, DMG Fire"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Anomaly, DMG Chain +20%, tambah +15% vs Organic",
+      "condition": "dengan 1+ Anomaly"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "melompat dan menembak roket, DMG Fire area."
+    }
+  },
+  {
+    "slug": "bagboo",
+    "name": "Bagboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "tebasan pedang ganda, DMG Physical"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Attack, DMG Chain +30%",
+      "condition": "dengan 1+ Attack"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tebasan beruntun, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "bild-n-boolok",
+    "name": "Bild N. Boolok",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "membangun palu balok raksasa, memicu Block Spikes"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Support, 7 spike dan DMG +30%",
+      "condition": "dengan 1+ Support"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "meluncurkan balok, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "boollseye",
+    "name": "Boollseye",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "melempar dart, DMG Physical"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Pierce, DMG Chain +30%",
+      "condition": "dengan 1+ Pierce"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "meluncur dengan ketapel dan menebas, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "booltergeist",
+    "name": "Booltergeist",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "melayang dan menembakkan laser, DMG Ether besar; cooldown 24 detik"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Attack atau Anomaly, 60% peluang skill A +40%",
+      "condition": "dengan 1+ Attack atau Anomaly"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "menyelam dari udara lalu meledak, DMG Ether besar."
+    }
+  },
+  {
+    "slug": "booressure",
+    "name": "Booressure",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"]
+  },
+  {
+    "slug": "brawlerboo",
+    "name": "Brawlerboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "masuk keadaan Airborne dan menyerang jatuh saat Agent kena heavy attack, DMG Fire"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Attack atau Anomaly, serangan jatuh pertama +120%",
+      "condition": "dengan 1+ Attack atau Anomaly"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "lompat dan tinju beruntun, DMG Fire."
+    }
+  },
+  {
+    "slug": "cryboo",
+    "name": "Cryboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "melempar bom, DMG Fire dan buildup Fire"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Fire, buildup Chain +60%",
+      "condition": "dengan 2+ Fire"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "lempar bom, buildup Fire besar."
+    }
+  },
+  {
+    "slug": "devilboo",
+    "name": "Devilboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "terbang dan menembak peluru pengejar, DMG Ether dan buildup"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Ether, buildup Chain +40% dan keadaan koordinasi lebih panjang",
+      "condition": "dengan 2+ Ether"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tiga peluru pengejar lalu masuk mode koordinasi hingga 30 detik atau 10 kali."
+    }
+  },
+  {
+    "slug": "electroboo",
+    "name": "Electroboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "menyengat musuh terus-menerus, DMG Electric dan buildup"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Electric, buildup Chain +60%",
+      "condition": "dengan 2+ Electric"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "sambaran besar, buildup Electric besar."
+    }
+  },
+  {
+    "slug": "excaliboo",
+    "name": "Excaliboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "mencoba mencabut pedang; gagal = palu tiga kali, berhasil = tebasan besar, DMG Physical"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Rupture, pencabutan selalu berhasil dan DMG +30%",
+      "condition": "dengan 1+ Rupture"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tebasan pedang suci, DMG Physical besar."
+    }
+  },
+  {
+    "slug": "exploreboo",
+    "name": "Exploreboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"]
+  },
+  {
+    "slug": "knightboo",
+    "name": "Knightboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "meloncat menunggang tunggangan dan memanggil 3 Knight's Star yang memulihkan Energy"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Support, ATK naik saat menyentuh bintang",
+      "condition": "dengan 1+ Support"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tiga Pale Bouncy menginjak hingga 10 kali, DMG Ether."
+    }
+  },
+  {
+    "slug": "luckyboo",
+    "name": "Luckyboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"]
+  },
+  {
+    "slug": "magnetiboo",
+    "name": "Magnetiboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"]
+  },
+  {
+    "slug": "overtimeboo",
+    "name": "Overtimeboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"]
+  },
+  {
+    "slug": "paperboo",
+    "name": "Paperboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "bersembunyi dalam kotak, menarik perhatian musuh; meledak saat diserang atau waktu habis"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 1+ Defense, Chain memberi Shield seluruh tim (maks 15% Max HP)",
+      "condition": "dengan 1+ Defense"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "melompat dari kotak dan meledak, DMG Physical."
+    }
+  },
+  {
+    "slug": "penguinboo",
+    "name": "Penguinboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"],
+    "active": {
+      "name": "Skill A",
+      "summary": "tebasan bilah es, DMG Ice dan buildup"
+    },
+    "passive": {
+      "name": "Skill B",
+      "summary": "dengan 2+ Ice, buildup Chain +60%",
+      "condition": "dengan 2+ Ice"
+    },
+    "chain": {
+      "name": "Skill C",
+      "summary": "tebasan beruntun, buildup Ice besar."
+    }
+  },
+  {
+    "slug": "sumoboo",
+    "name": "Sumoboo",
+    "rarity": "A",
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/bangboo"]
+  }
+]
