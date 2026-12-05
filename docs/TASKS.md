@@ -34,7 +34,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T2.7 Bab 3 Combat dasar: dodge, Perfect Dodge, parry, EX Special, Chain Attack, Ultimate, Decibel Rush, Stun (L)
 - [x] T2.8 Bab 4 Atribut dan Spesialisasi (M)
 - [x] T2.9 Bab 5 Anomaly dan Disorder (M)
-- [ ] T2.10 Bab 6 Tim dan sinergi: Quick Assist, Defensive Assist, faction (M)
+- [x] T2.10 Bab 6 Tim dan sinergi: Quick Assist, Defensive Assist, faction (M)
 - [ ] T2.11 Beranda + halaman daftar bab + progres ring (M)
 - [ ] T2.12 Isi glosarium minimal 60 istilah (L)
 - [ ] T2.13 Verifikasi akurasi bab 1-6 di in-game, isi `patch` dan `verifiedAt` (M)

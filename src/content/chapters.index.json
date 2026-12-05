@@ -53,5 +53,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "05-anomaly-dan-disorder.mdx"
+  },
+  {
+    "slug": "tim-dan-sinergi",
+    "order": 6,
+    "title": "Tim dan sinergi",
+    "summary": "Cara menyusun tim 3 Agent: peran, Quick Assist, Defensive/Evasive Assist, dan contoh tim ramah pemula.",
+    "readMinutes": 7,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "06-tim-dan-sinergi.mdx"
   }
 ]
