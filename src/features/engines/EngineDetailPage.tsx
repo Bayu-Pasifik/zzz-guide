@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { RarityBadge, SpecialtyBadge } from '@/components/Badges'
+import Art from '@/components/Art'
 import PatchBadge from '@/components/PatchBadge'
 import { agents } from '@/features/agents/agents'
 import { getEngine } from './engines'
@@ -27,6 +28,7 @@ export default function EngineDetailPage() {
         / {engine.name}
       </nav>
       <header className="space-y-2">
+        <Art group="engines" slug={engine.slug} name={engine.name} size={96} />
         <h1 className="font-display text-5xl leading-none uppercase">{engine.name}</h1>
         <div className="flex flex-wrap gap-1.5">
           <RarityBadge rarity={engine.rarity} />

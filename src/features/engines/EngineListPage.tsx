@@ -1,4 +1,5 @@
 import { Link, useSearchParams } from 'react-router-dom'
+import Art from '@/components/Art'
 import { RarityBadge, SpecialtyBadge } from '@/components/Badges'
 import { SPECIALTY_LABEL, agents } from '@/features/agents/agents'
 import { engines, filterEngines } from './engines'
@@ -89,6 +90,7 @@ export default function EngineListPage() {
                 to={`/w-engine/${e.slug}`}
                 className="border-border bg-surface hover:border-accent block h-full space-y-1.5 rounded-md border p-3"
               >
+                <Art group="engines" slug={e.slug} name={e.name} size={64} />
                 <span className="font-display block text-xl leading-none">
                   {e.name}
                   {recommended.has(e.slug) && (

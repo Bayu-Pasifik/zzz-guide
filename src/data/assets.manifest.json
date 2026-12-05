@@ -1,6 +1,963 @@
 {
-  "_catatan": "Peta slug ke gambar. Kosong sengaja: situs belum memakai gambar resmi game (lihat docs/DECISIONS.md T0.2). Tambahkan entri {src, license, attribution} hanya jika izin penggunaan sudah jelas.",
-  "agents": {},
-  "bangboo": {},
-  "engines": {}
+  "agents": {
+    "anby": {
+      "src": "/zzz-guide/assets/agents/anby.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "nicole": {
+      "src": "/zzz-guide/assets/agents/nicole.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "billy": {
+      "src": "/zzz-guide/assets/agents/billy.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "ben": {
+      "src": "/zzz-guide/assets/agents/ben.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "corin": {
+      "src": "/zzz-guide/assets/agents/corin.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "soukaku": {
+      "src": "/zzz-guide/assets/agents/soukaku.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "ellen": {
+      "src": "/zzz-guide/assets/agents/ellen.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "zhu-yuan": {
+      "src": "/zzz-guide/assets/agents/zhu-yuan.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "lycaon": {
+      "src": "/zzz-guide/assets/agents/lycaon.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "jane-doe": {
+      "src": "/zzz-guide/assets/agents/jane-doe.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "alice": {
+      "src": "/zzz-guide/assets/agents/alice.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "anby-demara-soldier-0": {
+      "src": "/zzz-guide/assets/agents/anby-demara-soldier-0.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "anton": {
+      "src": "/zzz-guide/assets/agents/anton.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "aria": {
+      "src": "/zzz-guide/assets/agents/aria.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "astra-yao": {
+      "src": "/zzz-guide/assets/agents/astra-yao.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "banyue": {
+      "src": "/zzz-guide/assets/agents/banyue.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "billy-starlight": {
+      "src": "/zzz-guide/assets/agents/billy-starlight.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "burnice": {
+      "src": "/zzz-guide/assets/agents/burnice.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "caesar": {
+      "src": "/zzz-guide/assets/agents/caesar.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "cissia": {
+      "src": "/zzz-guide/assets/agents/cissia.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "claret": {
+      "src": "/zzz-guide/assets/agents/claret.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "dialyn": {
+      "src": "/zzz-guide/assets/agents/dialyn.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "evelyn": {
+      "src": "/zzz-guide/assets/agents/evelyn.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "grace": {
+      "src": "/zzz-guide/assets/agents/grace.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "harumasa": {
+      "src": "/zzz-guide/assets/agents/harumasa.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "hugo": {
+      "src": "/zzz-guide/assets/agents/hugo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "ju-fufu": {
+      "src": "/zzz-guide/assets/agents/ju-fufu.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "koleda": {
+      "src": "/zzz-guide/assets/agents/koleda.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "lighter": {
+      "src": "/zzz-guide/assets/agents/lighter.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "lucia": {
+      "src": "/zzz-guide/assets/agents/lucia.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "lucy": {
+      "src": "/zzz-guide/assets/agents/lucy.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "manato": {
+      "src": "/zzz-guide/assets/agents/manato.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "miyabi": {
+      "src": "/zzz-guide/assets/agents/miyabi.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "nangong-yu": {
+      "src": "/zzz-guide/assets/agents/nangong-yu.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "nekomata": {
+      "src": "/zzz-guide/assets/agents/nekomata.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "norma": {
+      "src": "/zzz-guide/assets/agents/norma.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "orphie-and-magus": {
+      "src": "/zzz-guide/assets/agents/orphie-and-magus.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "pan-yinhu": {
+      "src": "/zzz-guide/assets/agents/pan-yinhu.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "phoenix": {
+      "src": "/zzz-guide/assets/agents/phoenix.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "piper": {
+      "src": "/zzz-guide/assets/agents/piper.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "promeia": {
+      "src": "/zzz-guide/assets/agents/promeia.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "pulchra": {
+      "src": "/zzz-guide/assets/agents/pulchra.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "pyrois": {
+      "src": "/zzz-guide/assets/agents/pyrois.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "qingyi": {
+      "src": "/zzz-guide/assets/agents/qingyi.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "remielle": {
+      "src": "/zzz-guide/assets/agents/remielle.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "rina": {
+      "src": "/zzz-guide/assets/agents/rina.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "robin": {
+      "src": "/zzz-guide/assets/agents/robin.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "roxy": {
+      "src": "/zzz-guide/assets/agents/roxy.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "seed": {
+      "src": "/zzz-guide/assets/agents/seed.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "seth": {
+      "src": "/zzz-guide/assets/agents/seth.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "severian": {
+      "src": "/zzz-guide/assets/agents/severian.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "sigrid": {
+      "src": "/zzz-guide/assets/agents/sigrid.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "soldier-11": {
+      "src": "/zzz-guide/assets/agents/soldier-11.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "sunbringer": {
+      "src": "/zzz-guide/assets/agents/sunbringer.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "sunna": {
+      "src": "/zzz-guide/assets/agents/sunna.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "trigger": {
+      "src": "/zzz-guide/assets/agents/trigger.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "velina": {
+      "src": "/zzz-guide/assets/agents/velina.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "vivian": {
+      "src": "/zzz-guide/assets/agents/vivian.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "yanagi": {
+      "src": "/zzz-guide/assets/agents/yanagi.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "ye-shunguang": {
+      "src": "/zzz-guide/assets/agents/ye-shunguang.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "yidhari": {
+      "src": "/zzz-guide/assets/agents/yidhari.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "yixuan": {
+      "src": "/zzz-guide/assets/agents/yixuan.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "yuzuha": {
+      "src": "/zzz-guide/assets/agents/yuzuha.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "zhao": {
+      "src": "/zzz-guide/assets/agents/zhao.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    }
+  },
+  "bangboo": {
+    "amillion": {
+      "src": "/zzz-guide/assets/bangboo/amillion.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "bangvolver": {
+      "src": "/zzz-guide/assets/bangboo/bangvolver.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "butler": {
+      "src": "/zzz-guide/assets/bangboo/butler.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "officer-cui": {
+      "src": "/zzz-guide/assets/bangboo/officer-cui.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "plugboo": {
+      "src": "/zzz-guide/assets/bangboo/plugboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "resonaboo": {
+      "src": "/zzz-guide/assets/bangboo/resonaboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "rocketboo": {
+      "src": "/zzz-guide/assets/bangboo/rocketboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "safety": {
+      "src": "/zzz-guide/assets/bangboo/safety.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "sharkboo": {
+      "src": "/zzz-guide/assets/bangboo/sharkboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "avocaboo": {
+      "src": "/zzz-guide/assets/bangboo/avocaboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "bagboo": {
+      "src": "/zzz-guide/assets/bangboo/bagboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "boollseye": {
+      "src": "/zzz-guide/assets/bangboo/boollseye.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "booressure": {
+      "src": "/zzz-guide/assets/bangboo/booressure.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "cryboo": {
+      "src": "/zzz-guide/assets/bangboo/cryboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "devilboo": {
+      "src": "/zzz-guide/assets/bangboo/devilboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "electroboo": {
+      "src": "/zzz-guide/assets/bangboo/electroboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "exploreboo": {
+      "src": "/zzz-guide/assets/bangboo/exploreboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "luckyboo": {
+      "src": "/zzz-guide/assets/bangboo/luckyboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "magnetiboo": {
+      "src": "/zzz-guide/assets/bangboo/magnetiboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "paperboo": {
+      "src": "/zzz-guide/assets/bangboo/paperboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "penguinboo": {
+      "src": "/zzz-guide/assets/bangboo/penguinboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "sumoboo": {
+      "src": "/zzz-guide/assets/bangboo/sumoboo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    }
+  },
+  "engines": {
+    "angel-in-the-shell": {
+      "src": "/zzz-guide/assets/engines/angel-in-the-shell.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "bellicose-blaze": {
+      "src": "/zzz-guide/assets/engines/bellicose-blaze.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "blazing-laurel": {
+      "src": "/zzz-guide/assets/engines/blazing-laurel.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "chief-sidekick": {
+      "src": "/zzz-guide/assets/engines/chief-sidekick.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "cloudcleave-radiance": {
+      "src": "/zzz-guide/assets/engines/cloudcleave-radiance.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "cordis-germina": {
+      "src": "/zzz-guide/assets/engines/cordis-germina.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "crimson-moon-casket": {
+      "src": "/zzz-guide/assets/engines/crimson-moon-casket.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "crimson-thirst": {
+      "src": "/zzz-guide/assets/engines/crimson-thirst.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "deep-sea-visitor": {
+      "src": "/zzz-guide/assets/engines/deep-sea-visitor.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "dragonfire-mirage": {
+      "src": "/zzz-guide/assets/engines/dragonfire-mirage.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "dreamlit-hearth": {
+      "src": "/zzz-guide/assets/engines/dreamlit-hearth.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "elegant-vanity": {
+      "src": "/zzz-guide/assets/engines/elegant-vanity.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "flamemaker-shaker": {
+      "src": "/zzz-guide/assets/engines/flamemaker-shaker.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "flight-of-fancy": {
+      "src": "/zzz-guide/assets/engines/flight-of-fancy.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "frostfall-sickle": {
+      "src": "/zzz-guide/assets/engines/frostfall-sickle.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "fusion-compiler": {
+      "src": "/zzz-guide/assets/engines/fusion-compiler.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "hailstorm-shrine": {
+      "src": "/zzz-guide/assets/engines/hailstorm-shrine.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "half-sugar-bunny": {
+      "src": "/zzz-guide/assets/engines/half-sugar-bunny.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "heartstring-nocturne": {
+      "src": "/zzz-guide/assets/engines/heartstring-nocturne.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "hellfire-gears": {
+      "src": "/zzz-guide/assets/engines/hellfire-gears.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "ice-jade-teapot": {
+      "src": "/zzz-guide/assets/engines/ice-jade-teapot.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "incarcerating-grip": {
+      "src": "/zzz-guide/assets/engines/incarcerating-grip.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "iridescent-starsong": {
+      "src": "/zzz-guide/assets/engines/iridescent-starsong.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "joyau-dore": {
+      "src": "/zzz-guide/assets/engines/joyau-dore.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "knights-extolment": {
+      "src": "/zzz-guide/assets/engines/knights-extolment.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "krakens-cradle": {
+      "src": "/zzz-guide/assets/engines/krakens-cradle.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "metanukimorphosis": {
+      "src": "/zzz-guide/assets/engines/metanukimorphosis.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "myriad-eclipse": {
+      "src": "/zzz-guide/assets/engines/myriad-eclipse.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "neon-fantasies": {
+      "src": "/zzz-guide/assets/engines/neon-fantasies.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "ode-of-resurrected-wings": {
+      "src": "/zzz-guide/assets/engines/ode-of-resurrected-wings.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "plume-of-rebirth": {
+      "src": "/zzz-guide/assets/engines/plume-of-rebirth.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "practiced-perfection": {
+      "src": "/zzz-guide/assets/engines/practiced-perfection.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "qingming-birdcage": {
+      "src": "/zzz-guide/assets/engines/qingming-birdcage.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "requiem-araneae": {
+      "src": "/zzz-guide/assets/engines/requiem-araneae.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "riot-suppressor-mark-vi": {
+      "src": "/zzz-guide/assets/engines/riot-suppressor-mark-vi.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "roaring-fur-nace": {
+      "src": "/zzz-guide/assets/engines/roaring-fur-nace.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "serpentine-seeker": {
+      "src": "/zzz-guide/assets/engines/serpentine-seeker.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "severed-innocence": {
+      "src": "/zzz-guide/assets/engines/severed-innocence.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "sharpened-stinger": {
+      "src": "/zzz-guide/assets/engines/sharpened-stinger.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "sol-exuvia": {
+      "src": "/zzz-guide/assets/engines/sol-exuvia.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "spectral-gaze": {
+      "src": "/zzz-guide/assets/engines/spectral-gaze.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "starlight-rider-faceplate": {
+      "src": "/zzz-guide/assets/engines/starlight-rider-faceplate.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "steel-cushion": {
+      "src": "/zzz-guide/assets/engines/steel-cushion.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "the-brimstone": {
+      "src": "/zzz-guide/assets/engines/the-brimstone.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "the-restrained": {
+      "src": "/zzz-guide/assets/engines/the-restrained.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "thoughtbop": {
+      "src": "/zzz-guide/assets/engines/thoughtbop.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "timeweaver": {
+      "src": "/zzz-guide/assets/engines/timeweaver.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "tusks-of-fury": {
+      "src": "/zzz-guide/assets/engines/tusks-of-fury.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "weeping-cradle": {
+      "src": "/zzz-guide/assets/engines/weeping-cradle.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "wrathful-vajra": {
+      "src": "/zzz-guide/assets/engines/wrathful-vajra.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "yesterday-calls": {
+      "src": "/zzz-guide/assets/engines/yesterday-calls.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "zanshin-herb-case": {
+      "src": "/zzz-guide/assets/engines/zanshin-herb-case.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "bashful-demon": {
+      "src": "/zzz-guide/assets/engines/bashful-demon.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "big-cylinder": {
+      "src": "/zzz-guide/assets/engines/big-cylinder.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "bloodmarrow-coffer": {
+      "src": "/zzz-guide/assets/engines/bloodmarrow-coffer.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "boisterous-echoes": {
+      "src": "/zzz-guide/assets/engines/boisterous-echoes.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "box-cutter": {
+      "src": "/zzz-guide/assets/engines/box-cutter.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "bunny-band": {
+      "src": "/zzz-guide/assets/engines/bunny-band.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "candlelit-scheme": {
+      "src": "/zzz-guide/assets/engines/candlelit-scheme.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "cannon-rotor": {
+      "src": "/zzz-guide/assets/engines/cannon-rotor.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "catty-luck": {
+      "src": "/zzz-guide/assets/engines/catty-luck.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "cauldron-of-clarity": {
+      "src": "/zzz-guide/assets/engines/cauldron-of-clarity.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "demara-battery-mark-ii": {
+      "src": "/zzz-guide/assets/engines/demara-battery-mark-ii.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "drill-rig-red-axis": {
+      "src": "/zzz-guide/assets/engines/drill-rig-red-axis.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "electro-lip-gloss": {
+      "src": "/zzz-guide/assets/engines/electro-lip-gloss.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "gilded-blossom": {
+      "src": "/zzz-guide/assets/engines/gilded-blossom.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "grill-owisp": {
+      "src": "/zzz-guide/assets/engines/grill-owisp.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "housekeeper": {
+      "src": "/zzz-guide/assets/engines/housekeeper.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "kaboom-the-cannon": {
+      "src": "/zzz-guide/assets/engines/kaboom-the-cannon.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "marcato-desire": {
+      "src": "/zzz-guide/assets/engines/marcato-desire.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "original-transmorpher": {
+      "src": "/zzz-guide/assets/engines/original-transmorpher.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "peacekeeper-specialized": {
+      "src": "/zzz-guide/assets/engines/peacekeeper-specialized.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "precious-fossilized-core": {
+      "src": "/zzz-guide/assets/engines/precious-fossilized-core.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "puzzle-sphere": {
+      "src": "/zzz-guide/assets/engines/puzzle-sphere.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "radiowave-journey": {
+      "src": "/zzz-guide/assets/engines/radiowave-journey.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "rainforest-gourmet": {
+      "src": "/zzz-guide/assets/engines/rainforest-gourmet.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "reel-projector": {
+      "src": "/zzz-guide/assets/engines/reel-projector.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "roaring-ride": {
+      "src": "/zzz-guide/assets/engines/roaring-ride.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "six-shooter": {
+      "src": "/zzz-guide/assets/engines/six-shooter.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "slice-of-time": {
+      "src": "/zzz-guide/assets/engines/slice-of-time.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "spring-embrace": {
+      "src": "/zzz-guide/assets/engines/spring-embrace.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "starlight-engine": {
+      "src": "/zzz-guide/assets/engines/starlight-engine.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "starlight-engine-replica": {
+      "src": "/zzz-guide/assets/engines/starlight-engine-replica.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "steam-oven": {
+      "src": "/zzz-guide/assets/engines/steam-oven.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "street-superstar": {
+      "src": "/zzz-guide/assets/engines/street-superstar.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "the-simmering-pot": {
+      "src": "/zzz-guide/assets/engines/the-simmering-pot.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "the-vault": {
+      "src": "/zzz-guide/assets/engines/the-vault.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "tremor-trigram-vessel": {
+      "src": "/zzz-guide/assets/engines/tremor-trigram-vessel.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "unfettered-game-ball": {
+      "src": "/zzz-guide/assets/engines/unfettered-game-ball.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "weeping-gemini": {
+      "src": "/zzz-guide/assets/engines/weeping-gemini.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "cinder-cobalt": {
+      "src": "/zzz-guide/assets/engines/cinder-cobalt.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "identity-base": {
+      "src": "/zzz-guide/assets/engines/identity-base.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "identity-inflection": {
+      "src": "/zzz-guide/assets/engines/identity-inflection.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "lunar-decrescent": {
+      "src": "/zzz-guide/assets/engines/lunar-decrescent.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "lunar-noviluna": {
+      "src": "/zzz-guide/assets/engines/lunar-noviluna.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "lunar-pleniluna": {
+      "src": "/zzz-guide/assets/engines/lunar-pleniluna.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "magnetic-storm-alpha": {
+      "src": "/zzz-guide/assets/engines/magnetic-storm-alpha.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "magnetic-storm-bravo": {
+      "src": "/zzz-guide/assets/engines/magnetic-storm-bravo.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "magnetic-storm-charlie": {
+      "src": "/zzz-guide/assets/engines/magnetic-storm-charlie.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "reverb-mark-i": {
+      "src": "/zzz-guide/assets/engines/reverb-mark-i.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "reverb-mark-ii": {
+      "src": "/zzz-guide/assets/engines/reverb-mark-ii.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "reverb-mark-iii": {
+      "src": "/zzz-guide/assets/engines/reverb-mark-iii.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "vortex-arrow": {
+      "src": "/zzz-guide/assets/engines/vortex-arrow.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "vortex-hatchet": {
+      "src": "/zzz-guide/assets/engines/vortex-hatchet.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    },
+    "vortex-revolver": {
+      "src": "/zzz-guide/assets/engines/vortex-revolver.webp",
+      "license": "HoYoverse (hak cipta pemilik game)",
+      "attribution": "Aset game © HoYoverse; fan site tidak resmi. Arsip: skowt.cc"
+    }
+  }
 }

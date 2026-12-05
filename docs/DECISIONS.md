@@ -8,7 +8,7 @@ Tanggal: 2026-12-05
 
 ## T0.2 Strategi aset dan lisensi
 - skowt.cc adalah arsip aset game (hak cipta HoYoverse). Syarat dan kebijakan hak cipta skowt.cc tidak dibaca penuh dan belum ada izin redistribusi.
-- **Keputusan:** situs **tidak** hotlink dan **tidak** menyimpan gambar game. Semua visual memakai ilustrasi/ikon buatan sendiri (SVG, dan gambar abstrak buatan ComfyUI/Blender bila perlu) plus kotak inisial berwarna atribut sebagai pengganti potret Agent.
+- **Keputusan (direvisi 2026-12-05):** pemilik proyek memutuskan memakai aset dari arsip lokal zenless-assets (hasil scrape skowt.cc). Gambar disalin ke `public/assets` lewat `npm run sync-assets`, dilayani dari domain sendiri (tanpa hotlink), dengan atribusi di manifest dan disclaimer fan site. Entri tanpa gambar tetap memakai Monogram. Risiko hak cipta HoYoverse ditanggung pemilik.
 - Manifest aset (`src/data/assets.manifest.json`) disiapkan agar gambar resmi bisa ditambahkan nanti jika izin didapat; dengan atribusi.
 - Situs mencantumkan disclaimer fan site tidak resmi.
 
