@@ -26,7 +26,7 @@ Acuan: PRD.md, DESIGN.md.
 ## Fase 2: Konten inti dan Jalur Belajar (M1)
 
 - [x] T2.1 Layout `ChapterLayout`, `Toc`, prev/next, simpan progres (M)
-- [ ] T2.2 Komponen `Quiz` (pilihan ganda, umpan balik, skor tersimpan) (M)
+- [x] T2.2 Komponen `Quiz` (pilihan ganda, umpan balik, skor tersimpan) (M)
 - [ ] T2.3 Glosarium: data + halaman + pencarian/filter (M)
 - [ ] T2.4 `GlossaryTerm` tooltip (desktop) dan bottom sheet (mobile) + auto-link istilah di MDX (M)
 - [ ] T2.5 Bab 1 Apa itu ZZZ (M)

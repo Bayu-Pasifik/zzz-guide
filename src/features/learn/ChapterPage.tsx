@@ -1,21 +1,47 @@
-import { Suspense, lazy, useMemo } from 'react'
+import { Suspense, use } from 'react'
 import { useParams } from 'react-router-dom'
 import NotFound from '@/pages/NotFound'
-import { getChapterMeta, loadChapter, neighbours } from './chapters'
+import {
+  getChapterMeta,
+  loadChapter,
+  neighbours,
+  type ChapterMeta,
+  type ChapterModule,
+} from './chapters'
 import ChapterView from './ChapterView'
+import Quiz from './Quiz'
+
+const cache = new Map<string, Promise<ChapterModule>>()
+function chapterPromise(meta: ChapterMeta) {
+  let p = cache.get(meta.slug)
+  if (!p) {
+    p = loadChapter(meta)
+    cache.set(meta.slug, p)
+  }
+  return p
+}
+
+function Loaded({ meta }: { meta: ChapterMeta }) {
+  const mod = use(chapterPromise(meta))
+  const { prev, next } = neighbours(meta.slug)
+  return (
+    <ChapterView
+      meta={meta}
+      Content={mod.default}
+      prev={prev}
+      next={next}
+      quiz={<Quiz slug={meta.slug} questions={mod.frontmatter.quiz} />}
+    />
+  )
+}
 
 export default function ChapterPage() {
   const { bab = '' } = useParams()
   const meta = getChapterMeta(bab)
-  const Content = useMemo(
-    () => (meta ? lazy(async () => ({ default: (await loadChapter(meta)).default })) : null),
-    [meta],
-  )
-  if (!meta || !Content) return <NotFound />
-  const { prev, next } = neighbours(meta.slug)
+  if (!meta) return <NotFound />
   return (
     <Suspense fallback={<p className="text-muted">Memuat bab…</p>}>
-      <ChapterView meta={meta} Content={Content} prev={prev} next={next} />
+      <Loaded meta={meta} />
     </Suspense>
   )
 }
