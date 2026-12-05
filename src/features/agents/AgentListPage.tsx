@@ -120,7 +120,7 @@ export default function AgentListPage() {
           Tidak ada Agent yang cocok. Coba longgarkan filter.
         </p>
       ) : (
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
           {shown.map((a) => (
             <li key={a.slug}>
               <AgentCard agent={a} />

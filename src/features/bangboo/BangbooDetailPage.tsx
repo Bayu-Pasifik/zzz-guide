@@ -18,7 +18,7 @@ export default function BangbooDetailPage() {
     )
   }
   return (
-    <article className="space-y-6">
+    <article className="mx-auto max-w-5xl space-y-6">
       <nav aria-label="Remah roti" className="text-muted text-sm">
         <Link to="/bangboo" className="underline">
           Bangboo

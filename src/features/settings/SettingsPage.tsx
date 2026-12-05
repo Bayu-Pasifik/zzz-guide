@@ -12,7 +12,7 @@ export default function SettingsPage() {
   const [confirming, setConfirming] = useState(false)
 
   return (
-    <div className="space-y-8">
+    <div className="mx-auto max-w-3xl space-y-8">
       <h1 className="font-display text-4xl uppercase">Pengaturan</h1>
 
       <fieldset className="space-y-2">

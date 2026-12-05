@@ -40,7 +40,7 @@ export default function AppShell() {
         ref={main}
         id="konten"
         tabIndex={-1}
-        className="mx-auto w-full max-w-5xl flex-1 px-4 pt-6 pb-24 md:pb-10"
+        className="mx-auto w-full max-w-[100rem] flex-1 px-4 md:px-8 pt-6 pb-24 md:pb-10"
       >
         <Outlet />
       </main>

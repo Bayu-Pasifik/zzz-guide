@@ -19,7 +19,7 @@ export default function EngineDetailPage() {
   }
   const users = agents.filter((a) => a.detail?.engines.includes(engine.slug))
   return (
-    <article className="space-y-6">
+    <article className="mx-auto max-w-5xl space-y-6">
       <nav aria-label="Remah roti" className="text-muted text-sm">
         <Link to="/w-engine" className="underline">
           W-Engine

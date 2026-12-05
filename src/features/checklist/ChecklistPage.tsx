@@ -66,7 +66,7 @@ export default function ChecklistPage() {
   }
 
   return (
-    <div className="space-y-8">
+    <div className="mx-auto max-w-3xl space-y-8">
       <header>
         <h1 className="font-display text-4xl uppercase">Checklist hari ini</h1>
         <p className="text-muted mt-1">

@@ -11,7 +11,7 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
 export default function Header() {
   return (
     <header className="border-border bg-bg/90 sticky top-0 z-40 border-b backdrop-blur">
-      <div className="mx-auto flex max-w-5xl items-center gap-4 px-4 py-3">
+      <div className="mx-auto flex max-w-[100rem] items-center gap-4 px-4 py-3 md:px-8">
         <Link to="/" className="font-display text-accent text-xl tracking-wider uppercase">
           ZZZ Starter
         </Link>

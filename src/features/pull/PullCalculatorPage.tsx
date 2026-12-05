@@ -42,7 +42,7 @@ export default function PullCalculatorPage() {
   const r = error ? null : calculate(input)
 
   return (
-    <div className="space-y-6">
+    <div className="mx-auto max-w-3xl space-y-6">
       <header>
         <h1 className="font-display text-4xl uppercase">Kalkulator tarikan</h1>
         <p className="text-muted mt-1">

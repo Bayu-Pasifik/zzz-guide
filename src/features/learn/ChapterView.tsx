@@ -23,7 +23,7 @@ export default function ChapterView({ meta, Content, prev, next, quiz }: Chapter
   const unmark = useAppStore((s) => s.unmarkChapter)
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[1fr_16rem]">
+    <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-[1fr_16rem]">
       <article ref={ref} className="min-w-0">
         <p className="text-muted text-sm">
           <Link to="/mulai" className="hover:text-text underline">

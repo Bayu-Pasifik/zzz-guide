@@ -26,7 +26,7 @@ export default function GlossaryPage() {
   const cats = Object.keys(CATEGORY_LABEL) as GlossaryTerm['category'][]
 
   return (
-    <section>
+    <section className="mx-auto max-w-3xl">
       <h1 className="font-display text-4xl uppercase tracking-wide">Glosarium</h1>
       <p className="text-muted mt-2 max-w-prose">
         Istilah ZZZ dengan arti singkat. {glossary.length} istilah.

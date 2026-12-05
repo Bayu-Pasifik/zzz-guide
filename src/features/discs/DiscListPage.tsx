@@ -36,7 +36,7 @@ export default function DiscListPage() {
       {shown.length === 0 ? (
         <p className="border-border rounded-md border p-6 text-center">Tidak ada set yang cocok.</p>
       ) : (
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
           {shown.map((d) => (
             <li key={d.slug}>
               <Link

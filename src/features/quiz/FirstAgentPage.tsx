@@ -13,7 +13,7 @@ export default function FirstAgentPage() {
   if (done) {
     const top = scoreAnswers(QUESTIONS, picks).slice(0, 3)
     return (
-      <div className="space-y-6">
+      <div className="mx-auto max-w-3xl space-y-6">
         <h1 className="font-display text-4xl uppercase">Agent yang cocok untukmu</h1>
         <ol className="space-y-3">
           {top.map(([slug, score], i) => {
@@ -58,7 +58,7 @@ export default function FirstAgentPage() {
 
   return (
     <form
-      className="space-y-8"
+      className="mx-auto max-w-3xl space-y-8"
       onSubmit={(e) => {
         e.preventDefault()
         if (answered) setDone(true)

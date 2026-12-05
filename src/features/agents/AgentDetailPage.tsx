@@ -40,7 +40,7 @@ export default function AgentDetailPage() {
   const d = agent.detail
 
   return (
-    <article className="space-y-8">
+    <article className="mx-auto max-w-5xl space-y-8">
       <nav aria-label="Remah roti" className="text-muted text-sm">
         <Link to="/agent" className="underline">
           Agent

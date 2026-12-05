@@ -8,7 +8,7 @@ const SOURCES: [string, string][] = [
 
 export default function About() {
   return (
-    <article className="prose-zzz max-w-prose space-y-6">
+    <article className="prose-zzz mx-auto max-w-prose space-y-6">
       <h1 className="font-display text-4xl uppercase">Tentang situs ini</h1>
       <p>
         Panduan Pemula ZZZ adalah proyek penggemar untuk pemain Zenless Zone Zero yang baru mulai,
