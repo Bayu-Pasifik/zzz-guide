@@ -1,0 +1,459 @@
+[
+  {
+    "slug": "anby",
+    "name": "Anby",
+    "rarity": "A",
+    "attribute": "electric",
+    "specialty": "stun",
+    "faction": "Cunning Hares",
+    "detail": {
+      "beginnerScore": 5,
+      "beginnerReason": "Gratis, combo sederhana, dan pengisi Daze cepat yang jadi stunner gratis terbaik di awal.",
+      "role": "Stunner: mengisi Daze cepat dalam waktu lapangan singkat agar rekan bisa menyerang saat Stun.",
+      "pros": [
+        "Combo mudah dipelajari dan sulit salah dimainkan",
+        "Produksi Energy bagus dan bisa memberi Energy ke Agent Electric",
+        "Damage pribadi cukup untuk ukuran Stunner",
+        "Gratis dari awal game"
+      ],
+      "cons": [
+        "AoE hampir tidak ada kecuali musuh berkumpul",
+        "Hampir tidak memberi buff untuk tim",
+        "Mudah digantikan Stunner lain"
+      ],
+      "coreSkill": {
+        "name": "Fluctuating Voltage",
+        "summary": "Setelah serangan dasar ke-3, Basic/Special/EX Special mendapat tambahan Daze 32%."
+      },
+      "additionalAbility": {
+        "name": "Parallel Connection",
+        "summary": "Rekan atribut atau faksi sama: Dodge Counter yang mengenai musuh memberi +7,2 Energy (maks sekali per 5 detik)."
+      },
+      "engines": [
+        "hellfire-gears",
+        "steam-oven",
+        "precious-fossilized-core",
+        "the-restrained",
+        "demara-battery-mark-ii"
+      ],
+      "discSets": ["king-of-the-summit", "astral-voice", "proto-punk", "shockstar-disco"],
+      "synergy": ["Harumasa", "Zhu Yuan", "Nicole"],
+      "tips": [
+        "Latih dua combo utamanya: serangan dasar sampai hit ke-3 lalu EX Special.",
+        "Pakai Dodge Counter bila musuh agresif; makin agresif makin bagus."
+      ],
+      "free": "Didapat gratis di awal game (tutorial)."
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/anby-demara"]
+  },
+  {
+    "slug": "nicole",
+    "name": "Nicole",
+    "rarity": "A",
+    "attribute": "ether",
+    "specialty": "support",
+    "faction": "Cunning Hares",
+    "detail": {
+      "beginnerScore": 5,
+      "beginnerReason": "Gratis, serbaguna, dan memberi debuff DEF besar yang memperkuat hampir semua tim dengan investasi kecil.",
+      "role": "Support: memberi debuff DEF dan buff CRIT/Ether DMG lewat peluru dan Energy Field, lalu keluar lapangan.",
+      "pros": [
+        "Debuff DEF Shred sangat kuat untuk seluruh tim",
+        "Waktu di lapangan sedikit; mudah keluar-masuk",
+        "Bisa mengumpulkan musuh dengan Energy Field",
+        "Cocok dengan hampir semua tim, investasi minimal"
+      ],
+      "cons": [
+        "Debuff durasi singkat (3,5 detik) dan perlu dikelola terus",
+        "Tidak sinergis dengan Agent Rupture dan membuat PEN Ratio kurang bernilai"
+      ],
+      "coreSkill": {
+        "name": "Mechanical Case",
+        "summary": "Setelah Special/EX/Chain/Ultimate ia mengisi ulang peluru; peluru atau Energy Field yang kena mengurangi DEF musuh 20% selama 3,5 detik."
+      },
+      "additionalAbility": {
+        "name": "Hare of Many Burrows",
+        "summary": "Rekan atribut atau faksi sama: saat debuff aktif, seluruh tim +25% Ether DMG ke musuh itu selama 3,5 detik."
+      },
+      "engines": [
+        "the-vault",
+        "weeping-cradle",
+        "kaboom-the-cannon",
+        "slice-of-time",
+        "reverb-mark-ii",
+        "unfettered-game-ball"
+      ],
+      "discSets": ["moonlight-lullaby", "astral-voice", "swing-jazz"],
+      "synergy": ["Zhu Yuan", "Harumasa"],
+      "tips": [
+        "Habiskan peluru untuk menjaga debuff tetap menyala.",
+        "Pasangan alami Anby dan Billy (faksi sama)."
+      ],
+      "free": "Didapat gratis di awal game (tutorial)."
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/nicole-demara"]
+  },
+  {
+    "slug": "billy",
+    "name": "Billy",
+    "rarity": "A",
+    "attribute": "physical",
+    "specialty": "attack",
+    "faction": "Cunning Hares",
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Gratis dan cepat dipelajari, tetapi sudah tertinggal dari DPS baru dan syaratnya membatasi pilihan tim.",
+      "role": "DPS utama gratis yang lincah dan mengontrol ruang.",
+      "pros": [
+        "Gratis (Agent kedua yang didapat)",
+        "Gerakan cepat dan fleksibel",
+        "Mudah dimulai, ada ruang untuk optimasi"
+      ],
+      "cons": [
+        "Damage tertinggal dari Agent rilis baru",
+        "Syarat Additional Ability membatasi tim",
+        "Butuh pengetahuan tim dan musuh yang dalam"
+      ],
+      "coreSkill": {
+        "name": "Steady Shot",
+        "summary": "DMG +25% saat masuk posisi tembak jongkok pada serangan dasar (batal jika bergerak atau terkena serangan)."
+      },
+      "additionalAbility": {
+        "name": "Team Starlight",
+        "summary": "Rekan atribut atau faksi sama: setelah Chain Attack, Ultimate berikutnya +50% DMG (stack hingga 2)."
+      },
+      "engines": [
+        "the-brimstone",
+        "cloudcleave-radiance",
+        "heartstring-nocturne",
+        "steel-cushion",
+        "starlight-engine-replica"
+      ],
+      "discSets": ["woodpecker-electro", "shadow-harmony", "puffer-electro"],
+      "synergy": ["Dialyn", "Caesar", "Nicole", "Trigger", "Sunna"],
+      "tips": ["Cocok untuk belajar mengatur ritme DPS sebelum pindah ke DPS yang lebih kuat."],
+      "free": "Didapat gratis di awal game (tutorial)."
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/billy-kid"]
+  },
+  {
+    "slug": "ben",
+    "name": "Ben",
+    "rarity": "A",
+    "attribute": "fire",
+    "specialty": "defense",
+    "faction": "Belobog Heavy Industries",
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Gratis tetapi niche: gerak lambat dan hanya berguna di tim Fire atau Belobog.",
+      "role": "Tank pemberi perisai tim yang menaikkan CRIT Rate Agent Fire dan Belobog.",
+      "pros": [
+        "Perisai tim besar saat EX combo",
+        "Sinergi kuat dengan Koleda",
+        "Memberi CRIT Rate untuk rekan Fire/Belobog"
+      ],
+      "cons": [
+        "Kecepatan gerak paling lambat di game",
+        "Bukan Stunner handal",
+        "Pilihan tim terbatas"
+      ],
+      "coreSkill": {
+        "name": "Guardian",
+        "summary": "ATK bertambah 40% dari DEF; follow-up EX Special memberi Shield ke seluruh tim (15% DEF + 100) selama 30 detik."
+      },
+      "additionalAbility": {
+        "name": "Contractual Agreement",
+        "summary": "Rekan atribut atau faksi sama: selama Shield aktif, CRIT Rate karakter +16%."
+      },
+      "engines": [
+        "tremor-trigram-vessel",
+        "cloudcleave-radiance",
+        "hailstorm-shrine",
+        "severed-innocence",
+        "heartstring-nocturne"
+      ],
+      "discSets": ["inferno-metal", "woodpecker-electro", "puffer-electro"],
+      "synergy": ["Orphie & Magus", "Lighter", "Nicole", "Burnice"],
+      "tips": ["Berguna bila kamu sudah punya beberapa Agent Fire atau Belobog."],
+      "free": "Didapat gratis dari Chapter 2 Story 1."
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/ben"]
+  },
+  {
+    "slug": "corin",
+    "name": "Corin",
+    "rarity": "A",
+    "attribute": "physical",
+    "specialty": "attack",
+    "faction": "Victoria Housekeeping Co.",
+    "detail": {
+      "beginnerScore": 2,
+      "beginnerReason": "Damage potensial tinggi tetapi sangat bergantung skill dan rekan tim; rumit untuk pemula.",
+      "role": "DPS dengan damage tinggi bila combo dan tim tepat.",
+      "pros": [
+        "Potensi damage tinggi dengan skill ceiling besar",
+        "W-Engine mudah didapat dari banner permanen",
+        "Gratis (hadiah pra-registrasi)"
+      ],
+      "cons": [
+        "Perlu skill dan rekan yang tepat",
+        "Selisih performa besar antara tim terbaik dan tim biasa",
+        "Performa bergantung jenis musuh"
+      ],
+      "coreSkill": {
+        "name": "Hyperfocus",
+        "summary": "Setelah menahan atau menekan berulang, serangan gergaji panjang: DMG skill +18,7%."
+      },
+      "additionalAbility": {
+        "name": "Cleanup Assistance",
+        "summary": "Rekan atribut atau faksi sama: DMG +35% terhadap musuh yang Stun."
+      },
+      "engines": [
+        "cordis-germina",
+        "heartstring-nocturne",
+        "steel-cushion",
+        "myriad-eclipse",
+        "housekeeper",
+        "starlight-engine"
+      ],
+      "discSets": ["puffer-electro", "hormone-punk"],
+      "synergy": ["Dialyn", "Ju Fufu", "Seed", "Yuzuha"],
+      "tips": ["Kelola Decibel dan Assist Follow-Up agar Ultimate bisa tiap Stun."],
+      "free": "Hadiah pra-registrasi (cek ketersediaan di game)."
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/corin"]
+  },
+  {
+    "slug": "soukaku",
+    "name": "Soukaku",
+    "rarity": "A",
+    "attribute": "ice",
+    "specialty": "support",
+    "faction": "Section 6",
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Gratis dan kuat di tim Ice, tetapi sempit di luar Ice dan rotasinya lambat.",
+      "role": "Support tim Ice: memindahkan buff ATK flat ke satu Agent dan memberi bonus Ice DMG.",
+      "pros": [
+        "Buff ATK flat besar yang bisa diteruskan via Quick Assist/Chain",
+        "Bonus Ice DMG tim setelah memakai Vortex",
+        "Scaling baik dengan Mindscape",
+        "Gratis"
+      ],
+      "cons": [
+        "Buff ATK hanya ke satu Agent",
+        "Terlalu berpusat pada Ice",
+        "Skill utama lambat sehingga rotasi kasar"
+      ],
+      "coreSkill": {
+        "name": "Blade Flurry",
+        "summary": "Saat Fly the Flag, ATK +10% (maks 500, dua kali lipat saat memakai Vortex); buff bisa diteruskan ke Agent yang masuk via Quick Assist atau Chain Attack."
+      },
+      "additionalAbility": {
+        "name": "Group Set Meal",
+        "summary": "Rekan atribut atau faksi sama: saat memakai Vortex untuk Fly the Flag, Ice DMG tim +20% selama 22 detik."
+      },
+      "engines": [
+        "bashful-demon",
+        "weeping-cradle",
+        "kaboom-the-cannon",
+        "slice-of-time",
+        "reverb-mark-ii",
+        "unfettered-game-ball"
+      ],
+      "discSets": ["freedom-blues", "moonlight-lullaby", "astral-voice"],
+      "synergy": ["Ellen", "Lycaon"],
+      "tips": ["Paling bagus bila kamu membangun tim Ice (Ellen, Lycaon)."],
+      "free": "Didapat gratis dari Shiyu Defense 3-4."
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/soukaku"]
+  },
+  {
+    "slug": "ellen",
+    "name": "Ellen",
+    "rarity": "S",
+    "attribute": "ice",
+    "specialty": "attack",
+    "faction": "Victoria Housekeeping Co.",
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "DPS Ice kuat dan serbaguna, tetapi banyak variasi combo dan butuh latihan.",
+      "role": "DPS Ice jarak dekat dengan mobilitas tinggi.",
+      "pros": [
+        "Damage Ice tinggi dan mudah didapat",
+        "Gerakan cepat, kebal sesaat, mekanik parry",
+        "AoE luas dan serbaguna"
+      ],
+      "cons": [
+        "Combo banyak sehingga lebih sulit dipakai",
+        "Chain Attack panjang sehingga sulit muat dalam satu jendela Stun"
+      ],
+      "coreSkill": {
+        "name": "Sharp-Toothed",
+        "summary": "CRIT DMG +50% pada serangan tertentu (Charged Scissor di Dash Attack, Flash Freeze, dan sebagian Chain/Ultimate)."
+      },
+      "additionalAbility": {
+        "name": "Rising Storm",
+        "summary": "Rekan Stun atau atribut/faksi sama: tiap Ice DMG menambah Ice DMG berikutnya 3% (stack hingga 10, 10 detik)."
+      },
+      "engines": [
+        "deep-sea-visitor",
+        "myriad-eclipse",
+        "cordis-germina",
+        "heartstring-nocturne",
+        "steel-cushion",
+        "starlight-engine"
+      ],
+      "discSets": ["puffer-electro", "woodpecker-electro", "shadow-harmony"],
+      "synergy": ["Dialyn", "Lycaon", "Nicole", "Soukaku", "Sunna"],
+      "tips": ["Mulai dengan Lycaon sebagai Stunner Ice dan Soukaku sebagai Support gratis."]
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/ellen"]
+  },
+  {
+    "slug": "zhu-yuan",
+    "name": "Zhu Yuan",
+    "rarity": "S",
+    "attribute": "ether",
+    "specialty": "attack",
+    "faction": "N.E.P.S.",
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "DPS ramah F2P dengan W-Engine mudah didapat dan banyak pilihan tim, walau butuh latihan combo.",
+      "role": "DPS Ether bergaya tembak (Suppressive Mode) dengan mobilitas tinggi.",
+      "pros": [
+        "Ramah F2P dan tim generalis kuat",
+        "W-Engine sangat mudah didapat",
+        "Dasar mudah dipahami tetapi punya ruang optimasi",
+        "Cocok di tim 2 Support maupun Stun + Support"
+      ],
+      "cons": ["Combo butuh latihan", "Pada investasi tinggi dikalahkan DPS Ether lain"],
+      "coreSkill": {
+        "name": "Special Ops Ammunition",
+        "summary": "Di Suppressive Mode, Enhanced Shotshells DMG +20% (tambahan +20% vs musuh Stun); masuk lapangan langsung dapat 6 peluru."
+      },
+      "additionalAbility": {
+        "name": "Tactical Coordination",
+        "summary": "Rekan Support atau faksi sama: CRIT Rate +30% selama 10 detik setelah EX Special, Chain Attack, atau Ultimate."
+      },
+      "engines": [
+        "cordis-germina",
+        "the-brimstone",
+        "riot-suppressor-mark-vi",
+        "marcato-desire",
+        "starlight-engine"
+      ],
+      "discSets": ["chaotic-metal", "puffer-electro", "woodpecker-electro"],
+      "synergy": ["Dialyn", "Anby", "Trigger", "Seed", "Astra Yao", "Nicole"],
+      "tips": ["Pasangan gratis yang kuat: Anby (Stun) dan Nicole (Support)."]
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/zhu-yuan"]
+  },
+  {
+    "slug": "lycaon",
+    "name": "Lycaon",
+    "rarity": "S",
+    "attribute": "ice",
+    "specialty": "stun",
+    "faction": "Victoria Housekeeping Co.",
+    "detail": {
+      "beginnerScore": 4,
+      "beginnerReason": "Stunner Ice yang mudah dibangun, tidak butuh waktu lapangan lama, dan W-Engine-nya fleksibel.",
+      "role": "Stunner Ice dengan buff kuat (menurunkan Ice RES musuh dan menaikkan DMG atribut lain).",
+      "pros": [
+        "Buff kuat dan Daze besar",
+        "Waktu lapangan sedikit",
+        "Mudah dibangun dengan banyak pilihan W-Engine"
+      ],
+      "cons": [
+        "Hanya unggul di tim Ice",
+        "Sebaiknya memulai Stun sendiri",
+        "Hanya buff dan Daze tanpa efek tambahan"
+      ],
+      "coreSkill": {
+        "name": "Metallic Paws",
+        "summary": "Daze +40% pada charged basic, Dodge Counter, atau Dash Attack; EX Special dan Assist Follow-Up tertentu menurunkan Ice RES musuh 25% dan menaikkan DMG atribut lain ke musuh 30% selama 30 detik. Punya mekanik Encircle Prey."
+      },
+      "additionalAbility": {
+        "summary": "Belum terbaca dari sumber; cek deskripsi Agent di game."
+      },
+      "engines": [
+        "blazing-laurel",
+        "precious-fossilized-core",
+        "steam-oven",
+        "hellfire-gears",
+        "the-restrained"
+      ],
+      "discSets": ["king-of-the-summit", "astral-voice", "proto-punk", "shockstar-disco"],
+      "synergy": ["Rina", "Ellen", "Corin", "Nicole", "Soukaku", "Hugo", "Yidhari"],
+      "tips": ["Tim klasik: Ellen + Lycaon + Soukaku."]
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/lycaon"]
+  },
+  {
+    "slug": "jane-doe",
+    "name": "Jane Doe",
+    "rarity": "S",
+    "attribute": "physical",
+    "specialty": "anomaly",
+    "faction": "N.E.P.S.",
+    "detail": {
+      "beginnerScore": 3,
+      "beginnerReason": "Lantai skill rendah tetapi butuh pemahaman mekanik anomali dan Passion State.",
+      "role": "DPS Anomaly Physical yang bertumpu pada Assault dan Passion State.",
+      "pros": [
+        "Lantai skill rendah, batas atas tinggi",
+        "Sinergi kuat dengan Agent anomali Physical/Wind",
+        "Peningkatan besar di Mindscape awal (M2)"
+      ],
+      "cons": [
+        "Passion State bergantung agresi musuh",
+        "Ambang anomali Physical lebih tinggi",
+        "W-Engine signature kadang sulit dipertahankan di tim yang berebut waktu lapangan"
+      ],
+      "coreSkill": {
+        "name": "Insight",
+        "summary": "Serangan memicu status Gnawed 10 detik; Assault pada musuh Gnawed memperpanjang Flinch 5 detik dan bisa crit (dasar CRIT Rate 20%, CRIT DMG 50%)."
+      },
+      "additionalAbility": {
+        "name": "Sore Spot",
+        "summary": "Rekan Anomaly atau faksi sama: Physical Anomaly Buildup +20%, tambah +15% bila musuh sudah kena anomali lain."
+      },
+      "engines": ["sharpened-stinger", "practiced-perfection", "fusion-compiler", "weeping-gemini"],
+      "discSets": ["fanged-metal"],
+      "synergy": ["Velina", "Alice", "Vivian", "Nangong Yu", "Nicole"],
+      "tips": ["Pelajari bab Anomaly dan Disorder dulu sebelum memakainya."]
+    },
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "sources": ["https://www.prydwen.gg/zenless/characters/jane-doe"]
+  }
+]
