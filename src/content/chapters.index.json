@@ -20,5 +20,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "02-memulai.mdx"
+  },
+  {
+    "slug": "combat-dasar",
+    "order": 3,
+    "title": "Combat dasar",
+    "summary": "Serangan, dodge, Stun, Chain Attack, Ultimate, dan pergantian Agent: alur pertarungan ZZZ langkah demi langkah.",
+    "readMinutes": 8,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "03-combat-dasar.mdx"
   }
 ]
