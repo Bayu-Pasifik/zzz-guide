@@ -168,3 +168,13 @@ html[data-font='xl'] {
 .prose-zzz th {
   background: var(--surface);
 }
+
+/* Pengaturan "kurangi animasi" dari halaman Pengaturan */
+[data-motion='reduce'] *,
+[data-motion='reduce'] *::before,
+[data-motion='reduce'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}

@@ -29,7 +29,7 @@ export const routes: RouteObject[] = [
         path: 'alat/kalkulator-pull',
         ...page(() => import('../features/pull/PullCalculatorPage')),
       },
-      { path: 'pengaturan', ...page(() => import('../pages/Placeholder')) },
+      { path: 'pengaturan', ...page(() => import('../features/settings/SettingsPage')) },
       { path: 'tentang', ...page(() => import('../pages/Placeholder')) },
       { path: '*', ...page(() => import('../pages/NotFound')) },
     ],

@@ -68,7 +68,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T5.2 Pencarian global: build indeks (Fuse.js), `SearchPalette` Ctrl+K (M)
 - [x] T5.3 Kuis "Agent pertama": bank pertanyaan, logika skor, halaman hasil (M)
 - [x] T5.4 Kalkulator pull: input pull/sumber daya, estimasi pity, validasi angka vs bab 11 (M)
-- [ ] T5.5 Pengaturan: ukuran font, kurangi animasi (S)
+- [x] T5.5 Pengaturan: ukuran font, kurangi animasi (S)
 
 ## Fase 6: Kualitas, SEO, PWA (M3)
 

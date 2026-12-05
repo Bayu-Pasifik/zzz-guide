@@ -89,10 +89,12 @@ export const useAppStore = create<AppState>()(
 
 /** Terapkan preferensi ke <html>. Dipanggil sekali saat start dan pada tiap perubahan. */
 export function applyPrefs(
-  s: Pick<AppState, 'theme' | 'fontSize'>,
+  s: Pick<AppState, 'theme' | 'fontSize'> & Partial<Pick<AppState, 'reduceMotion'>>,
   root: HTMLElement = document.documentElement,
 ) {
   root.dataset.theme = s.theme
+  if (s.reduceMotion) root.dataset.motion = 'reduce'
+  else delete root.dataset.motion
   if (s.fontSize === 'md') delete root.dataset.font
   else root.dataset.font = s.fontSize
 }
