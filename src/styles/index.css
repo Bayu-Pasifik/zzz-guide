@@ -1,6 +1,16 @@
 @import '@fontsource-variable/inter';
-@import '@fontsource/anton';
 @import 'tailwindcss';
+
+/* Anton hanya subset latin dan font-display: optional. Bila font belum siap saat render awal,
+   tetap pakai cadangan sepanjang kunjungan sehingga tata letak tidak bergeser (CLS). */
+@font-face {
+  font-family: 'Anton';
+  font-style: normal;
+  font-display: optional;
+  font-weight: 400;
+  src: url('../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2')
+    format('woff2');
+}
 
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
