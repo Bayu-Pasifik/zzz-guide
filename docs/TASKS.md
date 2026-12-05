@@ -84,12 +84,12 @@ Acuan: PRD.md, DESIGN.md.
 
 ## Fase 7: Peluncuran dan pemeliharaan (M4)
 
-- [ ] T7.1 Uji pengguna dengan 3-5 pemula nyata; catat titik bingung (M)
-- [ ] T7.2 Perbaiki konten berdasarkan umpan balik (M)
+- [ ] T7.1 Uji pengguna dengan 3-5 pemula nyata; catat titik bingung (M). Belum: butuh pemain pemula sungguhan, tidak bisa dikerjakan dari sini
+- [ ] T7.2 Perbaiki konten berdasarkan umpan balik (M). Belum: menunggu hasil T7.1
 - [x] T7.3 Dokumen proses update per patch (checklist: data, bab, lencana, validasi) (S)
 - [ ] T7.4 Rilis publik dan monitor error (S)
-- [ ] T7.5 i18n Inggris (opsional) (L)
-- [ ] T7.6 Ulangi siklus update tiap patch baru (berulang)
+- [ ] T7.5 i18n Inggris (opsional) (L). Belum: opsional, ditunda
+- [ ] T7.6 Ulangi siklus update tiap patch baru (berulang). Berulang: ikuti docs/UPDATE-PROCESS.md tiap patch
 
 ## Urutan kerja disarankan
 
