@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "slug": "apa-itu-zzz",
+    "order": 1,
+    "title": "Apa itu Zenless Zone Zero?",
+    "summary": "Kenalan dengan dunia, cerita, dan dua mode utama ZZZ sebelum menyentuh kontrol.",
+    "readMinutes": 5,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "01-apa-itu-zzz.mdx"
+  },
+  {
+    "slug": "memulai",
+    "order": 2,
+    "title": "Memulai, pengaturan, dan kontrol",
+    "summary": "Langkah pertama setelah menginstal: mode kesulitan, tutorial, Battery, dan kebiasaan awal yang menghemat sumber daya.",
+    "readMinutes": 6,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "02-memulai.mdx"
+  }
+]
