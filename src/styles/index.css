@@ -1,0 +1,108 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource/anton';
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* Token desain (DESIGN.md bagian 1). Gelap adalah bawaan. */
+:root,
+[data-theme='dark'] {
+  --bg: #0b0c10;
+  --surface: #15171e;
+  --surface-2: #1e212b;
+  --text: #ececec;
+  --muted: #9aa0ae;
+  --accent: #d7ff3a;
+  --accent-ink: #0b0c10;
+  --accent-2: #ff3b5c;
+  --border: #2a2e3b;
+  --focus: #d7ff3a;
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg: #f4f4ef;
+  --surface: #ffffff;
+  --surface-2: #ecece4;
+  --text: #14161c;
+  --muted: #5b6070;
+  --accent: #5a7600;
+  --accent-ink: #ffffff;
+  --accent-2: #c4163a;
+  --border: #d4d4ca;
+  --focus: #14161c;
+  color-scheme: light;
+}
+
+:root {
+  --attr-physical: #e8c07a;
+  --attr-fire: #ff6a3d;
+  --attr-ice: #6fd6ff;
+  --attr-electric: #4d7cff;
+  --attr-ether: #c25bff;
+  --attr-wind: #5fe3a1;
+  --attr-lumiflux: #ffd84d;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-2: var(--accent-2);
+  --color-border: var(--border);
+  --color-physical: var(--attr-physical);
+  --color-fire: var(--attr-fire);
+  --color-ice: var(--attr-ice);
+  --color-electric: var(--attr-electric);
+  --color-ether: var(--attr-ether);
+  --color-wind: var(--attr-wind);
+  --color-lumiflux: var(--attr-lumiflux);
+  --font-display: 'Anton', 'Bahnschrift', 'Arial Narrow', Impact, sans-serif;
+  --font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Ukuran font pengguna (pengaturan) */
+html[data-font='lg'] {
+  font-size: 18px;
+}
+html[data-font='xl'] {
+  font-size: 20px;
+}
