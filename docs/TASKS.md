@@ -27,7 +27,7 @@ Acuan: PRD.md, DESIGN.md.
 
 - [x] T2.1 Layout `ChapterLayout`, `Toc`, prev/next, simpan progres (M)
 - [x] T2.2 Komponen `Quiz` (pilihan ganda, umpan balik, skor tersimpan) (M)
-- [ ] T2.3 Glosarium: data + halaman + pencarian/filter (M)
+- [x] T2.3 Glosarium: data + halaman + pencarian/filter (M)
 - [ ] T2.4 `GlossaryTerm` tooltip (desktop) dan bottom sheet (mobile) + auto-link istilah di MDX (M)
 - [ ] T2.5 Bab 1 Apa itu ZZZ (M)
 - [ ] T2.6 Bab 2 Memulai: akun, platform, pengaturan, kontrol (M)

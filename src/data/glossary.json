@@ -1,0 +1,258 @@
+[
+  {
+    "id": "hollow",
+    "term": "Hollow",
+    "aliases": ["Hollows"],
+    "short": "Bencana misterius yang membuka area berbahaya; area itu yang dijelajahi tim Agent.",
+    "long": "Hollow adalah inti dunia ZZZ. Kota New Eridu hidup berdampingan dengan Hollow, dan kamu bermain sebagai Proxy yang menghubungkan kota dengan Hollow.",
+    "category": "dasar",
+    "related": ["new-eridu", "proxy"]
+  },
+  {
+    "id": "new-eridu",
+    "term": "New Eridu",
+    "aliases": [],
+    "short": "Kota tempat cerita berlangsung; salah satu tempat terakhir yang masih aman dari Hollow.",
+    "category": "dasar",
+    "related": ["hollow"]
+  },
+  {
+    "id": "proxy",
+    "term": "Proxy",
+    "aliases": [],
+    "short": "Peran pemain: pemandu yang menghubungkan kota dengan Hollow dan memandu tim Agent.",
+    "category": "dasar",
+    "related": ["hollow", "agent"]
+  },
+  {
+    "id": "agent",
+    "term": "Agent",
+    "aliases": ["Karakter", "Character"],
+    "short": "Karakter yang bisa kamu mainkan. Satu tim berisi hingga 3 Agent.",
+    "category": "karakter",
+    "related": ["rarity", "attribute", "specialty"]
+  },
+  {
+    "id": "rarity",
+    "term": "Rarity",
+    "aliases": ["Rank", "Rank S", "Rank A"],
+    "short": "Tingkat kelangkaan Agent: S (lebih kuat dan lebih sulit didapat) atau A.",
+    "long": "W-Engine punya tiga rank (S, A, B) dan Bangboo dua rank (S, A).",
+    "category": "karakter",
+    "related": ["agent"]
+  },
+  {
+    "id": "attribute",
+    "term": "Attribute",
+    "aliases": ["Atribut", "Elemen"],
+    "short": "Elemen Agent: Physical, Fire, Ice, Electric, Ether, Wind, atau Lumiflux.",
+    "long": "Atribut menentukan jenis damage dan anomali yang ditimbulkan. Kombinasi Agent satu atribut atau satu faksi mengaktifkan Additional Ability.",
+    "category": "karakter",
+    "related": ["anomaly", "additional-ability", "faction"]
+  },
+  {
+    "id": "specialty",
+    "term": "Specialty",
+    "aliases": ["Spesialisasi", "Role", "Peran"],
+    "short": "Peran Agent di tim: Attack, Stun, Support, Anomaly, Defense, Rupture, atau Armorer.",
+    "category": "karakter",
+    "related": ["agent"]
+  },
+  {
+    "id": "faction",
+    "term": "Faction",
+    "aliases": ["Faksi"],
+    "short": "Kelompok asal Agent. Agent satu faksi mengaktifkan Additional Ability satu sama lain.",
+    "category": "karakter",
+    "related": ["additional-ability", "attribute"]
+  },
+  {
+    "id": "core-skill",
+    "term": "Core Skill",
+    "aliases": ["Core Passive"],
+    "short": "Pasif utama Agent. Bisa dinaikkan levelnya untuk memperkuat efeknya.",
+    "category": "karakter",
+    "related": ["additional-ability", "agent"]
+  },
+  {
+    "id": "additional-ability",
+    "term": "Additional Ability",
+    "aliases": ["Kemampuan tambahan"],
+    "short": "Bonus yang aktif jika rekan satu tim punya atribut atau faksi yang sama (kadang spesialisasi tertentu).",
+    "category": "karakter",
+    "related": ["attribute", "faction", "core-skill"]
+  },
+  {
+    "id": "mindscape",
+    "term": "Mindscape",
+    "aliases": ["M1", "M2", "M6"],
+    "short": "Peningkatan Agent M1 sampai M6, terbuka lewat salinan ganda Agent yang sama.",
+    "category": "karakter",
+    "related": ["agent", "ascension"]
+  },
+  {
+    "id": "ascension",
+    "term": "Ascension",
+    "aliases": ["Promosi"],
+    "short": "Menaikkan batas level Agent (tiap 10 level) memakai bahan khusus; menambah stat dasar.",
+    "category": "karakter",
+    "related": ["agent"]
+  },
+  {
+    "id": "w-engine",
+    "term": "W-Engine",
+    "aliases": ["Weapon", "Senjata"],
+    "short": "Senjata Agent: menambah ATK, satu stat lain, dan pasif yang bekerja di combat.",
+    "long": "Pasif W-Engine biasanya hanya aktif penuh jika spesialisasi Agent cocok dengan tipe W-Engine.",
+    "category": "perlengkapan",
+    "related": ["specialty", "drive-disk"]
+  },
+  {
+    "id": "drive-disk",
+    "term": "Drive Disk",
+    "aliases": ["Drive Disc", "Disc", "Disk"],
+    "short": "Perlengkapan 6 slot (I sampai VI) yang jadi sumber utama stat Agent; set yang sama memberi bonus 2pc dan 4pc.",
+    "category": "perlengkapan",
+    "related": ["set-effect", "main-stat", "w-engine"]
+  },
+  {
+    "id": "set-effect",
+    "term": "Set Effect",
+    "aliases": ["2pc", "4pc", "Bonus set"],
+    "short": "Bonus saat memakai 2 atau 4 Drive Disk dari set yang sama.",
+    "category": "perlengkapan",
+    "related": ["drive-disk"]
+  },
+  {
+    "id": "main-stat",
+    "term": "Main Stat",
+    "aliases": ["Stat utama"],
+    "short": "Stat utama sebuah Drive Disk; pilihan stat dibatasi oleh nomor slot (I sampai VI).",
+    "category": "perlengkapan",
+    "related": ["drive-disk"]
+  },
+  {
+    "id": "bangboo",
+    "term": "Bangboo",
+    "aliases": [],
+    "short": "Pendamping kecil sebagai anggota tim keempat; punya skill aktif, pasif, dan Chain Attack sendiri.",
+    "long": "Bangboo didapat dari banner khusus memakai Boopon. Mereka menambah Daze dan anomaly buildup tetapi tidak bisa memicu Stun atau efek anomali sendiri.",
+    "category": "perlengkapan",
+    "related": ["chain-attack"]
+  },
+  {
+    "id": "daze",
+    "term": "Daze",
+    "aliases": ["Impact"],
+    "short": "Meter yang naik saat musuh dipukul. Bila penuh (100%), musuh Stun.",
+    "category": "combat",
+    "related": ["stun", "chain-attack"]
+  },
+  {
+    "id": "stun",
+    "term": "Stun",
+    "aliases": ["Stagger", "Lumpuh"],
+    "short": "Kondisi musuh saat Daze penuh: tidak bisa bergerak dan lebih rentan terhadap damage.",
+    "long": "Saat musuh Stun, pukul dengan serangan berat untuk memicu Chain Attack dan habiskan damage besar.",
+    "category": "combat",
+    "related": ["daze", "chain-attack"]
+  },
+  {
+    "id": "chain-attack",
+    "term": "Chain Attack",
+    "aliases": ["Chain"],
+    "short": "Serangan beruntun antar-Agent saat musuh Stun; tekan avatar Agent sebelum hitung mundur habis.",
+    "category": "combat",
+    "related": ["stun", "ultimate"]
+  },
+  {
+    "id": "ultimate",
+    "term": "Ultimate",
+    "aliases": ["Ult"],
+    "short": "Serangan pamungkas; siap saat gauge Decibel Rating penuh (3.000).",
+    "category": "combat",
+    "related": ["decibel-rating"]
+  },
+  {
+    "id": "decibel-rating",
+    "term": "Decibel Rating",
+    "aliases": ["Decibel", "Gauge Ultimate"],
+    "short": "Gauge yang terisi lewat serangan, Chain Attack, Dodge Counter, dan Assist Follow-Up; penuh di 3.000 untuk Ultimate.",
+    "long": "Panduan yang lebih baru menyebut tiap Agent memiliki gauge sendiri; panduan lama menyebut gauge dipakai bersama. Cek di game.",
+    "category": "combat",
+    "related": ["ultimate"]
+  },
+  {
+    "id": "perfect-dodge",
+    "term": "Perfect Dodge",
+    "aliases": ["Extreme Evasion"],
+    "short": "Menghindar tepat sebelum terkena serangan: waktu melambat sesaat dan terbuka peluang Dodge Counter.",
+    "category": "combat",
+    "related": ["dodge-counter"]
+  },
+  {
+    "id": "dodge-counter",
+    "term": "Dodge Counter",
+    "aliases": [],
+    "short": "Serangan balik dengan efek heavy attack setelah Perfect Dodge (tekan serangan dasar segera).",
+    "category": "combat",
+    "related": ["perfect-dodge"]
+  },
+  {
+    "id": "ex-special",
+    "term": "EX Special Attack",
+    "aliases": ["EX Special", "EX"],
+    "short": "Versi diperkuat dari Special Attack, tersedia setelah energi cukup. Hampir selalu layak dipakai.",
+    "long": "Special Attack biasa jarang berguna: damage rendah dan tidak mengisi energi.",
+    "category": "combat",
+    "related": ["energy"]
+  },
+  {
+    "id": "energy",
+    "term": "Energy",
+    "aliases": ["Energi"],
+    "short": "Sumber daya per Agent untuk EX Special; terisi dari waktu di lapangan, serangan, dan item drop.",
+    "category": "combat",
+    "related": ["ex-special"]
+  },
+  {
+    "id": "quick-assist",
+    "term": "Quick Assist",
+    "aliases": [],
+    "short": "Pergantian Agent cepat setelah serangan tertentu; Agent yang masuk langsung menyerang.",
+    "category": "combat",
+    "related": ["assist-follow-up"]
+  },
+  {
+    "id": "perfect-assist",
+    "term": "Perfect Assist",
+    "aliases": ["Defensive Assist", "Evasive Assist"],
+    "short": "Ganti Agent tepat sebelum serangan musuh berkilau emas mengenai: memakai Assist Point dan memicu Defensive atau Evasive Assist.",
+    "category": "combat",
+    "related": ["assist-follow-up"]
+  },
+  {
+    "id": "assist-follow-up",
+    "term": "Assist Follow-Up",
+    "aliases": [],
+    "short": "Serangan lanjutan setelah Perfect Assist (tekan serangan dasar atau special).",
+    "category": "combat",
+    "related": ["perfect-assist", "quick-assist"]
+  },
+  {
+    "id": "anomaly",
+    "term": "Anomaly",
+    "aliases": ["Anomali", "Attribute Anomaly"],
+    "short": "Debuff yang menimpa musuh setelah buildup damage elemen penuh: Shock, Burn, Assault, Freeze, atau Corruption.",
+    "category": "combat",
+    "related": ["disorder", "attribute"]
+  },
+  {
+    "id": "disorder",
+    "term": "Disorder",
+    "aliases": [],
+    "short": "Terjadi saat anomali kedua menimpa anomali pertama dalam 10 detik; memicu ledakan damage dari anomali pertama.",
+    "category": "combat",
+    "related": ["anomaly"]
+  }
+]
