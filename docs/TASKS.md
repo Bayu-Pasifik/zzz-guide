@@ -13,7 +13,7 @@ Acuan: PRD.md, DESIGN.md.
 
 ## Fase 1: Fondasi proyek (M1)
 
-- [ ] T1.1 Init Vite + React + TS strict, ESLint, Prettier, Husky (S)
+- [x] T1.1 Init Vite + React + TS strict, ESLint, Prettier, Husky (S)
 - [ ] T1.2 Tailwind + token desain (CSS variables, gelap/terang) (S)
 - [ ] T1.3 React Router, `AppShell`, `Header`, `BottomTabs`, halaman 404 (M)
 - [ ] T1.4 Zustand store (tema, progres, checklist) dengan persist (S)
