@@ -21,7 +21,7 @@ export default function AgentCard({ agent }: { agent: Agent }) {
         <span className="flex flex-wrap gap-1.5">
           <RarityBadge rarity={agent.rarity} />
           <AttributeBadge attribute={agent.attribute} />
-          <SpecialtyBadge specialty={agent.specialty} />
+          {agent.specialty && <SpecialtyBadge specialty={agent.specialty} />}
         </span>
         {agent.detail && (
           <span className="text-muted block text-xs">
