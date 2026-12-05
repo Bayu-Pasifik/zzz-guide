@@ -37,7 +37,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T2.10 Bab 6 Tim dan sinergi: Quick Assist, Defensive Assist, faction (M)
 - [x] T2.11 Beranda + halaman daftar bab + progres ring (M)
 - [x] T2.12 Isi glosarium minimal 60 istilah (L)
-- [ ] T2.13 Verifikasi akurasi bab 1-6 di in-game, isi `patch` dan `verifiedAt` (M)
+- [~] T2.13 Verifikasi akurasi bab 1-6 di in-game, isi `patch` dan `verifiedAt` (M). Sebagian: dicek silang ke 3 sumber (Prydwen, Game8, HoYoLAB); verifikasi in-game tidak bisa dilakukan dari sini, jadi `confidence` tetap `perlu-verifikasi`
 
 ## Fase 3: Database Agent (M1-M2)
 
