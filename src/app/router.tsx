@@ -11,8 +11,8 @@ export const routes: RouteObject[] = [
     element: <AppShell />,
     children: [
       { index: true, ...page(() => import('../pages/Home')) },
-      { path: 'mulai', ...page(() => import('../pages/Placeholder')) },
-      { path: 'mulai/:bab', ...page(() => import('../pages/Placeholder')) },
+      { path: 'mulai', ...page(() => import('../features/learn/LearnPage')) },
+      { path: 'mulai/:bab', ...page(() => import('../features/learn/ChapterPage')) },
       { path: 'glosarium', ...page(() => import('../pages/Placeholder')) },
       { path: 'agent', ...page(() => import('../pages/Placeholder')) },
       { path: 'agent/:slug', ...page(() => import('../pages/Placeholder')) },

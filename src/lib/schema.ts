@@ -153,3 +153,5 @@ export const EngineList = z.array(Engine)
 export const DiscSetList = z.array(DiscSet)
 export const BangbooList = z.array(Bangboo)
 export const GlossaryList = z.array(GlossaryTerm)
+
+export type Confidence = z.infer<typeof Confidence>
