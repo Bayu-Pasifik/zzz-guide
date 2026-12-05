@@ -5,11 +5,11 @@ Acuan: PRD.md, DESIGN.md.
 
 ## Fase 0: Keputusan dan persiapan
 
-- [ ] T0.1 Tentukan versi patch acuan dan catat di `docs/DECISIONS.md` (S)
-- [ ] T0.2 Cek terms/copyright skowt.cc dan kebijakan fan content HoYoverse; putuskan strategi aset (hotlink / simpan lokal / placeholder) (S)
-- [ ] T0.3 Pilih hosting dan domain (S)
-- [ ] T0.4 Tentukan 2-3 sumber verifikasi data (wiki komunitas, in-game, situs resmi) (S)
-- [ ] T0.5 Susun daftar Agent pemula MVP (mis. 8-10 Agent: agent awal/gratis + populer) (S)
+- [x] T0.1 Tentukan versi patch acuan dan catat di `docs/DECISIONS.md` (S)
+- [x] T0.2 Cek terms/copyright skowt.cc dan kebijakan fan content HoYoverse; putuskan strategi aset (hotlink / simpan lokal / placeholder) (S)
+- [x] T0.3 Pilih hosting dan domain (S)
+- [x] T0.4 Tentukan 2-3 sumber verifikasi data (wiki komunitas, in-game, situs resmi) (S)
+- [x] T0.5 Susun daftar Agent pemula MVP (mis. 8-10 Agent: agent awal/gratis + populer) (S)
 
 ## Fase 1: Fondasi proyek (M1)
 
