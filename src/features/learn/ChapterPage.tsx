@@ -40,7 +40,13 @@ export default function ChapterPage() {
   const meta = getChapterMeta(bab)
   if (!meta) return <NotFound />
   return (
-    <Suspense fallback={<p className="text-muted">Memuat bab…</p>}>
+    <Suspense
+      fallback={
+        <p role="status" className="text-muted min-h-[100vh]">
+          Memuat bab…
+        </p>
+      }
+    >
       <Loaded meta={meta} />
     </Suspense>
   )

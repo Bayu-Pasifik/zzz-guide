@@ -73,7 +73,7 @@ Acuan: PRD.md, DESIGN.md.
 ## Fase 6: Kualitas, SEO, PWA (M3)
 
 - [~] T6.1 Audit aksesibilitas (axe + manual keyboard + screen reader) dan perbaikan (M). Sebagian: axe otomatis dan e2e keyboard lulus; uji screen reader manual belum dilakukan
-- [ ] T6.2 Optimasi gambar (WebP/AVIF, srcset, lazy), cek CLS (M)
+- [x] T6.2 Optimasi gambar (WebP/AVIF, srcset, lazy), cek CLS (M)
 - [ ] T6.3 Code-splitting per rute, budget JS < 150 KB gzip (M)
 - [ ] T6.4 SEO: meta per halaman, sitemap, robots, prerender bab (M)
 - [ ] T6.5 PWA: manifest, service worker, offline baca (M)
