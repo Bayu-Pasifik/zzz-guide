@@ -1,5 +1,6 @@
 import { Link, NavLink } from 'react-router-dom'
 import { NAV_ITEMS } from './navItems'
+import ThemeToggle from './ThemeToggle'
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>
   `rounded-sm px-3 py-2 text-sm font-medium transition-colors ${
@@ -20,7 +21,9 @@ export default function Header() {
             </NavLink>
           ))}
         </nav>
-        <div id="header-actions" className="ml-auto flex items-center gap-2 md:ml-2" />
+        <div id="header-actions" className="ml-auto flex items-center gap-2 md:ml-2">
+          <ThemeToggle />
+        </div>
       </div>
     </header>
   )

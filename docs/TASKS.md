@@ -16,7 +16,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T1.1 Init Vite + React + TS strict, ESLint, Prettier, Husky (S)
 - [x] T1.2 Tailwind + token desain (CSS variables, gelap/terang) (S)
 - [x] T1.3 React Router, `AppShell`, `Header`, `BottomTabs`, halaman 404 (M)
-- [ ] T1.4 Zustand store (tema, progres, checklist) dengan persist (S)
+- [x] T1.4 Zustand store (tema, progres, checklist) dengan persist (S)
 - [ ] T1.5 Setup MDX + frontmatter + komponen `Callout` (M)
 - [ ] T1.6 Setup Zod schema dan `scripts/validate-data.ts` (M)
 - [ ] T1.7 Setup Vitest, Testing Library, Playwright + axe (M)
