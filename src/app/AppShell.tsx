@@ -3,16 +3,23 @@ import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import Header from '@/components/Header'
 import BottomTabs from '@/components/BottomTabs'
 import Footer from '@/components/Footer'
-import { resolveMeta } from '@/lib/title'
 
 export default function AppShell() {
   const { pathname } = useLocation()
   const main = useRef<HTMLElement>(null)
 
+  // Modul judul memuat seluruh data; impor dinamis menjaga JS awal tetap kecil.
   useEffect(() => {
-    const { title, description } = resolveMeta(pathname)
-    document.title = title
-    document.querySelector('meta[name="description"]')?.setAttribute('content', description)
+    let cancelled = false
+    void import('@/lib/title').then(({ resolveMeta }) => {
+      if (cancelled) return
+      const { title, description } = resolveMeta(pathname)
+      document.title = title
+      document.querySelector('meta[name="description"]')?.setAttribute('content', description)
+    })
+    return () => {
+      cancelled = true
+    }
   }, [pathname])
 
   return (
