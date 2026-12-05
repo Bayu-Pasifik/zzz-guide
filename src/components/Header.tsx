@@ -1,5 +1,6 @@
 import { Link, NavLink } from 'react-router-dom'
 import { NAV_ITEMS } from './navItems'
+import SearchPalette from './SearchPalette'
 import ThemeToggle from './ThemeToggle'
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>
@@ -22,6 +23,7 @@ export default function Header() {
           ))}
         </nav>
         <div id="header-actions" className="ml-auto flex items-center gap-2 md:ml-2">
+          <SearchPalette />
           <ThemeToggle />
         </div>
       </div>
