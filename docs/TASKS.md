@@ -66,7 +66,7 @@ Acuan: PRD.md, DESIGN.md.
 
 - [x] T5.1 Checklist harian/mingguan + reset otomatis sesuai zona waktu server (M)
 - [x] T5.2 Pencarian global: build indeks (Fuse.js), `SearchPalette` Ctrl+K (M)
-- [ ] T5.3 Kuis "Agent pertama": bank pertanyaan, logika skor, halaman hasil (M)
+- [x] T5.3 Kuis "Agent pertama": bank pertanyaan, logika skor, halaman hasil (M)
 - [ ] T5.4 Kalkulator pull: input pull/sumber daya, estimasi pity, validasi angka vs bab 11 (M)
 - [ ] T5.5 Pengaturan: ukuran font, kurangi animasi (S)
 
