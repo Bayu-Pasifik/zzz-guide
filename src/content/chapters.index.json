@@ -86,5 +86,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "08-w-engine-dan-drive-disc.mdx"
+  },
+  {
+    "slug": "bangboo",
+    "order": 9,
+    "title": "Bangboo",
+    "summary": "Rekan kecil yang jadi anggota tim keempat: cara dapat, tiga skill, dan cara memilih yang cocok.",
+    "readMinutes": 5,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "09-bangboo.mdx"
   }
 ]
