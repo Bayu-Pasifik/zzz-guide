@@ -64,7 +64,7 @@ Acuan: PRD.md, DESIGN.md.
 
 ## Fase 5: Alat dan pencarian (M2-M3)
 
-- [ ] T5.1 Checklist harian/mingguan + reset otomatis sesuai zona waktu server (M)
+- [x] T5.1 Checklist harian/mingguan + reset otomatis sesuai zona waktu server (M)
 - [ ] T5.2 Pencarian global: build indeks (Fuse.js), `SearchPalette` Ctrl+K (M)
 - [ ] T5.3 Kuis "Agent pertama": bank pertanyaan, logika skor, halaman hasil (M)
 - [ ] T5.4 Kalkulator pull: input pull/sumber daya, estimasi pity, validasi angka vs bab 11 (M)
