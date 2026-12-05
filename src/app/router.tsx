@@ -1,0 +1,35 @@
+import { createHashRouter, type RouteObject } from 'react-router-dom'
+import AppShell from './AppShell'
+
+const page = (loader: () => Promise<{ default: React.ComponentType }>) => ({
+  lazy: async () => ({ Component: (await loader()).default }),
+})
+
+export const routes: RouteObject[] = [
+  {
+    path: '/',
+    element: <AppShell />,
+    children: [
+      { index: true, ...page(() => import('../pages/Home')) },
+      { path: 'mulai', ...page(() => import('../pages/Placeholder')) },
+      { path: 'mulai/:bab', ...page(() => import('../pages/Placeholder')) },
+      { path: 'glosarium', ...page(() => import('../pages/Placeholder')) },
+      { path: 'agent', ...page(() => import('../pages/Placeholder')) },
+      { path: 'agent/:slug', ...page(() => import('../pages/Placeholder')) },
+      { path: 'w-engine', ...page(() => import('../pages/Placeholder')) },
+      { path: 'w-engine/:slug', ...page(() => import('../pages/Placeholder')) },
+      { path: 'drive-disc', ...page(() => import('../pages/Placeholder')) },
+      { path: 'drive-disc/:slug', ...page(() => import('../pages/Placeholder')) },
+      { path: 'bangboo', ...page(() => import('../pages/Placeholder')) },
+      { path: 'bangboo/:slug', ...page(() => import('../pages/Placeholder')) },
+      { path: 'alat/agent-pertama', ...page(() => import('../pages/Placeholder')) },
+      { path: 'alat/checklist', ...page(() => import('../pages/Placeholder')) },
+      { path: 'alat/kalkulator-pull', ...page(() => import('../pages/Placeholder')) },
+      { path: 'pengaturan', ...page(() => import('../pages/Placeholder')) },
+      { path: 'tentang', ...page(() => import('../pages/Placeholder')) },
+      { path: '*', ...page(() => import('../pages/NotFound')) },
+    ],
+  },
+]
+
+export const router = createHashRouter(routes)
