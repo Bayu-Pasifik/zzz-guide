@@ -29,7 +29,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T2.2 Komponen `Quiz` (pilihan ganda, umpan balik, skor tersimpan) (M)
 - [x] T2.3 Glosarium: data + halaman + pencarian/filter (M)
 - [x] T2.4 `GlossaryTerm` tooltip (desktop) dan bottom sheet (mobile) + auto-link istilah di MDX (M)
-- [ ] T2.5 Bab 1 Apa itu ZZZ (M)
+- [x] T2.5 Bab 1 Apa itu ZZZ (M)
 - [ ] T2.6 Bab 2 Memulai: akun, platform, pengaturan, kontrol (M)
 - [ ] T2.7 Bab 3 Combat dasar: dodge, Perfect Dodge, parry, EX Special, Chain Attack, Ultimate, Decibel Rush, Stun (L)
 - [ ] T2.8 Bab 4 Atribut dan Spesialisasi (M)
