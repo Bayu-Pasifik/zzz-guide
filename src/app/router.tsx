@@ -25,7 +25,10 @@ export const routes: RouteObject[] = [
       { path: 'bangboo/:slug', ...page(() => import('../features/bangboo/BangbooDetailPage')) },
       { path: 'alat/agent-pertama', ...page(() => import('../features/quiz/FirstAgentPage')) },
       { path: 'alat/checklist', ...page(() => import('../features/checklist/ChecklistPage')) },
-      { path: 'alat/kalkulator-pull', ...page(() => import('../pages/Placeholder')) },
+      {
+        path: 'alat/kalkulator-pull',
+        ...page(() => import('../features/pull/PullCalculatorPage')),
+      },
       { path: 'pengaturan', ...page(() => import('../pages/Placeholder')) },
       { path: 'tentang', ...page(() => import('../pages/Placeholder')) },
       { path: '*', ...page(() => import('../pages/NotFound')) },
