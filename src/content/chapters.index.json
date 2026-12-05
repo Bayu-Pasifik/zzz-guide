@@ -64,5 +64,16 @@
     "verifiedAt": "2026-12-05",
     "confidence": "perlu-verifikasi",
     "file": "06-tim-dan-sinergi.mdx"
+  },
+  {
+    "slug": "progres-agent",
+    "order": 7,
+    "title": "Progres Agent",
+    "summary": "Level, Ascension, skill, Core Skill, dan Mindscape: urutan menguatkan Agent tanpa membuang bahan.",
+    "readMinutes": 6,
+    "patch": "3.4",
+    "verifiedAt": "2026-12-05",
+    "confidence": "perlu-verifikasi",
+    "file": "07-progres-agent.mdx"
   }
 ]
