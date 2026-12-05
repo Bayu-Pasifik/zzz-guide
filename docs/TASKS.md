@@ -20,7 +20,7 @@ Acuan: PRD.md, DESIGN.md.
 - [x] T1.5 Setup MDX + frontmatter + komponen `Callout` (M)
 - [x] T1.6 Setup Zod schema dan `scripts/validate-data.ts` (M)
 - [x] T1.7 Setup Vitest, Testing Library, Playwright + axe (M)
-- [ ] T1.8 CI GitHub Actions: lint, tsc, test, validate-data, build (S)
+- [x] T1.8 CI GitHub Actions: lint, tsc, test, validate-data, build (S)
 - [ ] T1.9 Deploy awal (halaman kosong) dan cek URL publik (S)
 
 ## Fase 2: Konten inti dan Jalur Belajar (M1)
